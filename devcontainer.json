@@ -1,0 +1,48 @@
+{
+  "name": "jazzy desktop",
+  "dockerFile": "Dockerfile",
+
+  "runArgs": [
+    "--privileged",
+    "--network=host",
+    "-e", "DISPLAY=${localEnv:DISPLAY}",
+    "-v", "/tmp/.X11-unix:/tmp/.X11-unix"
+  ],
+
+  "workspaceMount": "source=${localWorkspaceFolder},target=/dev_final,type=bind",
+  "workspaceFolder": "/dev_final",
+
+  "mounts": [
+    "source=${localEnv:HOME}${localEnv:USERPROFILE}/.bash_history,target=/home/ubuntu/.bash_history,type=bind",
+    "source=${localWorkspaceFolder}/.devcontainer,target=/home/ubuntu/.ros,type=bind"
+  ],
+
+  "containerEnv": {
+    "CYCLONEDDS_URI": "file:///home/ubuntu/.ros/cyclonedds.xml"
+  },
+
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-iot.vscode-ros",
+        "ms-python.python",
+        "ms-azuretools.vscode-docker",
+        "twxs.cmake"
+      ]
+    }
+  },
+
+  "remoteUser": "ubuntu",
+
+  "postCreateCommand": "sudo apt update && sudo apt install -y ros-jazzy-slam-toolbox ros-jazzy-nav2-bringup ros-jazzy-foxglove-bridge && rosdep update && colcon build --symlink-install && echo 'source /opt/ros/jazzy/setup.bash' >> ~/.bashrc && echo 'source /dev_final/install/setup.bash' >> ~/.bashrc",
+
+  // --- THIS SECTION IS THE FIX ---
+  // Forwards the NEW bridge port to your host machine.
+  "forwardPorts": [8766],
+  "portsAttributes": {
+    "8766": {
+      "label": "Foxglove Bridge",
+      "onAutoForward": "notify"
+    }
+  }
+}

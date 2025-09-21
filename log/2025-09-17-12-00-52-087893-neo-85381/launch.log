@@ -1,0 +1,8 @@
+1758110452.0913305 [INFO] [launch]: All log files can be found below /home/ubuntu/.ros/log/2025-09-17-12-00-52-087893-neo-85381
+1758110452.0919623 [INFO] [launch]: Default logging verbosity is set to INFO
+1758110459.0183184 [INFO] [gazebo-1]: process started with pid [86593]
+1758110459.0292144 [INFO] [gazebo-2]: process started with pid [86594]
+1758110459.0295944 [INFO] [create-3]: process started with pid [86597]
+1758110459.0297730 [INFO] [parameter_bridge-4]: process started with pid [86598]
+1758110459.0299187 [INFO] [robot_state_publisher-5]: process started with pid [86600]
+1758110468.1024647 [INFO] [create-3]: process has finished cleanly [pid 86597]

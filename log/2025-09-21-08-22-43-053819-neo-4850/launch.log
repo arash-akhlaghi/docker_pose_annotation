@@ -1,0 +1,1112 @@
+1758442963.0579519 [INFO] [launch]: All log files can be found below /home/ubuntu/.ros/log/2025-09-21-08-22-43-053819-neo-4850
+1758442963.0582628 [INFO] [launch]: Default logging verbosity is set to INFO
+1758442966.8133311 [INFO] [gazebo-1]: process started with pid [4901]
+1758442966.8137093 [INFO] [gazebo-2]: process started with pid [4902]
+1758442966.8138573 [INFO] [create-3]: process started with pid [4903]
+1758442966.8139963 [INFO] [parameter_bridge-4]: process started with pid [4904]
+1758442966.8141830 [INFO] [robot_state_publisher-5]: process started with pid [4905]
+1758442966.8143220 [INFO] [async_slam_toolbox_node-6]: process started with pid [4908]
+1758442966.8152888 [INFO] [controller_server-7]: process started with pid [4909]
+1758442966.8154702 [INFO] [smoother_server-8]: process started with pid [4910]
+1758442966.8156140 [INFO] [planner_server-9]: process started with pid [4911]
+1758442966.8179002 [INFO] [behavior_server-10]: process started with pid [4912]
+1758442966.8181629 [INFO] [bt_navigator-11]: process started with pid [4913]
+1758442966.8183098 [INFO] [waypoint_follower-12]: process started with pid [4914]
+1758442966.8184581 [INFO] [velocity_smoother-13]: process started with pid [4916]
+1758442966.8186023 [INFO] [collision_monitor-14]: process started with pid [4917]
+1758442966.8187411 [INFO] [opennav_docking-15]: process started with pid [4918]
+1758442966.8188808 [INFO] [lifecycle_manager-16]: process started with pid [4919]
+1758442966.8190207 [INFO] [foxglove_bridge-17]: process started with pid [4920]
+1758442966.8203030 [INFO] [parameter_bridge-18]: process started with pid [4921]
+1758442966.8204796 [INFO] [parameter_bridge-19]: process started with pid [4922]
+1758442966.8206174 [INFO] [parameter_bridge-20]: process started with pid [4923]
+1758442966.8207519 [INFO] [parameter_bridge-21]: process started with pid [4926]
+1758442966.8208854 [INFO] [parameter_bridge-22]: process started with pid [4927]
+1758442966.8210175 [INFO] [parameter_bridge-23]: process started with pid [4928]
+1758442966.8211761 [INFO] [parameter_bridge-24]: process started with pid [4929]
+1758442966.8213325 [INFO] [parameter_bridge-25]: process started with pid [4930]
+1758442966.8214922 [INFO] [parameter_bridge-26]: process started with pid [4931]
+1758442966.8216527 [INFO] [parameter_bridge-27]: process started with pid [4932]
+1758442966.8218076 [INFO] [parameter_bridge-28]: process started with pid [4933]
+1758442966.8219643 [INFO] [parameter_bridge-29]: process started with pid [4934]
+1758442966.8221450 [INFO] [parameter_bridge-30]: process started with pid [4935]
+1758442966.8223031 [INFO] [parameter_bridge-31]: process started with pid [4936]
+1758442966.8224599 [INFO] [position-32]: process started with pid [4937]
+1758442966.8397622 [INFO] [label-33]: process started with pid [4939]
+1758442966.8496809 [INFO] [lidar_3d-34]: process started with pid [4940]
+1758442966.8608944 [INFO] [polygon-35]: process started with pid [4942]
+1758442967.0725825 [INFO] [polygon_to_occupancy_grid-36]: process started with pid [4943]
+1758442967.0746331 [INFO] [filter_info_publisher-37]: process started with pid [4945]
+1758442967.0773799 [INFO] [map_server-38]: process started with pid [4947]
+1758442967.1393118 [INFO] [lifecycle_manager-39]: process started with pid [4950]
+1758442972.1029415 [foxglove_bridge-17] [INFO] [1758442972.067922439] [foxglove_bridge]: Load Library: /opt/ros/jazzy/lib/libfoxglove_bridge_component.so
+1758442972.5769923 [foxglove_bridge-17] [INFO] [1758442972.555861617] [foxglove_bridge]: Found class: rclcpp_components::NodeFactoryTemplate<foxglove_bridge::FoxgloveBridge>
+1758442972.5772672 [foxglove_bridge-17] [INFO] [1758442972.558587755] [foxglove_bridge]: Instantiate class: rclcpp_components::NodeFactoryTemplate<foxglove_bridge::FoxgloveBridge>
+1758442972.6698799 [foxglove_bridge-17] [WARN] [1758442972.634897783] [rcl.logging_rosout]: Publisher already registered for node name: 'foxglove_bridge'. If this is due to multiple nodes with the same name then all logs for the logger named 'foxglove_bridge' will go out over the existing publisher. As soon as any node with that name is destructed it will unregister the publisher, preventing any further logs for that name from being published on the rosout topic.
+1758442974.5376668 [foxglove_bridge-17] [INFO] [1758442974.518873332] [foxglove_bridge]: Starting foxglove_bridge (jazzy, 0.8.5@) with WebSocket++/0.8.2
+1758442974.6401427 [foxglove_bridge-17] [INFO] [1758442974.639283922] [foxglove_bridge]: [WS] Server running without TLS
+1758442974.6786277 [foxglove_bridge-17] [INFO] [1758442974.675660184] [foxglove_bridge]: [WS] WebSocket server listening at ws://0.0.0.0:8765
+1758442974.6789052 [foxglove_bridge-17] [INFO] [1758442974.676300621] [foxglove_bridge]: [WS] WebSocket server run loop started
+1758442976.1426270 [foxglove_bridge-17] [INFO] [1758442976.141992068] [foxglove_bridge]: [WS] Client 127.0.0.1:47502 connected via /
+1758442980.8018086 [INFO] [launch.user]: [LifecycleLaunch] Slamtoolbox node is activating.
+1758442989.2070186 [foxglove_bridge-17] [ERROR] [1758442989.201385463] [foxglove_bridge]: Failed to retrieve parameters from node '/ros_gz_sim': Failed to retrieve parameter names for node '/ros_gz_sim'
+1758442989.2075691 [foxglove_bridge-17] [WARN] [1758442989.202757760] [foxglove_bridge]: Adding node /ros_gz_sim to the ignore list to prevent repeated timeouts or failures in future parameter requests.
+1758442989.2249649 [foxglove_bridge-17] [INFO] [1758442989.220917592] [foxglove_bridge]: [WS] Subscribing to connection graph updates.
+1758442989.3222876 [foxglove_bridge-17] [WARN] [1758442989.315547717] [foxglove_bridge]: Limiting history depth for topic '/rosout' to 25 (was 46). You may want to increase the max_qos_depth parameter value.
+1758442989.3235524 [foxglove_bridge-17] [INFO] [1758442989.315619976] [foxglove_bridge]: Subscribing to topic "/rosout" (rcl_interfaces/msg/Log) on channel 6 with reliablity "reliable"
+1758442989.3869150 [foxglove_bridge-17] [INFO] [1758442989.364020320] [foxglove_bridge]: Subscribing to topic "/tf" (tf2_msgs/msg/TFMessage) on channel 23 with reliablity "reliable"
+1758442989.4019408 [foxglove_bridge-17] [INFO] [1758442989.389238566] [foxglove_bridge]: Subscribing to topic "/tf_static" (tf2_msgs/msg/TFMessage) on channel 1 with reliablity "reliable"
+1758442989.4336822 [foxglove_bridge-17] [INFO] [1758442989.430866211] [foxglove_bridge]: Subscribing to topic "/scan" (sensor_msgs/msg/LaserScan) on channel 5 with reliablity "reliable"
+1758442989.4594367 [foxglove_bridge-17] [INFO] [1758442989.458425549] [foxglove_bridge]: Subscribing to topic "/robot_description" (std_msgs/msg/String) on channel 13 with reliablity "reliable"
+1758442989.5032167 [foxglove_bridge-17] [INFO] [1758442989.502411054] [foxglove_bridge]: Client 127.0.0.1:47502 is advertising "/move_base_simple/goal" (geometry_msgs/PoseStamped) on channel 1 with encoding "cdr"
+1758442989.5435972 [foxglove_bridge-17] [INFO] [1758442989.531420943] [foxglove_bridge]: Client 127.0.0.1:47502 is advertising "/clicked_point" (geometry_msgs/PointStamped) on channel 2 with encoding "cdr"
+1758442989.5595627 [foxglove_bridge-17] [INFO] [1758442989.556582389] [foxglove_bridge]: Client 127.0.0.1:47502 is advertising "/initialpose" (geometry_msgs/PoseWithCovarianceStamped) on channel 3 with encoding "cdr"
+1758442992.1146634 [INFO] [create-3]: process has finished cleanly [pid 4903]
+1758443000.3966465 [foxglove_bridge-17] [INFO] [1758443000.394353470] [foxglove_bridge]: Unsubscribing from topic "/rosout" (rcl_interfaces/msg/Log) on channel 6
+1758443000.3991711 [foxglove_bridge-17] [INFO] [1758443000.395070502] [foxglove_bridge]: Unsubscribing from topic "/tf" (tf2_msgs/msg/TFMessage) on channel 23
+1758443000.3993752 [foxglove_bridge-17] [INFO] [1758443000.395110734] [foxglove_bridge]: Unsubscribing from topic "/tf_static" (tf2_msgs/msg/TFMessage) on channel 1
+1758443000.3994818 [foxglove_bridge-17] [INFO] [1758443000.395144813] [foxglove_bridge]: Unsubscribing from topic "/scan" (sensor_msgs/msg/LaserScan) on channel 5
+1758443000.3995848 [foxglove_bridge-17] [INFO] [1758443000.395177293] [foxglove_bridge]: Unsubscribing from topic "/robot_description" (std_msgs/msg/String) on channel 13
+1758443000.9878492 [foxglove_bridge-17] [INFO] [1758443000.948434603] [foxglove_bridge]: Client 127.0.0.1:47502 is advertising "/input_pose" (geometry_msgs/PoseStamped) on channel 4 with encoding "cdr"
+1758443000.9939079 [foxglove_bridge-17] [INFO] [1758443000.966423939] [foxglove_bridge]: Client 127.0.0.1:47502 is advertising "/goal_pose" (geometry_msgs/PoseStamped) on channel 5 with encoding "cdr"
+1758443012.5543463 [foxglove_bridge-17] [ERROR] [1758443012.553220227] [foxglove_bridge]: Failed to retrieve parameters from node '/bt_navigator_navigate_to_pose_rclcpp_node': Failed to retrieve parameter names for node '/bt_navigator_navigate_to_pose_rclcpp_node'
+1758443012.5553651 [foxglove_bridge-17] [WARN] [1758443012.553852593] [foxglove_bridge]: Adding node /bt_navigator_navigate_to_pose_rclcpp_node to the ignore list to prevent repeated timeouts or failures in future parameter requests.
+1758443014.0522492 [foxglove_bridge-17] [ERROR] [1758443014.020544885] [foxglove_bridge]: Failed to retrieve parameters from node '/bt_navigator_navigate_through_poses_rclcpp_node': Failed to retrieve parameter names for node '/bt_navigator_navigate_through_poses_rclcpp_node'
+1758443014.0630429 [foxglove_bridge-17] [WARN] [1758443014.020721042] [foxglove_bridge]: Adding node /bt_navigator_navigate_through_poses_rclcpp_node to the ignore list to prevent repeated timeouts or failures in future parameter requests.
+1758443016.0943794 [foxglove_bridge-17] [WARN] [1758443016.089975517] [foxglove_bridge]: Limiting history depth for topic '/rosout' to 25 (was 47). You may want to increase the max_qos_depth parameter value.
+1758443016.0947809 [foxglove_bridge-17] [INFO] [1758443016.090131606] [foxglove_bridge]: Subscribing to topic "/rosout" (rcl_interfaces/msg/Log) on channel 6 with reliablity "reliable"
+1758443016.1932914 [foxglove_bridge-17] [INFO] [1758443016.149694356] [foxglove_bridge]: Subscribing to topic "/tf" (tf2_msgs/msg/TFMessage) on channel 23 with reliablity "reliable"
+1758443016.4504018 [foxglove_bridge-17] [INFO] [1758443016.447683258] [foxglove_bridge]: Subscribing to topic "/tf_static" (tf2_msgs/msg/TFMessage) on channel 1 with reliablity "reliable"
+1758443016.6747861 [foxglove_bridge-17] [INFO] [1758443016.666846369] [foxglove_bridge]: Subscribing to topic "/global_costmap/obstacle_layer" (nav_msgs/msg/OccupancyGrid) on channel 94 with reliablity "reliable"
+1758443016.7376299 [foxglove_bridge-17] [INFO] [1758443016.736975523] [foxglove_bridge]: Subscribing to topic "/global_costmap/static_layer" (nav_msgs/msg/OccupancyGrid) on channel 86 with reliablity "reliable"
+1758443016.7724986 [foxglove_bridge-17] [INFO] [1758443016.765025149] [foxglove_bridge]: Subscribing to topic "/local_costmap/published_footprint" (geometry_msgs/msg/PolygonStamped) on channel 57 with reliablity "reliable"
+1758443016.8152108 [foxglove_bridge-17] [INFO] [1758443016.814394623] [foxglove_bridge]: Subscribing to topic "/merged_cloud" (sensor_msgs/msg/PointCloud2) on channel 67 with reliablity "best_effort"
+1758443016.9130263 [foxglove_bridge-17] [INFO] [1758443016.911307931] [foxglove_bridge]: Subscribing to topic "/scan" (sensor_msgs/msg/LaserScan) on channel 5 with reliablity "reliable"
+1758443016.9515617 [foxglove_bridge-17] [INFO] [1758443016.948792161] [foxglove_bridge]: Subscribing to topic "/visualization_markers" (visualization_msgs/msg/MarkerArray) on channel 62 with reliablity "reliable"
+1758443017.3027618 [foxglove_bridge-17] [INFO] [1758443017.296680746] [foxglove_bridge]: Subscribing to topic "/global_costmap/costmap" (nav_msgs/msg/OccupancyGrid) on channel 92 with reliablity "reliable"
+1758443017.4230866 [foxglove_bridge-17] [INFO] [1758443017.421260587] [foxglove_bridge]: Subscribing to topic "/global_costmap/published_footprint" (geometry_msgs/msg/PolygonStamped) on channel 77 with reliablity "reliable"
+1758443017.4836123 [foxglove_bridge-17] [INFO] [1758443017.478811585] [foxglove_bridge]: Subscribing to topic "/goal_pose" (geometry_msgs/msg/PoseStamped) on channel 106 with reliablity "reliable"
+1758443017.4976525 [foxglove_bridge-17] [INFO] [1758443017.496225330] [foxglove_bridge]: Subscribing to topic "/local_costmap/costmap" (nav_msgs/msg/OccupancyGrid) on channel 64 with reliablity "reliable"
+1758443017.5177355 [foxglove_bridge-17] [INFO] [1758443017.503576219] [foxglove_bridge]: Subscribing to topic "/local_plan" (nav_msgs/msg/Path) on channel 70 with reliablity "reliable"
+1758443017.5586257 [foxglove_bridge-17] [INFO] [1758443017.551384433] [foxglove_bridge]: Subscribing to topic "/map" (nav_msgs/msg/OccupancyGrid) on channel 41 with reliablity "reliable"
+1758443017.6529737 [foxglove_bridge-17] [INFO] [1758443017.645469215] [foxglove_bridge]: Subscribing to topic "/marker" (visualization_msgs/msg/MarkerArray) on channel 72 with reliablity "reliable"
+1758443017.7522986 [foxglove_bridge-17] [INFO] [1758443017.700490222] [foxglove_bridge]: Subscribing to topic "/pose" (geometry_msgs/msg/PoseWithCovarianceStamped) on channel 46 with reliablity "reliable"
+1758443017.7553298 [foxglove_bridge-17] [INFO] [1758443017.730826153] [foxglove_bridge]: Subscribing to topic "/received_global_plan" (nav_msgs/msg/Path) on channel 53 with reliablity "reliable"
+1758443017.7554834 [foxglove_bridge-17] [INFO] [1758443017.746739226] [foxglove_bridge]: Subscribing to topic "/robot_description" (std_msgs/msg/String) on channel 13 with reliablity "reliable"
+1758443017.7726474 [foxglove_bridge-17] [INFO] [1758443017.768986871] [foxglove_bridge]: Subscribing to topic "/global_costmap/clearing_endpoints" (sensor_msgs/msg/PointCloud2) on channel 93 with reliablity "reliable"
+1758443058.8558869 [foxglove_bridge-17] [INFO] [1758443058.850768790] [foxglove_bridge]: Subscribing to topic "/keepout_polygon" (nav_msgs/msg/OccupancyGrid) on channel 110 with reliablity "reliable"
+1758443079.2984183 [foxglove_bridge-17] [INFO] [1758443079.291963165] [foxglove_bridge]: [WS] Client 127.0.0.1:47502 disconnected
+1758443079.3247705 [foxglove_bridge-17] [INFO] [1758443079.292155445] [foxglove_bridge]: [WS] Client 127.0.0.1:47502 unadvertising channel 5 due to disconnect
+1758443079.3368218 [foxglove_bridge-17] [INFO] [1758443079.292387124] [foxglove_bridge]: Client (unknown) is no longer advertising /goal_pose (2 subscribers) on channel 5
+1758443079.4908602 [foxglove_bridge-17] [INFO] [1758443079.434504277] [foxglove_bridge]: [WS] Client 127.0.0.1:47502 unadvertising channel 4 due to disconnect
+1758443079.4914436 [foxglove_bridge-17] [INFO] [1758443079.434664434] [foxglove_bridge]: Client (unknown) is no longer advertising /input_pose (0 subscribers) on channel 4
+1758443079.4915757 [foxglove_bridge-17] [INFO] [1758443079.434712771] [foxglove_bridge]: [WS] Client 127.0.0.1:47502 unadvertising channel 3 due to disconnect
+1758443079.4916859 [foxglove_bridge-17] [INFO] [1758443079.434740143] [foxglove_bridge]: Client (unknown) is no longer advertising /initialpose (0 subscribers) on channel 3
+1758443079.4917922 [foxglove_bridge-17] [INFO] [1758443079.434775310] [foxglove_bridge]: [WS] Client 127.0.0.1:47502 unadvertising channel 2 due to disconnect
+1758443079.4920077 [foxglove_bridge-17] [INFO] [1758443079.434800077] [foxglove_bridge]: Client (unknown) is no longer advertising /clicked_point (1 subscribers) on channel 2
+1758443079.4921446 [foxglove_bridge-17] [INFO] [1758443079.434835208] [foxglove_bridge]: [WS] Client 127.0.0.1:47502 unadvertising channel 1 due to disconnect
+1758443079.4922569 [foxglove_bridge-17] [INFO] [1758443079.435736341] [foxglove_bridge]: Client (unknown) is no longer advertising /move_base_simple/goal (0 subscribers) on channel 1
+1758443079.4925709 [foxglove_bridge-17] [INFO] [1758443079.435863284] [foxglove_bridge]: Unsubscribing from topic "/robot_description" (std_msgs/msg/String) on channel 13
+1758443079.4927087 [foxglove_bridge-17] [INFO] [1758443079.435894700] [foxglove_bridge]: Unsubscribing from topic "/received_global_plan" (nav_msgs/msg/Path) on channel 53
+1758443079.4928217 [foxglove_bridge-17] [INFO] [1758443079.435920836] [foxglove_bridge]: Unsubscribing from topic "/pose" (geometry_msgs/msg/PoseWithCovarianceStamped) on channel 46
+1758443079.4941256 [foxglove_bridge-17] [INFO] [1758443079.435944933] [foxglove_bridge]: Unsubscribing from topic "/marker" (visualization_msgs/msg/MarkerArray) on channel 72
+1758443079.4944191 [foxglove_bridge-17] [INFO] [1758443079.435969016] [foxglove_bridge]: Unsubscribing from topic "/map" (nav_msgs/msg/OccupancyGrid) on channel 41
+1758443079.4945319 [foxglove_bridge-17] [INFO] [1758443079.435992728] [foxglove_bridge]: Unsubscribing from topic "/local_plan" (nav_msgs/msg/Path) on channel 70
+1758443079.4984479 [foxglove_bridge-17] [INFO] [1758443079.436017428] [foxglove_bridge]: Unsubscribing from topic "/keepout_polygon" (nav_msgs/msg/OccupancyGrid) on channel 110
+1758443079.4986854 [foxglove_bridge-17] [INFO] [1758443079.436041442] [foxglove_bridge]: Unsubscribing from topic "/tf" (tf2_msgs/msg/TFMessage) on channel 23
+1758443079.4987993 [foxglove_bridge-17] [INFO] [1758443079.436077421] [foxglove_bridge]: Unsubscribing from topic "/visualization_markers" (visualization_msgs/msg/MarkerArray) on channel 62
+1758443079.4989462 [foxglove_bridge-17] [INFO] [1758443079.436103251] [foxglove_bridge]: Unsubscribing from topic "/tf_static" (tf2_msgs/msg/TFMessage) on channel 1
+1758443079.4990623 [foxglove_bridge-17] [INFO] [1758443079.436129696] [foxglove_bridge]: Unsubscribing from topic "/global_costmap/obstacle_layer" (nav_msgs/msg/OccupancyGrid) on channel 94
+1758443079.4991717 [foxglove_bridge-17] [INFO] [1758443079.436156195] [foxglove_bridge]: Unsubscribing from topic "/global_costmap/static_layer" (nav_msgs/msg/OccupancyGrid) on channel 86
+1758443079.4992757 [foxglove_bridge-17] [INFO] [1758443079.436182026] [foxglove_bridge]: Unsubscribing from topic "/local_costmap/published_footprint" (geometry_msgs/msg/PolygonStamped) on channel 57
+1758443079.4993806 [foxglove_bridge-17] [INFO] [1758443079.436207535] [foxglove_bridge]: Unsubscribing from topic "/global_costmap/costmap" (nav_msgs/msg/OccupancyGrid) on channel 92
+1758443079.4994855 [foxglove_bridge-17] [INFO] [1758443079.436232343] [foxglove_bridge]: Unsubscribing from topic "/scan" (sensor_msgs/msg/LaserScan) on channel 5
+1758443079.4995930 [foxglove_bridge-17] [INFO] [1758443079.436256572] [foxglove_bridge]: Unsubscribing from topic "/merged_cloud" (sensor_msgs/msg/PointCloud2) on channel 67
+1758443079.4996974 [foxglove_bridge-17] [INFO] [1758443079.436281694] [foxglove_bridge]: Unsubscribing from topic "/goal_pose" (geometry_msgs/msg/PoseStamped) on channel 106
+1758443079.4998019 [foxglove_bridge-17] [INFO] [1758443079.436310925] [foxglove_bridge]: Unsubscribing from topic "/global_costmap/published_footprint" (geometry_msgs/msg/PolygonStamped) on channel 77
+1758443079.4999051 [foxglove_bridge-17] [INFO] [1758443079.436345727] [foxglove_bridge]: Unsubscribing from topic "/global_costmap/clearing_endpoints" (sensor_msgs/msg/PointCloud2) on channel 93
+1758443079.5000396 [foxglove_bridge-17] [INFO] [1758443079.436373244] [foxglove_bridge]: Unsubscribing from topic "/rosout" (rcl_interfaces/msg/Log) on channel 6
+1758443079.5001574 [foxglove_bridge-17] [INFO] [1758443079.436482189] [foxglove_bridge]: Unsubscribing from topic "/local_costmap/costmap" (nav_msgs/msg/OccupancyGrid) on channel 64
+1758443079.5598526 [foxglove_bridge-17] [INFO] [1758443079.469361421] [foxglove_bridge]: [WS] Unsubscribing from parameter '/slam_toolbox./bond_disable_heartbeat_timeout'.
+1758443079.5605931 [foxglove_bridge-17] [INFO] [1758443079.469542617] [foxglove_bridge]: [WS] Unsubscribing from parameter '/slam_toolbox.angle_variance_penalty'.
+1758443079.5607252 [foxglove_bridge-17] [INFO] [1758443079.469580972] [foxglove_bridge]: [WS] Unsubscribing from parameter '/slam_toolbox.base_frame'.
+1758443079.5608370 [foxglove_bridge-17] [INFO] [1758443079.469612834] [foxglove_bridge]: [WS] Unsubscribing from parameter '/slam_toolbox.ceres_dogleg_type'.
+1758443079.5609553 [foxglove_bridge-17] [INFO] [1758443079.473244097] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.obstacle_layer.scan.expected_update_rate'.
+1758443079.5982516 [foxglove_bridge-17] [INFO] [1758443079.473339006] [foxglove_bridge]: [WS] Unsubscribing from parameter '/slam_toolbox.ceres_loss_function'.
+1758443079.5986798 [foxglove_bridge-17] [INFO] [1758443079.473365175] [foxglove_bridge]: [WS] Unsubscribing from parameter '/slam_toolbox.ceres_trust_strategy'.
+1758443079.5987921 [foxglove_bridge-17] [INFO] [1758443079.473392222] [foxglove_bridge]: [WS] Unsubscribing from parameter '/slam_toolbox.coarse_angle_resolution'.
+1758443079.5988958 [foxglove_bridge-17] [INFO] [1758443079.473417164] [foxglove_bridge]: [WS] Unsubscribing from parameter '/bt_navigator.bt_loop_duration'.
+1758443079.5990000 [foxglove_bridge-17] [INFO] [1758443079.473443104] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.voxel_layer.combination_method'.
+1758443079.6036463 [foxglove_bridge-17] [INFO] [1758443079.473486073] [foxglove_bridge]: [WS] Unsubscribing from parameter '/slam_toolbox.debug_logging'.
+1758443079.6038213 [foxglove_bridge-17] [INFO] [1758443079.473519095] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.obstacle_layer.scan.clearing'.
+1758443079.6039238 [foxglove_bridge-17] [INFO] [1758443079.473543477] [foxglove_bridge]: [WS] Unsubscribing from parameter '/local_costmap/local_costmap.voxel_layer.scan.data_type'.
+1758443079.6040218 [foxglove_bridge-17] [INFO] [1758443079.473569109] [foxglove_bridge]: [WS] Unsubscribing from parameter '/lidar_3d_node.publish_topic'.
+1758443079.6042192 [foxglove_bridge-17] [INFO] [1758443079.473593272] [foxglove_bridge]: [WS] Unsubscribing from parameter '/slam_toolbox.do_loop_closing'.
+1758443079.6043229 [foxglove_bridge-17] [INFO] [1758443079.473617732] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.static_layer.plugin'.
+1758443079.6044240 [foxglove_bridge-17] [INFO] [1758443079.473650129] [foxglove_bridge]: [WS] Unsubscribing from parameter '/slam_toolbox.link_scan_maximum_distance'.
+1758443079.6045227 [foxglove_bridge-17] [INFO] [1758443079.473682354] [foxglove_bridge]: [WS] Unsubscribing from parameter '/slam_toolbox.correlation_search_space_smear_deviation'.
+1758443079.6046205 [foxglove_bridge-17] [INFO] [1758443079.473712411] [foxglove_bridge]: [WS] Unsubscribing from parameter '/slam_toolbox.loop_match_minimum_chain_size'.
+1758443079.6047213 [foxglove_bridge-17] [INFO] [1758443079.473742833] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.bond_heartbeat_period'.
+1758443079.6048260 [foxglove_bridge-17] [INFO] [1758443079.473779543] [foxglove_bridge]: [WS] Unsubscribing from parameter '/slam_toolbox.loop_match_minimum_response_fine'.
+1758443079.6049304 [foxglove_bridge-17] [INFO] [1758443079.473810394] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.inflation_layer.plugin'.
+1758443079.6051619 [foxglove_bridge-17] [INFO] [1758443079.473837053] [foxglove_bridge]: [WS] Unsubscribing from parameter '/slam_toolbox.loop_search_maximum_distance'.
+1758443079.6052639 [foxglove_bridge-17] [INFO] [1758443079.473869514] [foxglove_bridge]: [WS] Unsubscribing from parameter '/slam_toolbox.loop_search_space_dimension'.
+1758443079.6053579 [foxglove_bridge-17] [INFO] [1758443079.473902312] [foxglove_bridge]: [WS] Unsubscribing from parameter '/slam_toolbox.loop_search_space_smear_deviation'.
+1758443079.6054521 [foxglove_bridge-17] [INFO] [1758443079.473931890] [foxglove_bridge]: [WS] Unsubscribing from parameter '/slam_toolbox.start_type_description_service'.
+1758443079.6055446 [foxglove_bridge-17] [INFO] [1758443079.473966387] [foxglove_bridge]: [WS] Unsubscribing from parameter '/lifecycle_manager_static_map.diagnostic_updater.period'.
+1758443079.6056376 [foxglove_bridge-17] [INFO] [1758443079.474001029] [foxglove_bridge]: [WS] Unsubscribing from parameter '/slam_toolbox.map_frame'.
+1758443079.6057303 [foxglove_bridge-17] [INFO] [1758443079.474027582] [foxglove_bridge]: [WS] Unsubscribing from parameter '/local_costmap/local_costmap.voxel_layer.z_voxels'.
+1758443079.6058238 [foxglove_bridge-17] [INFO] [1758443079.474074962] [foxglove_bridge]: [WS] Unsubscribing from parameter '/lifecycle_manager_navigation./bond_disable_heartbeat_timeout'.
+1758443079.6059363 [foxglove_bridge-17] [INFO] [1758443079.474104589] [foxglove_bridge]: [WS] Unsubscribing from parameter '/waypoint_follower.wait_at_waypoint.waypoint_pause_duration'.
+1758443079.6060348 [foxglove_bridge-17] [INFO] [1758443079.474234012] [foxglove_bridge]: [WS] Unsubscribing from parameter '/local_costmap/local_costmap.voxel_layer.scan.inf_is_valid'.
+1758443079.6061413 [foxglove_bridge-17] [INFO] [1758443079.474268751] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.obstacle_layer.footprint_clearing_enabled'.
+1758443079.6062393 [foxglove_bridge-17] [INFO] [1758443079.474297571] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.filters'.
+1758443079.6063387 [foxglove_bridge-17] [INFO] [1758443079.474324281] [foxglove_bridge]: [WS] Unsubscribing from parameter '/slam_toolbox.max_laser_range'.
+1758443079.6065285 [foxglove_bridge-17] [INFO] [1758443079.474356155] [foxglove_bridge]: [WS] Unsubscribing from parameter '/slam_toolbox.min_pass_through'.
+1758443079.6066284 [foxglove_bridge-17] [INFO] [1758443079.474385864] [foxglove_bridge]: [WS] Unsubscribing from parameter '/local_costmap/local_costmap.voxel_layer.combination_method'.
+1758443079.6067252 [foxglove_bridge-17] [INFO] [1758443079.474415328] [foxglove_bridge]: [WS] Unsubscribing from parameter '/slam_toolbox.minimum_angle_penalty'.
+1758443079.6068223 [foxglove_bridge-17] [INFO] [1758443079.474440572] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.voxel_layer.scan.inf_is_valid'.
+1758443079.6069179 [foxglove_bridge-17] [INFO] [1758443079.474465956] [foxglove_bridge]: [WS] Unsubscribing from parameter '/slam_toolbox.minimum_distance_penalty'.
+1758443079.6070144 [foxglove_bridge-17] [INFO] [1758443079.474488955] [foxglove_bridge]: [WS] Unsubscribing from parameter '/local_costmap/local_costmap.voxel_layer.scan.min_obstacle_height'.
+1758443079.6071277 [foxglove_bridge-17] [INFO] [1758443079.474512160] [foxglove_bridge]: [WS] Unsubscribing from parameter '/slam_toolbox.minimum_travel_heading'.
+1758443079.6072235 [foxglove_bridge-17] [INFO] [1758443079.474533882] [foxglove_bridge]: [WS] Unsubscribing from parameter '/slam_toolbox.odom_frame'.
+1758443079.6073208 [foxglove_bridge-17] [INFO] [1758443079.474556074] [foxglove_bridge]: [WS] Unsubscribing from parameter '/slam_toolbox.paused_processing'.
+1758443079.6074173 [foxglove_bridge-17] [INFO] [1758443079.474581872] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.static_layer.enabled'.
+1758443079.6075261 [foxglove_bridge-17] [INFO] [1758443079.474607528] [foxglove_bridge]: [WS] Unsubscribing from parameter '/slam_toolbox.stack_size_to_use'.
+1758443079.6076236 [foxglove_bridge-17] [INFO] [1758443079.474637962] [foxglove_bridge]: [WS] Unsubscribing from parameter '/slam_toolbox.qos_overrides./clock.subscription.durability'.
+1758443079.6077216 [foxglove_bridge-17] [INFO] [1758443079.474667798] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.observation_sources'.
+1758443079.6078186 [foxglove_bridge-17] [INFO] [1758443079.474697684] [foxglove_bridge]: [WS] Unsubscribing from parameter '/slam_toolbox.use_response_expansion'.
+1758443079.6079164 [foxglove_bridge-17] [INFO] [1758443079.474729662] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.voxel_layer.scan.topic'.
+1758443079.6080153 [foxglove_bridge-17] [INFO] [1758443079.474757869] [foxglove_bridge]: [WS] Unsubscribing from parameter '/local_costmap/local_costmap.inflation_layer.enabled'.
+1758443079.6081405 [foxglove_bridge-17] [INFO] [1758443079.474784395] [foxglove_bridge]: [WS] Unsubscribing from parameter '/slam_toolbox.resolution'.
+1758443079.6082368 [foxglove_bridge-17] [INFO] [1758443079.474811320] [foxglove_bridge]: [WS] Unsubscribing from parameter '/local_costmap/local_costmap.resolution'.
+1758443079.6083539 [foxglove_bridge-17] [INFO] [1758443079.474839512] [foxglove_bridge]: [WS] Unsubscribing from parameter '/local_costmap/local_costmap.lethal_cost_threshold'.
+1758443079.6084549 [foxglove_bridge-17] [INFO] [1758443079.474868685] [foxglove_bridge]: [WS] Unsubscribing from parameter '/slam_toolbox.scan_buffer_size'.
+1758443079.6085553 [foxglove_bridge-17] [INFO] [1758443079.474908835] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.voxel_layer.unknown_threshold'.
+1758443079.6086566 [foxglove_bridge-17] [INFO] [1758443079.474939542] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.obstacle_layer.plugin'.
+1758443079.6087582 [foxglove_bridge-17] [INFO] [1758443079.474968375] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.use_maximum'.
+1758443079.6088569 [foxglove_bridge-17] [INFO] [1758443079.474993892] [foxglove_bridge]: [WS] Unsubscribing from parameter '/slam_toolbox.throttle_scans'.
+1758443079.6089585 [foxglove_bridge-17] [INFO] [1758443079.475023493] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.rolling_window'.
+1758443079.7248521 [foxglove_bridge-17] [INFO] [1758443079.514242954] [foxglove_bridge]: [WS] Unsubscribing from parameter '/slam_toolbox.ceres_preconditioner'.
+1758443079.7284954 [foxglove_bridge-17] [INFO] [1758443079.514427740] [foxglove_bridge]: [WS] Unsubscribing from parameter '/slam_toolbox.transform_timeout'.
+1758443079.7357116 [foxglove_bridge-17] [INFO] [1758443079.514558902] [foxglove_bridge]: [WS] Unsubscribing from parameter '/slam_toolbox.use_lifecycle_manager'.
+1758443079.7362866 [foxglove_bridge-17] [INFO] [1758443079.514588895] [foxglove_bridge]: [WS] Unsubscribing from parameter '/slam_toolbox.use_map_saver'.
+1758443079.7364683 [foxglove_bridge-17] [INFO] [1758443079.514617991] [foxglove_bridge]: [WS] Unsubscribing from parameter '/local_costmap/local_costmap.origin_y'.
+1758443079.7372544 [foxglove_bridge-17] [INFO] [1758443079.514648861] [foxglove_bridge]: [WS] Unsubscribing from parameter '/slam_toolbox.use_scan_barycenter'.
+1758443079.7376463 [foxglove_bridge-17] [INFO] [1758443079.514680623] [foxglove_bridge]: [WS] Unsubscribing from parameter '/slam_toolbox.use_sim_time'.
+1758443079.7378817 [foxglove_bridge-17] [INFO] [1758443079.514714444] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.obstacle_layer.scan.observation_persistence'.
+1758443079.7386310 [foxglove_bridge-17] [INFO] [1758443079.514745265] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.obstacle_layer.observation_sources'.
+1758443079.7404912 [foxglove_bridge-17] [INFO] [1758443079.514789153] [foxglove_bridge]: [WS] Unsubscribing from parameter '/bt_navigator.qos_overrides./tf_static.subscription.depth'.
+1758443079.7437522 [foxglove_bridge-17] [INFO] [1758443079.514840523] [foxglove_bridge]: [WS] Unsubscribing from parameter '/local_costmap/local_costmap.robot_base_frame'.
+1758443079.7439969 [foxglove_bridge-17] [INFO] [1758443079.514877362] [foxglove_bridge]: [WS] Unsubscribing from parameter '/polygon_node.use_sim_time'.
+1758443079.7441342 [foxglove_bridge-17] [INFO] [1758443079.514908989] [foxglove_bridge]: [WS] Unsubscribing from parameter '/local_costmap/local_costmap.qos_overrides./clock.subscription.durability'.
+1758443079.7442551 [foxglove_bridge-17] [INFO] [1758443079.514947248] [foxglove_bridge]: [WS] Unsubscribing from parameter '/local_costmap/local_costmap./bond_disable_heartbeat_timeout'.
+1758443079.7443647 [foxglove_bridge-17] [INFO] [1758443079.514980009] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.map_vis_z'.
+1758443079.8203802 [foxglove_bridge-17] [INFO] [1758443079.515013384] [foxglove_bridge]: [WS] Unsubscribing from parameter '/local_costmap/local_costmap.filters'.
+1758443079.8671060 [foxglove_bridge-17] [INFO] [1758443079.532449755] [foxglove_bridge]: [WS] Unsubscribing from parameter '/local_costmap/local_costmap.footprint'.
+1758443079.8676722 [foxglove_bridge-17] [INFO] [1758443079.532781178] [foxglove_bridge]: [WS] Unsubscribing from parameter '/local_costmap/local_costmap.height'.
+1758443079.8727953 [foxglove_bridge-17] [INFO] [1758443079.532828026] [foxglove_bridge]: [WS] Unsubscribing from parameter '/local_costmap/local_costmap.inflation_layer.inflate_around_unknown'.
+1758443079.8830390 [foxglove_bridge-17] [INFO] [1758443079.532866811] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.trinary_costmap'.
+1758443079.8956523 [foxglove_bridge-17] [INFO] [1758443079.532912204] [foxglove_bridge]: [WS] Unsubscribing from parameter '/local_costmap/local_costmap.inflation_layer.inflate_unknown'.
+1758443079.8958654 [foxglove_bridge-17] [INFO] [1758443079.532954866] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.height'.
+1758443079.8975253 [foxglove_bridge-17] [INFO] [1758443079.532988549] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.static_layer.subscribe_to_updates'.
+1758443079.9028935 [foxglove_bridge-17] [INFO] [1758443079.533029358] [foxglove_bridge]: [WS] Unsubscribing from parameter '/local_costmap/local_costmap.plugins'.
+1758443079.9059713 [foxglove_bridge-17] [INFO] [1758443079.533082680] [foxglove_bridge]: [WS] Unsubscribing from parameter '/lifecycle_manager_static_map.node_names'.
+1758443079.9100318 [foxglove_bridge-17] [INFO] [1758443079.533126587] [foxglove_bridge]: [WS] Unsubscribing from parameter '/local_costmap/local_costmap.qos_overrides./clock.subscription.depth'.
+1758443079.9145503 [foxglove_bridge-17] [INFO] [1758443079.533168863] [foxglove_bridge]: [WS] Unsubscribing from parameter '/local_costmap/local_costmap.rolling_window'.
+1758443079.9244215 [foxglove_bridge-17] [INFO] [1758443079.533203856] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.voxel_layer.publish_voxel_map'.
+1758443079.9259193 [foxglove_bridge-17] [INFO] [1758443079.533229336] [foxglove_bridge]: [WS] Unsubscribing from parameter '/local_costmap/local_costmap.track_unknown_space'.
+1758443079.9272673 [foxglove_bridge-17] [INFO] [1758443079.533264122] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.static_layer.map_subscribe_transient_local'.
+1758443079.9359810 [foxglove_bridge-17] [INFO] [1758443079.533296170] [foxglove_bridge]: [WS] Unsubscribing from parameter '/local_costmap/local_costmap.trinary_costmap'.
+1758443079.9417379 [foxglove_bridge-17] [INFO] [1758443079.533341332] [foxglove_bridge]: [WS] Unsubscribing from parameter '/local_costmap/local_costmap.unknown_cost_value'.
+1758443079.9448676 [foxglove_bridge-17] [INFO] [1758443079.533507808] [foxglove_bridge]: [WS] Unsubscribing from parameter '/bt_navigator.default_server_timeout'.
+1758443079.9543083 [foxglove_bridge-17] [INFO] [1758443079.533547951] [foxglove_bridge]: [WS] Unsubscribing from parameter '/local_costmap/local_costmap.update_frequency'.
+1758443079.9564364 [foxglove_bridge-17] [INFO] [1758443079.533583493] [foxglove_bridge]: [WS] Unsubscribing from parameter '/local_costmap/local_costmap.use_maximum'.
+1758443079.9594612 [foxglove_bridge-17] [INFO] [1758443079.533616517] [foxglove_bridge]: [WS] Unsubscribing from parameter '/local_costmap/local_costmap.voxel_layer.enabled'.
+1758443079.9615343 [foxglove_bridge-17] [INFO] [1758443079.533650250] [foxglove_bridge]: [WS] Unsubscribing from parameter '/lifecycle_manager_static_map.qos_overrides./parameter_events.publisher.reliability'.
+1758443079.9649730 [foxglove_bridge-17] [INFO] [1758443079.533689327] [foxglove_bridge]: [WS] Unsubscribing from parameter '/bt_navigator.qos_overrides./tf_static.subscription.history'.
+1758443079.9661975 [foxglove_bridge-17] [INFO] [1758443079.533727897] [foxglove_bridge]: [WS] Unsubscribing from parameter '/local_costmap/local_costmap.voxel_layer.footprint_clearing_enabled'.
+1758443079.9669428 [foxglove_bridge-17] [INFO] [1758443079.533763368] [foxglove_bridge]: [WS] Unsubscribing from parameter '/local_costmap/local_costmap.voxel_layer.max_obstacle_height'.
+1758443079.9676967 [foxglove_bridge-17] [INFO] [1758443079.533798751] [foxglove_bridge]: [WS] Unsubscribing from parameter '/local_costmap/local_costmap.voxel_layer.min_obstacle_height'.
+1758443079.9695230 [foxglove_bridge-17] [INFO] [1758443079.533831805] [foxglove_bridge]: [WS] Unsubscribing from parameter '/lifecycle_manager_static_map.qos_overrides./parameter_events.publisher.depth'.
+1758443079.9719179 [foxglove_bridge-17] [INFO] [1758443079.533864429] [foxglove_bridge]: [WS] Unsubscribing from parameter '/local_costmap/local_costmap.voxel_layer.plugin'.
+1758443079.9729609 [foxglove_bridge-17] [INFO] [1758443079.533893604] [foxglove_bridge]: [WS] Unsubscribing from parameter '/local_costmap/local_costmap.voxel_layer.scan.obstacle_max_range'.
+1758443079.9764569 [foxglove_bridge-17] [INFO] [1758443079.533927333] [foxglove_bridge]: [WS] Unsubscribing from parameter '/local_costmap/local_costmap.voxel_layer.scan.expected_update_rate'.
+1758443079.9782145 [foxglove_bridge-17] [INFO] [1758443079.533953407] [foxglove_bridge]: [WS] Unsubscribing from parameter '/local_costmap/local_costmap.voxel_layer.unknown_threshold'.
+1758443079.9818358 [foxglove_bridge-17] [INFO] [1758443079.533981974] [foxglove_bridge]: [WS] Unsubscribing from parameter '/bt_navigator.qos_overrides./tf.subscription.durability'.
+1758443079.9829257 [foxglove_bridge-17] [INFO] [1758443079.534003531] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.footprint'.
+1758443079.9852607 [foxglove_bridge-17] [INFO] [1758443079.534032824] [foxglove_bridge]: [WS] Unsubscribing from parameter '/bt_navigator.action_server_result_timeout'.
+1758443079.9867907 [foxglove_bridge-17] [INFO] [1758443079.541994598] [foxglove_bridge]: [WS] Unsubscribing from parameter '/local_costmap/local_costmap.qos_overrides./clock.subscription.history'.
+1758443079.9918063 [foxglove_bridge-17] [INFO] [1758443079.542181083] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.footprint_padding'.
+1758443079.9928961 [foxglove_bridge-17] [INFO] [1758443079.542213670] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.global_frame'.
+1758443079.9936831 [foxglove_bridge-17] [INFO] [1758443079.542242837] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.inflation_layer.inflation_radius'.
+1758443079.9979959 [foxglove_bridge-17] [INFO] [1758443079.542273196] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.inflation_layer.cost_scaling_factor'.
+1758443079.9985199 [foxglove_bridge-17] [INFO] [1758443079.542337999] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.inflation_layer.enabled'.
+1758443079.9992821 [foxglove_bridge-17] [INFO] [1758443079.542374532] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.inflation_layer.inflate_around_unknown'.
+1758443079.9996212 [foxglove_bridge-17] [INFO] [1758443079.542413508] [foxglove_bridge]: [WS] Unsubscribing from parameter '/local_costmap/local_costmap.voxel_layer.scan.clearing'.
+1758443080.0013845 [foxglove_bridge-17] [INFO] [1758443079.542456402] [foxglove_bridge]: [WS] Unsubscribing from parameter '/slam_toolbox.transform_publish_period'.
+1758443080.0026653 [foxglove_bridge-17] [INFO] [1758443079.542490697] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.inflation_layer.inflate_unknown'.
+1758443080.0077784 [foxglove_bridge-17] [INFO] [1758443079.542631798] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.keepout_filter.enabled'.
+1758443080.0081725 [foxglove_bridge-17] [INFO] [1758443079.542670233] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.keepout_filter.filter_info_topic'.
+1758443080.0108285 [foxglove_bridge-17] [INFO] [1758443079.542815522] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.keepout_filter.transform_tolerance'.
+1758443080.0127506 [foxglove_bridge-17] [INFO] [1758443079.542846215] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.transform_tolerance'.
+1758443080.0152683 [foxglove_bridge-17] [INFO] [1758443079.542873988] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.lethal_cost_threshold'.
+1758443080.0187817 [foxglove_bridge-17] [INFO] [1758443079.542900913] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.static_layer.map_topic'.
+1758443080.0218163 [foxglove_bridge-17] [INFO] [1758443079.542926034] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.map_topic'.
+1758443080.0230250 [foxglove_bridge-17] [INFO] [1758443079.542950366] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.unknown_cost_value'.
+1758443080.0249898 [foxglove_bridge-17] [INFO] [1758443079.542974953] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.obstacle_layer.scan.max_obstacle_height'.
+1758443080.0258598 [foxglove_bridge-17] [INFO] [1758443079.542999187] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.obstacle_layer.scan.marking'.
+1758443080.0262499 [foxglove_bridge-17] [INFO] [1758443079.543022586] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.obstacle_layer.scan.raytrace_min_range'.
+1758443080.0267715 [foxglove_bridge-17] [INFO] [1758443079.543065743] [foxglove_bridge]: [WS] Unsubscribing from parameter '/polygon_to_occupancy_grid.use_sim_time'.
+1758443080.0275283 [foxglove_bridge-17] [INFO] [1758443079.543099165] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.obstacle_layer.scan.sensor_frame'.
+1758443080.0284564 [foxglove_bridge-17] [INFO] [1758443079.543134674] [foxglove_bridge]: [WS] Unsubscribing from parameter '/lidar_3d_node.queue_size'.
+1758443080.0303779 [foxglove_bridge-17] [INFO] [1758443079.543169216] [foxglove_bridge]: [WS] Unsubscribing from parameter '/local_costmap/local_costmap.voxel_layer.origin_z'.
+1758443080.0336974 [foxglove_bridge-17] [INFO] [1758443079.543208052] [foxglove_bridge]: [WS] Unsubscribing from parameter '/lidar_3d_node.slop'.
+1758443080.0347931 [foxglove_bridge-17] [INFO] [1758443079.543248479] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.qos_overrides./clock.subscription.durability'.
+1758443080.0366731 [foxglove_bridge-17] [INFO] [1758443079.543286624] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.qos_overrides./clock.subscription.history'.
+1758443080.0370958 [foxglove_bridge-17] [INFO] [1758443079.543321179] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.robot_base_frame'.
+1758443080.0375917 [foxglove_bridge-17] [INFO] [1758443079.543349740] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.use_sim_time'.
+1758443080.0382071 [foxglove_bridge-17] [INFO] [1758443079.543403194] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.voxel_layer.enabled'.
+1758443080.0388563 [foxglove_bridge-17] [INFO] [1758443079.543437735] [foxglove_bridge]: [WS] Unsubscribing from parameter '/lifecycle_manager_static_map.diagnostic_updater.use_fqn'.
+1758443080.0416510 [foxglove_bridge-17] [INFO] [1758443079.543469899] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.static_layer.transform_tolerance'.
+1758443080.0431376 [foxglove_bridge-17] [INFO] [1758443079.543498640] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.voxel_layer.max_obstacle_height'.
+1758443080.0433064 [foxglove_bridge-17] [INFO] [1758443079.543533085] [foxglove_bridge]: [WS] Unsubscribing from parameter '/slam_toolbox.enable_interactive_mode'.
+1758443080.0434315 [foxglove_bridge-17] [INFO] [1758443079.543567047] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.start_type_description_service'.
+1758443080.0435822 [foxglove_bridge-17] [INFO] [1758443079.543599561] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.voxel_layer.min_obstacle_height'.
+1758443080.0437105 [foxglove_bridge-17] [INFO] [1758443079.543629235] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.voxel_layer.plugin'.
+1758443080.0440354 [foxglove_bridge-17] [INFO] [1758443079.543661839] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.voxel_layer.scan.clearing'.
+1758443080.0453129 [foxglove_bridge-17] [INFO] [1758443079.543690247] [foxglove_bridge]: [WS] Unsubscribing from parameter '/slam_toolbox.loop_match_maximum_variance_coarse'.
+1758443080.0462577 [foxglove_bridge-17] [INFO] [1758443079.543723972] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.voxel_layer.scan.data_type'.
+1758443080.0471377 [foxglove_bridge-17] [INFO] [1758443079.543809962] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.voxel_layer.scan.obstacle_max_range'.
+1758443080.0477583 [foxglove_bridge-17] [INFO] [1758443079.543854874] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.voxel_layer.scan.sensor_frame'.
+1758443080.0480838 [foxglove_bridge-17] [INFO] [1758443079.543888369] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.voxel_layer.z_resolution'.
+1758443080.0487990 [foxglove_bridge-17] [INFO] [1758443079.543922689] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.voxel_layer.z_voxels'.
+1758443080.0496259 [foxglove_bridge-17] [INFO] [1758443079.543955943] [foxglove_bridge]: [WS] Unsubscribing from parameter '/slam_toolbox.coarse_search_angle_offset'.
+1758443080.0512161 [foxglove_bridge-17] [INFO] [1758443079.543985758] [foxglove_bridge]: [WS] Unsubscribing from parameter '/bt_navigator.qos_overrides./tf.subscription.history'.
+1758443080.0532820 [foxglove_bridge-17] [INFO] [1758443079.544018518] [foxglove_bridge]: [WS] Unsubscribing from parameter '/lifecycle_manager_static_map.autostart'.
+1758443080.0547545 [foxglove_bridge-17] [INFO] [1758443079.544076841] [foxglove_bridge]: [WS] Unsubscribing from parameter '/lifecycle_manager_static_map.qos_overrides./parameter_events.publisher.durability'.
+1758443080.0568700 [foxglove_bridge-17] [INFO] [1758443079.544113089] [foxglove_bridge]: [WS] Unsubscribing from parameter '/lifecycle_manager_static_map.qos_overrides./parameter_events.publisher.history'.
+1758443080.0578918 [foxglove_bridge-17] [INFO] [1758443079.544150013] [foxglove_bridge]: [WS] Unsubscribing from parameter '/lifecycle_manager_static_map.use_sim_time'.
+1758443080.0600970 [foxglove_bridge-17] [INFO] [1758443079.544186861] [foxglove_bridge]: [WS] Unsubscribing from parameter '/filter_info_publisher.start_type_description_service'.
+1758443080.0634198 [foxglove_bridge-17] [INFO] [1758443079.544220290] [foxglove_bridge]: [WS] Unsubscribing from parameter '/bt_navigator.error_code_names'.
+1758443080.0686550 [foxglove_bridge-17] [INFO] [1758443079.544250636] [foxglove_bridge]: [WS] Unsubscribing from parameter '/local_costmap/local_costmap.voxel_layer.publish_voxel_map'.
+1758443080.0706866 [foxglove_bridge-17] [INFO] [1758443079.544283234] [foxglove_bridge]: [WS] Unsubscribing from parameter '/bt_navigator.qos_overrides./tf.subscription.reliability'.
+1758443080.0711470 [foxglove_bridge-17] [INFO] [1758443079.544325499] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.obstacle_layer.scan.data_type'.
+1758443080.0715373 [foxglove_bridge-17] [INFO] [1758443079.544354660] [foxglove_bridge]: [WS] Unsubscribing from parameter '/bt_navigator.wait_for_service_timeout'.
+1758443080.0717061 [foxglove_bridge-17] [INFO] [1758443079.544402743] [foxglove_bridge]: [WS] Unsubscribing from parameter '/polygon_to_occupancy_grid.start_type_description_service'.
+1758443080.0719810 [foxglove_bridge-17] [INFO] [1758443079.544440295] [foxglove_bridge]: [WS] Unsubscribing from parameter '/lidar_3d_node.scan_topic'.
+1758443080.0723472 [foxglove_bridge-17] [INFO] [1758443079.544479888] [foxglove_bridge]: [WS] Unsubscribing from parameter '/lidar_3d_node.vertical_frame_override'.
+1758443080.0729098 [foxglove_bridge-17] [INFO] [1758443079.544517579] [foxglove_bridge]: [WS] Unsubscribing from parameter '/lidar_3d_node.target_frame'.
+1758443080.0731759 [foxglove_bridge-17] [INFO] [1758443079.544555679] [foxglove_bridge]: [WS] Unsubscribing from parameter '/local_costmap/local_costmap.qos_overrides./clock.subscription.reliability'.
+1758443080.0740826 [foxglove_bridge-17] [INFO] [1758443079.544588345] [foxglove_bridge]: [WS] Unsubscribing from parameter '/lidar_3d_node.point_scale'.
+1758443080.0747750 [foxglove_bridge-17] [INFO] [1758443079.544620738] [foxglove_bridge]: [WS] Unsubscribing from parameter '/position_aggregator_node.use_sim_time'.
+1758443080.0751171 [foxglove_bridge-17] [INFO] [1758443079.544651938] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate9.qos_overrides./model/gate9/odometry.publisher.history'.
+1758443080.0758255 [foxglove_bridge-17] [INFO] [1758443079.544686774] [foxglove_bridge]: [WS] Unsubscribing from parameter '/ros_gz_bridge.config_file'.
+1758443080.0771205 [foxglove_bridge-17] [INFO] [1758443079.544723427] [foxglove_bridge]: [WS] Unsubscribing from parameter '/local_costmap/local_costmap.voxel_layer.scan.max_obstacle_height'.
+1758443080.0777938 [foxglove_bridge-17] [INFO] [1758443079.544756365] [foxglove_bridge]: [WS] Unsubscribing from parameter '/slam_toolbox.ceres_linear_solver'.
+1758443080.0784812 [foxglove_bridge-17] [INFO] [1758443079.544791980] [foxglove_bridge]: [WS] Unsubscribing from parameter '/bt_navigator.qos_overrides./tf_static.subscription.reliability'.
+1758443080.0801210 [foxglove_bridge-17] [INFO] [1758443079.544829878] [foxglove_bridge]: [WS] Unsubscribing from parameter '/ros_gz_bridge.expand_gz_topic_names'.
+1758443080.0805099 [foxglove_bridge-17] [INFO] [1758443079.544865876] [foxglove_bridge]: [WS] Unsubscribing from parameter '/ros_gz_bridge.lazy'.
+1758443080.0809953 [foxglove_bridge-17] [INFO] [1758443079.545009357] [foxglove_bridge]: [WS] Unsubscribing from parameter '/ros_gz_bridge.override_timestamps_with_wall_time'.
+1758443080.0816343 [foxglove_bridge-17] [INFO] [1758443079.545073019] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.FollowPath.decel_lim_y'.
+1758443080.0823724 [foxglove_bridge-17] [INFO] [1758443079.545105974] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_robot_3.qos_overrides./model/robot_3/odometry.publisher.durability'.
+1758443080.0830352 [foxglove_bridge-17] [INFO] [1758443079.545138675] [foxglove_bridge]: [WS] Unsubscribing from parameter '/ros_gz_bridge.qos_overrides./clock.publisher.durability'.
+1758443080.0846336 [foxglove_bridge-17] [INFO] [1758443079.545166123] [foxglove_bridge]: [WS] Unsubscribing from parameter '/ros_gz_bridge.qos_overrides./clock.publisher.liveliness'.
+1758443080.0851984 [foxglove_bridge-17] [INFO] [1758443079.545191399] [foxglove_bridge]: [WS] Unsubscribing from parameter '/ros_gz_bridge.qos_overrides./clock.publisher.reliability'.
+1758443080.0854053 [foxglove_bridge-17] [INFO] [1758443079.545218439] [foxglove_bridge]: [WS] Unsubscribing from parameter '/ros_gz_bridge.qos_overrides./cmd_vel.subscription.history'.
+1758443080.0857866 [foxglove_bridge-17] [INFO] [1758443079.545245265] [foxglove_bridge]: [WS] Unsubscribing from parameter '/ros_gz_bridge.qos_overrides./cmd_vel.subscription.reliability'.
+1758443080.0865352 [foxglove_bridge-17] [INFO] [1758443079.545269605] [foxglove_bridge]: [WS] Unsubscribing from parameter '/local_costmap/local_costmap.inflation_layer.plugin'.
+1758443080.0874543 [foxglove_bridge-17] [INFO] [1758443079.545291592] [foxglove_bridge]: [WS] Unsubscribing from parameter '/ros_gz_bridge.qos_overrides./imu.publisher.deadline'.
+1758443080.0920823 [foxglove_bridge-17] [INFO] [1758443079.545313203] [foxglove_bridge]: [WS] Unsubscribing from parameter '/ros_gz_bridge.qos_overrides./imu.publisher.depth'.
+1758443080.0941246 [foxglove_bridge-17] [INFO] [1758443079.545342268] [foxglove_bridge]: [WS] Unsubscribing from parameter '/ros_gz_bridge.qos_overrides./imu.publisher.durability'.
+1758443080.0952766 [foxglove_bridge-17] [INFO] [1758443079.545365162] [foxglove_bridge]: [WS] Unsubscribing from parameter '/slam_toolbox.map_file_name'.
+1758443080.1057057 [foxglove_bridge-17] [INFO] [1758443079.545392285] [foxglove_bridge]: [WS] Unsubscribing from parameter '/docking_server.dock_backwards'.
+1758443080.1060169 [foxglove_bridge-17] [INFO] [1758443079.545426118] [foxglove_bridge]: [WS] Unsubscribing from parameter '/ros_gz_bridge.qos_overrides./imu.publisher.history'.
+1758443080.1063440 [foxglove_bridge-17] [INFO] [1758443079.545453880] [foxglove_bridge]: [WS] Unsubscribing from parameter '/ros_gz_bridge.qos_overrides./imu.publisher.reliability'.
+1758443080.1069355 [foxglove_bridge-17] [INFO] [1758443079.545492122] [foxglove_bridge]: [WS] Unsubscribing from parameter '/local_costmap/local_costmap.keepout_filter.filter_info_topic'.
+1758443080.1073029 [foxglove_bridge-17] [INFO] [1758443079.545516275] [foxglove_bridge]: [WS] Unsubscribing from parameter '/ros_gz_bridge.qos_overrides./joint_states.publisher.deadline'.
+1758443080.1128750 [foxglove_bridge-17] [INFO] [1758443079.545542137] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate2.qos_overrides./model/gate2/odometry.publisher.history'.
+1758443080.1189048 [foxglove_bridge-17] [INFO] [1758443079.545568572] [foxglove_bridge]: [WS] Unsubscribing from parameter '/slam_toolbox.map_start_at_dock'.
+1758443080.1314049 [foxglove_bridge-17] [INFO] [1758443079.545591661] [foxglove_bridge]: [WS] Unsubscribing from parameter '/ros_gz_bridge.qos_overrides./joint_states.publisher.depth'.
+1758443080.1479518 [foxglove_bridge-17] [INFO] [1758443079.545616418] [foxglove_bridge]: [WS] Unsubscribing from parameter '/velocity_smoother.bond_heartbeat_period'.
+1758443080.1489592 [foxglove_bridge-17] [INFO] [1758443079.545642001] [foxglove_bridge]: [WS] Unsubscribing from parameter '/ros_gz_bridge.qos_overrides./joint_states.publisher.liveliness'.
+1758443080.1663904 [foxglove_bridge-17] [INFO] [1758443079.545672658] [foxglove_bridge]: [WS] Unsubscribing from parameter '/ros_gz_bridge.qos_overrides./joint_states.publisher.reliability'.
+1758443080.1716368 [foxglove_bridge-17] [INFO] [1758443079.545700604] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.initial_transform_timeout'.
+1758443080.1887939 [foxglove_bridge-17] [INFO] [1758443079.545726268] [foxglove_bridge]: [WS] Unsubscribing from parameter '/smoother_server.start_type_description_service'.
+1758443080.1889982 [foxglove_bridge-17] [INFO] [1758443079.545752641] [foxglove_bridge]: [WS] Unsubscribing from parameter '/static_map_server.qos_overrides./clock.subscription.durability'.
+1758443080.1896501 [foxglove_bridge-17] [INFO] [1758443079.545780135] [foxglove_bridge]: [WS] Unsubscribing from parameter '/slam_toolbox.fine_search_angle_offset'.
+1758443080.1955113 [foxglove_bridge-17] [INFO] [1758443079.545805132] [foxglove_bridge]: [WS] Unsubscribing from parameter '/ros_gz_bridge.qos_overrides./odom.publisher.durability'.
+1758443080.2068856 [foxglove_bridge-17] [INFO] [1758443079.545833787] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_burger.subscription_heartbeat'.
+1758443080.2403786 [foxglove_bridge-17] [INFO] [1758443079.545953564] [foxglove_bridge]: [WS] Unsubscribing from parameter '/behavior_server.qos_overrides./clock.subscription.reliability'.
+1758443080.2405736 [foxglove_bridge-17] [INFO] [1758443079.546021224] [foxglove_bridge]: [WS] Unsubscribing from parameter '/slam_toolbox.use_scan_matching'.
+1758443080.2407002 [foxglove_bridge-17] [INFO] [1758443079.546069608] [foxglove_bridge]: [WS] Unsubscribing from parameter '/ros_gz_bridge.qos_overrides./odom.publisher.history'.
+1758443080.2437184 [foxglove_bridge-17] [INFO] [1758443079.546099035] [foxglove_bridge]: [WS] Unsubscribing from parameter '/ros_gz_bridge.qos_overrides./odom.publisher.liveliness'.
+1758443080.3334012 [foxglove_bridge-17] [INFO] [1758443079.546124966] [foxglove_bridge]: [WS] Unsubscribing from parameter '/ros_gz_bridge.qos_overrides./odom.publisher.reliability'.
+1758443080.3335536 [foxglove_bridge-17] [INFO] [1758443079.546170315] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.obstacle_layer.scan.min_obstacle_height'.
+1758443080.3336637 [foxglove_bridge-17] [INFO] [1758443079.546238923] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.voxel_layer.mark_threshold'.
+1758443080.3337767 [foxglove_bridge-17] [INFO] [1758443079.546267965] [foxglove_bridge]: [WS] Unsubscribing from parameter '/ros_gz_bridge.qos_overrides./parameter_events.publisher.depth'.
+1758443080.3338842 [foxglove_bridge-17] [INFO] [1758443079.546321524] [foxglove_bridge]: [WS] Unsubscribing from parameter '/ros_gz_bridge.qos_overrides./parameter_events.publisher.durability'.
+1758443080.3339901 [foxglove_bridge-17] [INFO] [1758443079.546349836] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.use_realtime_priority'.
+1758443080.3456659 [foxglove_bridge-17] [INFO] [1758443079.546374037] [foxglove_bridge]: [WS] Unsubscribing from parameter '/local_costmap/local_costmap.voxel_layer.mark_threshold'.
+1758443080.3459437 [foxglove_bridge-17] [INFO] [1758443079.546416142] [foxglove_bridge]: [WS] Unsubscribing from parameter '/ros_gz_bridge.qos_overrides./parameter_events.publisher.reliability'.
+1758443080.3460982 [foxglove_bridge-17] [INFO] [1758443079.546440885] [foxglove_bridge]: [WS] Unsubscribing from parameter '/smoother_server.transform_tolerance'.
+1758443080.3462126 [foxglove_bridge-17] [INFO] [1758443079.546490182] [foxglove_bridge]: [WS] Unsubscribing from parameter '/ros_gz_bridge.qos_overrides./scan.publisher.deadline'.
+1758443080.3463209 [foxglove_bridge-17] [INFO] [1758443079.546517418] [foxglove_bridge]: [WS] Unsubscribing from parameter '/ros_gz_bridge.qos_overrides./scan.publisher.history'.
+1758443080.3464360 [foxglove_bridge-17] [INFO] [1758443079.546557738] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate4.qos_overrides./model/gate4/odometry.publisher.durability'.
+1758443080.3465400 [foxglove_bridge-17] [INFO] [1758443079.546587073] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate2.qos_overrides./model/gate2/odometry.publisher.durability'.
+1758443080.3466408 [foxglove_bridge-17] [INFO] [1758443079.546774072] [foxglove_bridge]: [WS] Unsubscribing from parameter '/ros_gz_bridge.qos_overrides./scan.publisher.reliability'.
+1758443080.3467429 [foxglove_bridge-17] [INFO] [1758443079.546819809] [foxglove_bridge]: [WS] Unsubscribing from parameter '/ros_gz_bridge.qos_overrides./tf.publisher.deadline'.
+1758443080.3468449 [foxglove_bridge-17] [INFO] [1758443079.546877497] [foxglove_bridge]: [WS] Unsubscribing from parameter '/velocity_smoother.smoothing_frequency'.
+1758443080.3469434 [foxglove_bridge-17] [INFO] [1758443079.546907845] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.obstacle_layer.max_obstacle_height'.
+1758443080.3470402 [foxglove_bridge-17] [INFO] [1758443079.546948848] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate2.use_sim_time'.
+1758443080.3471482 [foxglove_bridge-17] [INFO] [1758443079.546978640] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate2.expand_gz_topic_names'.
+1758443080.3472481 [foxglove_bridge-17] [INFO] [1758443079.547003683] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate5.override_timestamps_with_wall_time'.
+1758443080.3473461 [foxglove_bridge-17] [INFO] [1758443079.547065091] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate2.lazy'.
+1758443080.3474462 [foxglove_bridge-17] [INFO] [1758443079.547095121] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.voxel_layer.footprint_clearing_enabled'.
+1758443080.3475444 [foxglove_bridge-17] [INFO] [1758443079.547121528] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate6.qos_overrides./parameter_events.publisher.history'.
+1758443080.3476756 [foxglove_bridge-17] [INFO] [1758443079.547166113] [foxglove_bridge]: [WS] Unsubscribing from parameter '/local_costmap/local_costmap.voxel_layer.scan.raytrace_max_range'.
+1758443080.3477726 [foxglove_bridge-17] [INFO] [1758443079.547254187] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate3.qos_overrides./model/gate3/odometry.publisher.reliability'.
+1758443080.3478699 [foxglove_bridge-17] [INFO] [1758443079.547286512] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate2.qos_overrides./model/gate2/odometry.publisher.liveliness'.
+1758443080.3479769 [foxglove_bridge-17] [INFO] [1758443079.547334784] [foxglove_bridge]: [WS] Unsubscribing from parameter '/local_costmap/local_costmap.voxel_layer.z_resolution'.
+1758443080.3706241 [foxglove_bridge-17] [INFO] [1758443079.547360367] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_robot_3.qos_overrides./parameter_events.publisher.history'.
+1758443080.3709326 [foxglove_bridge-17] [INFO] [1758443079.547403509] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate8.qos_overrides./model/gate8/odometry.publisher.liveliness'.
+1758443080.3710668 [foxglove_bridge-17] [INFO] [1758443079.547431889] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate9.lazy'.
+1758443080.3711743 [foxglove_bridge-17] [INFO] [1758443079.547473804] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate2.qos_overrides./parameter_events.publisher.reliability'.
+1758443080.3712819 [foxglove_bridge-17] [INFO] [1758443079.547501380] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_robot_3.subscription_heartbeat'.
+1758443080.3713889 [foxglove_bridge-17] [INFO] [1758443079.547541400] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate6.qos_overrides./model/gate6/odometry.publisher.deadline'.
+1758443080.3714929 [foxglove_bridge-17] [INFO] [1758443079.547574014] [foxglove_bridge]: [WS] Unsubscribing from parameter '/smoother_server.simple_smoother.tolerance'.
+1758443080.3715971 [foxglove_bridge-17] [INFO] [1758443079.547603062] [foxglove_bridge]: [WS] Unsubscribing from parameter '/slam_toolbox.qos_overrides./clock.subscription.depth'.
+1758443080.3717005 [foxglove_bridge-17] [INFO] [1758443079.547655892] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate2.start_type_description_service'.
+1758443080.3718023 [foxglove_bridge-17] [INFO] [1758443079.547681600] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate2.subscription_heartbeat'.
+1758443080.3719089 [foxglove_bridge-17] [INFO] [1758443079.547739990] [foxglove_bridge]: [WS] Unsubscribing from parameter '/behavior_server.behavior_plugins'.
+1758443080.3720019 [foxglove_bridge-17] [INFO] [1758443079.547765055] [foxglove_bridge]: [WS] Unsubscribing from parameter '/velocity_smoother.qos_overrides./clock.subscription.history'.
+1758443080.3721278 [foxglove_bridge-17] [INFO] [1758443079.547809040] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate6.qos_overrides./parameter_events.publisher.reliability'.
+1758443080.3774304 [foxglove_bridge-17] [INFO] [1758443079.547834489] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_burger.bridge_names'.
+1758443080.3776829 [foxglove_bridge-17] [INFO] [1758443079.547880324] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate5.qos_overrides./model/gate5/odometry.publisher.durability'.
+1758443080.3778000 [foxglove_bridge-17] [INFO] [1758443079.547908625] [foxglove_bridge]: [WS] Unsubscribing from parameter '/lidar_3d_node.start_type_description_service'.
+1758443080.3779097 [foxglove_bridge-17] [INFO] [1758443079.547949795] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_robot_3.qos_overrides./model/robot_3/odometry.publisher.depth'.
+1758443080.3780172 [foxglove_bridge-17] [INFO] [1758443079.547979294] [foxglove_bridge]: [WS] Unsubscribing from parameter '/docking_server.wait_charge_timeout'.
+1758443080.3781741 [foxglove_bridge-17] [INFO] [1758443079.548005995] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.qos_overrides./clock.subscription.reliability'.
+1758443080.3782861 [foxglove_bridge-17] [INFO] [1758443079.548074878] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.FollowPath.min_speed_xy'.
+1758443080.3783920 [foxglove_bridge-17] [INFO] [1758443079.548108927] [foxglove_bridge]: [WS] Unsubscribing from parameter '/local_costmap/local_costmap.transform_tolerance'.
+1758443080.3784997 [foxglove_bridge-17] [INFO] [1758443079.548161867] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.qos_overrides./clock.subscription.reliability'.
+1758443080.3786047 [foxglove_bridge-17] [INFO] [1758443079.548191643] [foxglove_bridge]: [WS] Unsubscribing from parameter '/robot_state_publisher.qos_overrides./tf.publisher.reliability'.
+1758443080.3787122 [foxglove_bridge-17] [INFO] [1758443079.548236143] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate9.override_timestamps_with_wall_time'.
+1758443080.3788166 [foxglove_bridge-17] [INFO] [1758443079.548318041] [foxglove_bridge]: [WS] Unsubscribing from parameter '/bt_navigator.qos_overrides./clock.subscription.depth'.
+1758443080.3789210 [foxglove_bridge-17] [INFO] [1758443079.548391468] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.voxel_layer.origin_z'.
+1758443080.3790264 [foxglove_bridge-17] [INFO] [1758443079.548539949] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_burger.config_file'.
+1758443080.3964489 [foxglove_bridge-17] [INFO] [1758443079.548579366] [foxglove_bridge]: [WS] Unsubscribing from parameter '/planner_server.GridBased.use_final_approach_orientation'.
+1758443080.3966243 [foxglove_bridge-17] [INFO] [1758443079.548607806] [foxglove_bridge]: [WS] Unsubscribing from parameter '/ros_gz_bridge.qos_overrides./joint_states.publisher.durability'.
+1758443080.3967321 [foxglove_bridge-17] [INFO] [1758443079.548649433] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate2.qos_overrides./parameter_events.publisher.history'.
+1758443080.3968401 [foxglove_bridge-17] [INFO] [1758443079.548685251] [foxglove_bridge]: [WS] Unsubscribing from parameter '/pose_annotation_label_node.start_type_description_service'.
+1758443080.3969476 [foxglove_bridge-17] [INFO] [1758443079.548717500] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate8.lazy'.
+1758443080.3970640 [foxglove_bridge-17] [INFO] [1758443079.548752016] [foxglove_bridge]: [WS] Unsubscribing from parameter '/lifecycle_manager_navigation.diagnostic_updater.use_fqn'.
+1758443080.3971741 [foxglove_bridge-17] [INFO] [1758443079.548787945] [foxglove_bridge]: [WS] Unsubscribing from parameter '/lifecycle_manager_static_map.start_type_description_service'.
+1758443080.3972805 [foxglove_bridge-17] [INFO] [1758443079.548824791] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_robot_4.qos_overrides./model/robot_4/odometry.publisher.depth'.
+1758443080.4185183 [foxglove_bridge-17] [INFO] [1758443079.548859706] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_burger.lazy'.
+1758443080.4188595 [foxglove_bridge-17] [INFO] [1758443079.548890346] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate1.qos_overrides./model/gate1/odometry.publisher.liveliness'.
+1758443080.4189687 [foxglove_bridge-17] [INFO] [1758443079.548924962] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_robot_3.expand_gz_topic_names'.
+1758443080.4190850 [foxglove_bridge-17] [INFO] [1758443079.548967060] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate10.subscription_heartbeat'.
+1758443080.4191868 [foxglove_bridge-17] [INFO] [1758443079.549003984] [foxglove_bridge]: [WS] Unsubscribing from parameter '/lifecycle_manager_navigation.start_type_description_service'.
+1758443080.4193075 [foxglove_bridge-17] [INFO] [1758443079.549040310] [foxglove_bridge]: [WS] Unsubscribing from parameter '/ros_gz_bridge.qos_overrides./clock.publisher.deadline'.
+1758443080.4194160 [foxglove_bridge-17] [INFO] [1758443079.549092394] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.goal_checker_plugins'.
+1758443080.4195182 [foxglove_bridge-17] [INFO] [1758443079.549124452] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.FollowPath.prune_distance'.
+1758443080.4196172 [foxglove_bridge-17] [INFO] [1758443079.549159493] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_burger.qos_overrides./model/burger/odometry.publisher.reliability'.
+1758443080.4197195 [foxglove_bridge-17] [INFO] [1758443079.549190709] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.FollowPath.default_critic_namespaces'.
+1758443080.4198251 [foxglove_bridge-17] [INFO] [1758443079.549228026] [foxglove_bridge]: [WS] Unsubscribing from parameter '/bt_navigator.qos_overrides./clock.subscription.durability'.
+1758443080.4199286 [foxglove_bridge-17] [INFO] [1758443079.549257427] [foxglove_bridge]: [WS] Unsubscribing from parameter '/smoother_server.simple_smoother.max_its'.
+1758443080.4200292 [foxglove_bridge-17] [INFO] [1758443079.549282261] [foxglove_bridge]: [WS] Unsubscribing from parameter '/slam_toolbox.distance_variance_penalty'.
+1758443080.4426572 [foxglove_bridge-17] [INFO] [1758443079.549308210] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.FollowPath.publish_local_plan'.
+1758443080.4428003 [foxglove_bridge-17] [INFO] [1758443079.549337136] [foxglove_bridge]: [WS] Unsubscribing from parameter '/static_map_server.autostart_node'.
+1758443080.4429002 [foxglove_bridge-17] [INFO] [1758443079.549364494] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_burger.use_sim_time'.
+1758443080.4429972 [foxglove_bridge-17] [INFO] [1758443079.549391817] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.static_layer.footprint_clearing_enabled'.
+1758443080.4431152 [foxglove_bridge-17] [INFO] [1758443079.549433682] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.goal_checker.yaw_goal_tolerance'.
+1758443080.4432106 [foxglove_bridge-17] [INFO] [1758443079.549470224] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.obstacle_layer.scan.obstacle_min_range'.
+1758443080.4433055 [foxglove_bridge-17] [INFO] [1758443079.549512403] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.FollowPath.GoalAlign.forward_point_distance'.
+1758443080.4434052 [foxglove_bridge-17] [INFO] [1758443079.549642164] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.FollowPath.max_vel_x'.
+1758443080.4434986 [foxglove_bridge-17] [INFO] [1758443079.549683208] [foxglove_bridge]: [WS] Unsubscribing from parameter '/local_costmap/local_costmap.voxel_layer.scan.sensor_frame'.
+1758443080.4435925 [foxglove_bridge-17] [INFO] [1758443079.549870877] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate9.expand_gz_topic_names'.
+1758443080.4436853 [foxglove_bridge-17] [INFO] [1758443079.549915430] [foxglove_bridge]: [WS] Unsubscribing from parameter '/slam_toolbox.loop_match_minimum_response_coarse'.
+1758443080.4437790 [foxglove_bridge-17] [INFO] [1758443079.549949616] [foxglove_bridge]: [WS] Unsubscribing from parameter '/bt_navigator.transform_tolerance'.
+1758443080.4438708 [foxglove_bridge-17] [INFO] [1758443079.549987195] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.FollowPath.PathDist.class'.
+1758443080.4439628 [foxglove_bridge-17] [INFO] [1758443079.550018802] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_burger.qos_overrides./parameter_events.publisher.durability'.
+1758443080.4441352 [foxglove_bridge-17] [INFO] [1758443079.550063873] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate2.override_timestamps_with_wall_time'.
+1758443080.4462926 [foxglove_bridge-17] [INFO] [1758443079.550090309] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate1.qos_overrides./model/gate1/odometry.publisher.durability'.
+1758443080.4467807 [foxglove_bridge-17] [INFO] [1758443079.550141605] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.publish_zero_velocity'.
+1758443080.4469116 [foxglove_bridge-17] [INFO] [1758443079.550169305] [foxglove_bridge]: [WS] Unsubscribing from parameter '/velocity_smoother.deadband_velocity'.
+1758443080.4470205 [foxglove_bridge-17] [INFO] [1758443079.550193717] [foxglove_bridge]: [WS] Unsubscribing from parameter '/behavior_server.wait.plugin'.
+1758443080.4471362 [foxglove_bridge-17] [INFO] [1758443079.550225162] [foxglove_bridge]: [WS] Unsubscribing from parameter '/local_costmap/local_costmap.keepout_filter.enabled'.
+1758443080.4472396 [foxglove_bridge-17] [INFO] [1758443079.550251019] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.FollowPath.RotateToGoal.scale'.
+1758443080.4473419 [foxglove_bridge-17] [INFO] [1758443079.550277580] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.resolution'.
+1758443080.4474425 [foxglove_bridge-17] [INFO] [1758443079.550302306] [foxglove_bridge]: [WS] Unsubscribing from parameter '/bt_navigator.qos_overrides./tf.subscription.depth'.
+1758443080.4475460 [foxglove_bridge-17] [INFO] [1758443079.550330121] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.FollowPath.RotateToGoal.slowing_factor'.
+1758443080.4476466 [foxglove_bridge-17] [INFO] [1758443079.550355233] [foxglove_bridge]: [WS] Unsubscribing from parameter '/local_costmap/local_costmap.voxel_layer.scan.raytrace_min_range'.
+1758443080.4477453 [foxglove_bridge-17] [INFO] [1758443079.550379797] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.autostart_node'.
+1758443080.4478445 [foxglove_bridge-17] [INFO] [1758443079.550408217] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate8.qos_overrides./parameter_events.publisher.reliability'.
+1758443080.4479465 [foxglove_bridge-17] [INFO] [1758443079.550432760] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.FollowPath.debug_trajectory_details'.
+1758443080.4480615 [foxglove_bridge-17] [INFO] [1758443079.550458096] [foxglove_bridge]: [WS] Unsubscribing from parameter '/ros_gz_bridge.qos_overrides./odom.publisher.deadline'.
+1758443080.4481657 [foxglove_bridge-17] [INFO] [1758443079.550484203] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.FollowPath.forward_prune_distance'.
+1758443080.4482665 [foxglove_bridge-17] [INFO] [1758443079.550510754] [foxglove_bridge]: [WS] Unsubscribing from parameter '/lifecycle_manager_navigation.autostart'.
+1758443080.4483705 [foxglove_bridge-17] [INFO] [1758443079.550535931] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate4.start_type_description_service'.
+1758443080.4484775 [foxglove_bridge-17] [INFO] [1758443079.550560984] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.FollowPath.acc_lim_y'.
+1758443080.4485765 [foxglove_bridge-17] [INFO] [1758443079.550586307] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.FollowPath.limit_vel_cmd_in_traj'.
+1758443080.4486737 [foxglove_bridge-17] [INFO] [1758443079.550612593] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.FollowPath.min_speed_theta'.
+1758443080.4487746 [foxglove_bridge-17] [INFO] [1758443079.550637123] [foxglove_bridge]: [WS] Unsubscribing from parameter '/ros_gz_bridge.qos_overrides./joint_states.publisher.history'.
+1758443080.4488800 [foxglove_bridge-17] [INFO] [1758443079.550664388] [foxglove_bridge]: [WS] Unsubscribing from parameter '/bt_navigator.default_nav_through_poses_bt_xml'.
+1758443080.4489770 [foxglove_bridge-17] [INFO] [1758443079.550731839] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.voxel_layer.scan.min_obstacle_height'.
+1758443080.4494665 [foxglove_bridge-17] [INFO] [1758443079.550760568] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.FollowPath.linear_granularity'.
+1758443080.4497359 [foxglove_bridge-17] [INFO] [1758443079.550784079] [foxglove_bridge]: [WS] Unsubscribing from parameter '/waypoint_follower.start_type_description_service'.
+1758443080.4499967 [foxglove_bridge-17] [INFO] [1758443079.550810329] [foxglove_bridge]: [WS] Unsubscribing from parameter '/ros_gz_bridge.qos_overrides./parameter_events.publisher.history'.
+1758443080.4502800 [foxglove_bridge-17] [INFO] [1758443079.550835377] [foxglove_bridge]: [WS] Unsubscribing from parameter '/static_map_server.qos_overrides./clock.subscription.depth'.
+1758443080.4505372 [foxglove_bridge-17] [INFO] [1758443079.550860516] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.enable_stamped_cmd_vel'.
+1758443080.4507895 [foxglove_bridge-17] [INFO] [1758443079.550884996] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate9.qos_overrides./model/gate9/odometry.publisher.depth'.
+1758443080.4510226 [foxglove_bridge-17] [INFO] [1758443079.550909087] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.FollowPath.max_vel_theta'.
+1758443080.4511466 [foxglove_bridge-17] [INFO] [1758443079.550934840] [foxglove_bridge]: [WS] Unsubscribing from parameter '/slam_toolbox.minimum_time_interval'.
+1758443080.4512503 [foxglove_bridge-17] [INFO] [1758443079.550961335] [foxglove_bridge]: [WS] Unsubscribing from parameter '/lifecycle_manager_navigation.bond_respawn_max_duration'.
+1758443080.4513516 [foxglove_bridge-17] [INFO] [1758443079.550987027] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate2.qos_overrides./parameter_events.publisher.depth'.
+1758443080.4514534 [foxglove_bridge-17] [INFO] [1758443079.551018781] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate5.lazy'.
+1758443080.4515548 [foxglove_bridge-17] [INFO] [1758443079.551042683] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.FollowPath.publish_evaluation'.
+1758443080.4516544 [foxglove_bridge-17] [INFO] [1758443079.551080402] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.update_frequency'.
+1758443080.4517536 [foxglove_bridge-17] [INFO] [1758443079.551111821] [foxglove_bridge]: [WS] Unsubscribing from parameter '/smoother_server.action_server_result_timeout'.
+1758443080.4518509 [foxglove_bridge-17] [INFO] [1758443079.551267441] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.track_unknown_space'.
+1758443080.4519546 [foxglove_bridge-17] [INFO] [1758443079.551301134] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.FollowPath.GoalDist.aggregation_type'.
+1758443080.4520664 [foxglove_bridge-17] [INFO] [1758443079.551333755] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.FollowPath.angular_granularity'.
+1758443080.4521649 [foxglove_bridge-17] [INFO] [1758443079.551368331] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.publish_frequency'.
+1758443080.4522619 [foxglove_bridge-17] [INFO] [1758443079.551402220] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.voxel_layer.observation_sources'.
+1758443080.4523592 [foxglove_bridge-17] [INFO] [1758443079.551507314] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.voxel_layer.scan.raytrace_min_range'.
+1758443080.4524624 [foxglove_bridge-17] [INFO] [1758443079.551541267] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate1.qos_overrides./parameter_events.publisher.depth'.
+1758443080.4525549 [foxglove_bridge-17] [INFO] [1758443079.551576421] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.odom_topic'.
+1758443080.4526434 [foxglove_bridge-17] [INFO] [1758443079.551633346] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate6.qos_overrides./model/gate6/odometry.publisher.reliability'.
+1758443080.4527538 [foxglove_bridge-17] [INFO] [1758443079.551666900] [foxglove_bridge]: [WS] Unsubscribing from parameter '/docking_server.initial_perception_timeout'.
+1758443080.4528432 [foxglove_bridge-17] [INFO] [1758443079.551697606] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate8.start_type_description_service'.
+1758443080.4529324 [foxglove_bridge-17] [INFO] [1758443079.551733350] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.FollowPath.time_granularity'.
+1758443080.4530253 [foxglove_bridge-17] [INFO] [1758443079.552011278] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.FollowPath.trans_stopped_velocity'.
+1758443080.4534667 [foxglove_bridge-17] [INFO] [1758443079.552064876] [foxglove_bridge]: [WS] Unsubscribing from parameter '/behavior_server.bond_heartbeat_period'.
+1758443080.4537106 [foxglove_bridge-17] [INFO] [1758443079.552217393] [foxglove_bridge]: [WS] Unsubscribing from parameter '/velocity_smoother.velocity_timeout'.
+1758443080.4539464 [foxglove_bridge-17] [INFO] [1758443079.552255774] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate4.qos_overrides./model/gate4/odometry.publisher.depth'.
+1758443080.4542029 [foxglove_bridge-17] [INFO] [1758443079.552284438] [foxglove_bridge]: [WS] Unsubscribing from parameter '/behavior_server.local_costmap_topic'.
+1758443080.4544415 [foxglove_bridge-17] [INFO] [1758443079.552315076] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_burger.qos_overrides./model/burger/odometry.publisher.durability'.
+1758443080.4546831 [foxglove_bridge-17] [INFO] [1758443079.552341648] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.origin_x'.
+1758443080.4549227 [foxglove_bridge-17] [INFO] [1758443079.552371560] [foxglove_bridge]: [WS] Unsubscribing from parameter '/robot_state_publisher.qos_overrides./clock.subscription.durability'.
+1758443080.4551661 [foxglove_bridge-17] [INFO] [1758443079.552399875] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.controller_frequency'.
+1758443080.4554379 [foxglove_bridge-17] [INFO] [1758443079.552426225] [foxglove_bridge]: [WS] Unsubscribing from parameter '/robot_state_publisher.ignore_timestamp'.
+1758443080.4556620 [foxglove_bridge-17] [INFO] [1758443079.552452298] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate5.qos_overrides./parameter_events.publisher.history'.
+1758443080.4557633 [foxglove_bridge-17] [INFO] [1758443079.552480789] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.obstacle_layer.combination_method'.
+1758443080.4558599 [foxglove_bridge-17] [INFO] [1758443079.552507751] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_robot_2.start_type_description_service'.
+1758443080.4559574 [foxglove_bridge-17] [INFO] [1758443079.552540487] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate8.expand_gz_topic_names'.
+1758443080.4560692 [foxglove_bridge-17] [INFO] [1758443079.552565227] [foxglove_bridge]: [WS] Unsubscribing from parameter '/local_costmap/local_costmap.always_send_full_costmap'.
+1758443080.4561684 [foxglove_bridge-17] [INFO] [1758443079.552592545] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate6.qos_overrides./model/gate6/odometry.publisher.liveliness'.
+1758443080.4562850 [foxglove_bridge-17] [INFO] [1758443079.552626731] [foxglove_bridge]: [WS] Unsubscribing from parameter '/lifecycle_manager_navigation.qos_overrides./clock.subscription.depth'.
+1758443080.4563878 [foxglove_bridge-17] [INFO] [1758443079.552653616] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.use_sim_time'.
+1758443080.4564836 [foxglove_bridge-17] [INFO] [1758443079.552679584] [foxglove_bridge]: [WS] Unsubscribing from parameter '/local_costmap/local_costmap.width'.
+1758443080.4565821 [foxglove_bridge-17] [INFO] [1758443079.552706256] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.goal_checker.plugin'.
+1758443080.4567060 [foxglove_bridge-17] [INFO] [1758443079.552735850] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate10.override_timestamps_with_wall_time'.
+1758443080.4568133 [foxglove_bridge-17] [INFO] [1758443079.552762774] [foxglove_bridge]: [WS] Unsubscribing from parameter '/local_costmap/local_costmap.initial_transform_timeout'.
+1758443080.4569135 [foxglove_bridge-17] [INFO] [1758443079.552790606] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate8.config_file'.
+1758443080.4814448 [foxglove_bridge-17] [INFO] [1758443079.552815995] [foxglove_bridge]: [WS] Unsubscribing from parameter '/velocity_smoother.max_accel'.
+1758443080.4856665 [foxglove_bridge-17] [INFO] [1758443079.552840840] [foxglove_bridge]: [WS] Unsubscribing from parameter '/static_map_server.use_sim_time'.
+1758443080.4899230 [foxglove_bridge-17] [INFO] [1758443079.552873592] [foxglove_bridge]: [WS] Unsubscribing from parameter '/velocity_smoother.autostart_node'.
+1758443080.4951339 [foxglove_bridge-17] [INFO] [1758443079.552912165] [foxglove_bridge]: [WS] Unsubscribing from parameter '/local_costmap/local_costmap.inflation_layer.cost_scaling_factor'.
+1758443080.4992208 [foxglove_bridge-17] [INFO] [1758443079.552952802] [foxglove_bridge]: [WS] Unsubscribing from parameter '/slam_toolbox.qos_overrides./tf.publisher.durability'.
+1758443080.4994817 [foxglove_bridge-17] [INFO] [1758443079.552984653] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.action_server_result_timeout'.
+1758443080.4995930 [foxglove_bridge-17] [INFO] [1758443079.553027256] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.FollowPath.Oscillation.scale'.
+1758443080.4997637 [foxglove_bridge-17] [INFO] [1758443079.553075549] [foxglove_bridge]: [WS] Unsubscribing from parameter '/ros_gz_bridge.qos_overrides./cmd_vel.subscription.depth'.
+1758443080.4998753 [foxglove_bridge-17] [INFO] [1758443079.553106336] [foxglove_bridge]: [WS] Unsubscribing from parameter '/behavior_server.simulation_time_step'.
+1758443080.4999797 [foxglove_bridge-17] [INFO] [1758443079.553160542] [foxglove_bridge]: [WS] Unsubscribing from parameter '/waypoint_follower.wait_at_waypoint.plugin'.
+1758443080.5086372 [foxglove_bridge-17] [INFO] [1758443079.553196820] [foxglove_bridge]: [WS] Unsubscribing from parameter '/lifecycle_manager_navigation.qos_overrides./parameter_events.publisher.history'.
+1758443080.5088944 [foxglove_bridge-17] [INFO] [1758443079.553235468] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate8.qos_overrides./parameter_events.publisher.depth'.
+1758443080.5090003 [foxglove_bridge-17] [INFO] [1758443079.553262126] [foxglove_bridge]: [WS] Unsubscribing from parameter '/planner_server.autostart_node'.
+1758443080.5091186 [foxglove_bridge-17] [INFO] [1758443079.553293225] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_robot_3.lazy'.
+1758443080.5092134 [foxglove_bridge-17] [INFO] [1758443079.553333769] [foxglove_bridge]: [WS] Unsubscribing from parameter '/static_map_server.qos_overrides./clock.subscription.history'.
+1758443080.5093133 [foxglove_bridge-17] [INFO] [1758443079.553375051] [foxglove_bridge]: [WS] Unsubscribing from parameter '/ros_gz_bridge.qos_overrides./imu.publisher.liveliness'.
+1758443080.5094168 [foxglove_bridge-17] [INFO] [1758443079.553415148] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_robot_3.qos_overrides./model/robot_3/odometry.publisher.liveliness'.
+1758443080.5129030 [foxglove_bridge-17] [INFO] [1758443079.553454936] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.start_type_description_service'.
+1758443080.5166090 [foxglove_bridge-17] [INFO] [1758443079.553484288] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_robot_3.qos_overrides./parameter_events.publisher.depth'.
+1758443080.5168149 [foxglove_bridge-17] [INFO] [1758443079.553524155] [foxglove_bridge]: [WS] Unsubscribing from parameter '/static_map_server.yaml_filename'.
+1758443080.5169573 [foxglove_bridge-17] [INFO] [1758443079.553552606] [foxglove_bridge]: [WS] Unsubscribing from parameter '/slam_toolbox.occupancy_threshold'.
+1758443080.5181549 [foxglove_bridge-17] [INFO] [1758443079.553620319] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate7.qos_overrides./model/gate7/odometry.publisher.depth'.
+1758443080.5184801 [foxglove_bridge-17] [INFO] [1758443079.553647565] [foxglove_bridge]: [WS] Unsubscribing from parameter '/smoother_server.simple_smoother.refinement_num'.
+1758443080.5185940 [foxglove_bridge-17] [INFO] [1758443079.553672494] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.progress_checker_plugins'.
+1758443080.5186930 [foxglove_bridge-17] [INFO] [1758443079.553696519] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.FollowPath.PathDist.scale'.
+1758443080.5195830 [foxglove_bridge-17] [INFO] [1758443079.553720904] [foxglove_bridge]: [WS] Unsubscribing from parameter '/local_costmap/local_costmap.voxel_layer.observation_sources'.
+1758443080.5197008 [foxglove_bridge-17] [INFO] [1758443079.553751990] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.FollowPath.decel_lim_theta'.
+1758443080.5197964 [foxglove_bridge-17] [INFO] [1758443079.553791869] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.FollowPath.PathAlign.forward_point_distance'.
+1758443080.5198922 [foxglove_bridge-17] [INFO] [1758443079.553836575] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.qos_overrides./clock.subscription.depth'.
+1758443080.5199940 [foxglove_bridge-17] [INFO] [1758443079.553884156] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_robot_3.qos_overrides./parameter_events.publisher.durability'.
+1758443080.5201011 [foxglove_bridge-17] [INFO] [1758443079.553924217] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate7.qos_overrides./parameter_events.publisher.durability'.
+1758443080.5201998 [foxglove_bridge-17] [INFO] [1758443079.553966306] [foxglove_bridge]: [WS] Unsubscribing from parameter '/bt_navigator.start_type_description_service'.
+1758443080.5202963 [foxglove_bridge-17] [INFO] [1758443079.554014074] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_robot_3.start_type_description_service'.
+1758443080.5203874 [foxglove_bridge-17] [INFO] [1758443079.554085020] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate3.use_sim_time'.
+1758443080.5204775 [foxglove_bridge-17] [INFO] [1758443079.554132743] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate5.qos_overrides./parameter_events.publisher.depth'.
+1758443080.5205731 [foxglove_bridge-17] [INFO] [1758443079.554165937] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate5.qos_overrides./model/gate5/odometry.publisher.history'.
+1758443080.5206633 [foxglove_bridge-17] [INFO] [1758443079.554205196] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_burger.qos_overrides./parameter_events.publisher.depth'.
+1758443080.5207546 [foxglove_bridge-17] [INFO] [1758443079.554243706] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.obstacle_layer.min_obstacle_height'.
+1758443080.5208452 [foxglove_bridge-17] [INFO] [1758443079.554345776] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.FollowPath.GoalAlign.scale'.
+1758443080.5209348 [foxglove_bridge-17] [INFO] [1758443079.554400386] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate3.qos_overrides./parameter_events.publisher.depth'.
+1758443080.5210264 [foxglove_bridge-17] [INFO] [1758443079.554436362] [foxglove_bridge]: [WS] Unsubscribing from parameter '/smoother_server.simple_smoother.w_data'.
+1758443080.5284975 [foxglove_bridge-17] [INFO] [1758443079.555684765] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate3.qos_overrides./model/gate3/odometry.publisher.deadline'.
+1758443080.5286951 [foxglove_bridge-17] [INFO] [1758443079.555877279] [foxglove_bridge]: [WS] Unsubscribing from parameter '/behavior_server.min_rotational_vel'.
+1758443080.5287974 [foxglove_bridge-17] [INFO] [1758443079.555912344] [foxglove_bridge]: [WS] Unsubscribing from parameter '/docking_server.dock_approach_timeout'.
+1758443080.5288923 [foxglove_bridge-17] [INFO] [1758443079.555946058] [foxglove_bridge]: [WS] Unsubscribing from parameter '/waypoint_follower.waypoint_task_executor_plugin'.
+1758443080.5289924 [foxglove_bridge-17] [INFO] [1758443079.555980491] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate9.use_sim_time'.
+1758443080.5291054 [foxglove_bridge-17] [INFO] [1758443079.556026822] [foxglove_bridge]: [WS] Unsubscribing from parameter '/slam_toolbox.correlation_search_space_resolution'.
+1758443080.5292058 [foxglove_bridge-17] [INFO] [1758443079.584910779] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.FollowPath.RotateToGoal.class'.
+1758443080.5293045 [foxglove_bridge-17] [INFO] [1758443079.584988252] [foxglove_bridge]: [WS] Unsubscribing from parameter '/behavior_server.max_rotational_vel'.
+1758443080.5294061 [foxglove_bridge-17] [INFO] [1758443079.585019085] [foxglove_bridge]: [WS] Unsubscribing from parameter '/docking_server.start_type_description_service'.
+1758443080.5295095 [foxglove_bridge-17] [INFO] [1758443079.585070721] [foxglove_bridge]: [WS] Unsubscribing from parameter '/robot_state_publisher.qos_overrides./parameter_events.publisher.durability'.
+1758443080.5296144 [foxglove_bridge-17] [INFO] [1758443079.585101871] [foxglove_bridge]: [WS] Unsubscribing from parameter '/robot_state_publisher.qos_overrides./joint_states.subscription.history'.
+1758443080.5297194 [foxglove_bridge-17] [INFO] [1758443079.585133029] [foxglove_bridge]: [WS] Unsubscribing from parameter '/slam_toolbox.qos_overrides./tf.publisher.depth'.
+1758443080.5298204 [foxglove_bridge-17] [INFO] [1758443079.585162036] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.width'.
+1758443080.5299191 [foxglove_bridge-17] [INFO] [1758443079.585189882] [foxglove_bridge]: [WS] Unsubscribing from parameter '/lidar_3d_node.vertical_points_topic'.
+1758443080.5300210 [foxglove_bridge-17] [INFO] [1758443079.585216070] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.FollowPath.GoalDist.scale'.
+1758443080.5301435 [foxglove_bridge-17] [INFO] [1758443079.585243821] [foxglove_bridge]: [WS] Unsubscribing from parameter '/robot_state_publisher.qos_overrides./clock.subscription.depth'.
+1758443080.5302470 [foxglove_bridge-17] [INFO] [1758443079.585273475] [foxglove_bridge]: [WS] Unsubscribing from parameter '/waypoint_follower.qos_overrides./clock.subscription.depth'.
+1758443080.5303421 [foxglove_bridge-17] [INFO] [1758443079.585299693] [foxglove_bridge]: [WS] Unsubscribing from parameter '/bt_navigator.autostart_node'.
+1758443080.5304389 [foxglove_bridge-17] [INFO] [1758443079.585324853] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.plugins'.
+1758443080.5305340 [foxglove_bridge-17] [INFO] [1758443079.585350786] [foxglove_bridge]: [WS] Unsubscribing from parameter '/behavior_server.start_type_description_service'.
+1758443080.5306327 [foxglove_bridge-17] [INFO] [1758443079.585377982] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.FollowPath.transform_tolerance'.
+1758443080.5307333 [foxglove_bridge-17] [INFO] [1758443079.585404782] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate7.qos_overrides./model/gate7/odometry.publisher.reliability'.
+1758443080.5308368 [foxglove_bridge-17] [INFO] [1758443079.585433005] [foxglove_bridge]: [WS] Unsubscribing from parameter '/velocity_smoother.use_sim_time'.
+1758443080.5309386 [foxglove_bridge-17] [INFO] [1758443079.585460148] [foxglove_bridge]: [WS] Unsubscribing from parameter '/lifecycle_manager_static_map.attempt_respawn_reconnection'.
+1758443080.5310369 [foxglove_bridge-17] [INFO] [1758443079.585491808] [foxglove_bridge]: [WS] Unsubscribing from parameter '/robot_state_publisher.frame_prefix'.
+1758443080.5314689 [foxglove_bridge-17] [INFO] [1758443079.585519790] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.FollowPath.GoalDist.class'.
+1758443080.5316854 [foxglove_bridge-17] [INFO] [1758443079.585547659] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.voxel_layer.scan.max_obstacle_height'.
+1758443080.5392776 [foxglove_bridge-17] [INFO] [1758443079.585671564] [foxglove_bridge]: [WS] Unsubscribing from parameter '/smoother_server./bond_disable_heartbeat_timeout'.
+1758443080.5421700 [foxglove_bridge-17] [INFO] [1758443079.585701072] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_robot_4.bridge_names'.
+1758443080.5448508 [foxglove_bridge-17] [INFO] [1758443079.585727719] [foxglove_bridge]: [WS] Unsubscribing from parameter '/waypoint_follower.wait_at_waypoint.enabled'.
+1758443080.5495830 [foxglove_bridge-17] [INFO] [1758443079.585764149] [foxglove_bridge]: [WS] Unsubscribing from parameter '/local_costmap/local_costmap.voxel_layer.scan.marking'.
+1758443080.5514979 [foxglove_bridge-17] [INFO] [1758443079.585794599] [foxglove_bridge]: [WS] Unsubscribing from parameter '/velocity_smoother.max_velocity'.
+1758443080.5574267 [foxglove_bridge-17] [INFO] [1758443079.585821327] [foxglove_bridge]: [WS] Unsubscribing from parameter '/waypoint_follower.stop_on_failure'.
+1758443080.5624914 [foxglove_bridge-17] [INFO] [1758443079.585867772] [foxglove_bridge]: [WS] Unsubscribing from parameter '/velocity_smoother.start_type_description_service'.
+1758443080.5628107 [foxglove_bridge-17] [INFO] [1758443079.585892288] [foxglove_bridge]: [WS] Unsubscribing from parameter '/docking_server.undock_linear_tolerance'.
+1758443080.5629318 [foxglove_bridge-17] [INFO] [1758443079.585917292] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate7.expand_gz_topic_names'.
+1758443080.5630534 [foxglove_bridge-17] [INFO] [1758443079.585947753] [foxglove_bridge]: [WS] Unsubscribing from parameter '/robot_state_publisher.qos_overrides./tf.publisher.durability'.
+1758443080.5631616 [foxglove_bridge-17] [INFO] [1758443079.585973491] [foxglove_bridge]: [WS] Unsubscribing from parameter '/robot_state_publisher.qos_overrides./parameter_events.publisher.depth'.
+1758443080.5632658 [foxglove_bridge-17] [INFO] [1758443079.585996604] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.FollowPath.shorten_transformed_plan'.
+1758443080.5633674 [foxglove_bridge-17] [INFO] [1758443079.586021076] [foxglove_bridge]: [WS] Unsubscribing from parameter '/robot_state_publisher.qos_overrides./tf.publisher.depth'.
+1758443080.5634763 [foxglove_bridge-17] [INFO] [1758443079.586057194] [foxglove_bridge]: [WS] Unsubscribing from parameter '/behavior_server.rotational_acc_lim'.
+1758443080.5635867 [foxglove_bridge-17] [INFO] [1758443079.586083705] [foxglove_bridge]: [WS] Unsubscribing from parameter '/pose_annotation_label_node.use_sim_time'.
+1758443080.5636871 [foxglove_bridge-17] [INFO] [1758443079.586109913] [foxglove_bridge]: [WS] Unsubscribing from parameter '/behavior_server.backup.plugin'.
+1758443080.5637898 [foxglove_bridge-17] [INFO] [1758443079.586135663] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate9.qos_overrides./parameter_events.publisher.durability'.
+1758443080.5638940 [foxglove_bridge-17] [INFO] [1758443079.586161441] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.FollowPath.min_vel_y'.
+1758443080.5639961 [foxglove_bridge-17] [INFO] [1758443079.586185868] [foxglove_bridge]: [WS] Unsubscribing from parameter '/lifecycle_manager_navigation.node_names'.
+1758443080.5812361 [foxglove_bridge-17] [INFO] [1758443079.586211632] [foxglove_bridge]: [WS] Unsubscribing from parameter '/slam_toolbox.map_name'.
+1758443080.5819383 [foxglove_bridge-17] [INFO] [1758443079.586235607] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate2.qos_overrides./model/gate2/odometry.publisher.reliability'.
+1758443080.5821126 [foxglove_bridge-17] [INFO] [1758443079.586260508] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.FollowPath.vx_samples'.
+1758443080.5822203 [foxglove_bridge-17] [INFO] [1758443079.586285061] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.voxel_layer.scan.marking'.
+1758443080.5849168 [foxglove_bridge-17] [INFO] [1758443079.586310254] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.progress_checker.movement_time_allowance'.
+1758443080.5852518 [foxglove_bridge-17] [INFO] [1758443079.586334834] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate9.qos_overrides./model/gate9/odometry.publisher.reliability'.
+1758443080.5873978 [foxglove_bridge-17] [INFO] [1758443079.586362998] [foxglove_bridge]: [WS] Unsubscribing from parameter '/robot_state_publisher.qos_overrides./tf_static.publisher.history'.
+1758443080.5876193 [foxglove_bridge-17] [INFO] [1758443079.586388101] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_robot_3.config_file'.
+1758443080.5890217 [foxglove_bridge-17] [INFO] [1758443079.586413840] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate6.qos_overrides./parameter_events.publisher.depth'.
+1758443080.5893283 [foxglove_bridge-17] [INFO] [1758443079.586441793] [foxglove_bridge]: [WS] Unsubscribing from parameter '/local_costmap/local_costmap.autostart_node'.
+1758443080.5894387 [foxglove_bridge-17] [INFO] [1758443079.586468660] [foxglove_bridge]: [WS] Unsubscribing from parameter '/local_costmap/local_costmap.map_topic'.
+1758443080.5895498 [foxglove_bridge-17] [INFO] [1758443079.586519619] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.FollowPath.GoalAlign.aggregation_type'.
+1758443080.5896566 [foxglove_bridge-17] [INFO] [1758443079.586546919] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.goal_checker.xy_goal_tolerance'.
+1758443080.5897658 [foxglove_bridge-17] [INFO] [1758443079.586573492] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_robot_2.use_sim_time'.
+1758443080.5898795 [foxglove_bridge-17] [INFO] [1758443079.586599073] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.FollowPath.vy_samples'.
+1758443080.5899808 [foxglove_bridge-17] [INFO] [1758443079.586623092] [foxglove_bridge]: [WS] Unsubscribing from parameter '/smoother_server.footprint_topic'.
+1758443080.5900929 [foxglove_bridge-17] [INFO] [1758443079.586648835] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate2.config_file'.
+1758443080.5901940 [foxglove_bridge-17] [INFO] [1758443079.586672323] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate8.subscription_heartbeat'.
+1758443080.5902951 [foxglove_bridge-17] [INFO] [1758443079.586697720] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.keepout_filter.plugin'.
+1758443080.5903933 [foxglove_bridge-17] [INFO] [1758443079.586723918] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.FollowPath.acc_lim_theta'.
+1758443080.5954287 [foxglove_bridge-17] [INFO] [1758443079.586754423] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.autostart_node'.
+1758443080.5957055 [foxglove_bridge-17] [INFO] [1758443079.586779868] [foxglove_bridge]: [WS] Unsubscribing from parameter '/docking_server.qos_overrides./clock.subscription.history'.
+1758443080.5958104 [foxglove_bridge-17] [INFO] [1758443079.586805846] [foxglove_bridge]: [WS] Unsubscribing from parameter '/velocity_smoother./bond_disable_heartbeat_timeout'.
+1758443080.5959153 [foxglove_bridge-17] [INFO] [1758443079.586831749] [foxglove_bridge]: [WS] Unsubscribing from parameter '/lifecycle_manager_navigation.qos_overrides./clock.subscription.durability'.
+1758443080.5960195 [foxglove_bridge-17] [INFO] [1758443079.586858173] [foxglove_bridge]: [WS] Unsubscribing from parameter '/smoother_server.smoother_plugins'.
+1758443080.5961363 [foxglove_bridge-17] [INFO] [1758443079.586883687] [foxglove_bridge]: [WS] Unsubscribing from parameter '/slam_toolbox.tf_buffer_duration'.
+1758443080.5962658 [foxglove_bridge-17] [INFO] [1758443079.586910231] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.speed_limit_topic'.
+1758443080.5963724 [foxglove_bridge-17] [INFO] [1758443079.586934843] [foxglove_bridge]: [WS] Unsubscribing from parameter '/smoother_server.simple_smoother.do_refinement'.
+1758443080.5964773 [foxglove_bridge-17] [INFO] [1758443079.586962693] [foxglove_bridge]: [WS] Unsubscribing from parameter '/lifecycle_manager_navigation.qos_overrides./parameter_events.publisher.reliability'.
+1758443080.5965867 [foxglove_bridge-17] [INFO] [1758443079.586988570] [foxglove_bridge]: [WS] Unsubscribing from parameter '/filter_info_publisher.use_sim_time'.
+1758443080.5966856 [foxglove_bridge-17] [INFO] [1758443079.587016523] [foxglove_bridge]: [WS] Unsubscribing from parameter '/velocity_smoother.feedback'.
+1758443080.5967925 [foxglove_bridge-17] [INFO] [1758443079.587040818] [foxglove_bridge]: [WS] Unsubscribing from parameter '/local_costmap/local_costmap.keepout_filter.transform_tolerance'.
+1758443080.5968952 [foxglove_bridge-17] [INFO] [1758443079.602017442] [foxglove_bridge]: [WS] Unsubscribing from parameter '/robot_state_publisher.qos_overrides./parameter_events.publisher.reliability'.
+1758443080.5969965 [foxglove_bridge-17] [INFO] [1758443079.602067905] [foxglove_bridge]: [WS] Unsubscribing from parameter '/local_costmap/local_costmap.map_vis_z'.
+1758443080.5971148 [foxglove_bridge-17] [INFO] [1758443079.602097287] [foxglove_bridge]: [WS] Unsubscribing from parameter '/robot_state_publisher.qos_overrides./parameter_events.publisher.history'.
+1758443080.5972180 [foxglove_bridge-17] [INFO] [1758443079.602124448] [foxglove_bridge]: [WS] Unsubscribing from parameter '/behavior_server.global_costmap_topic'.
+1758443080.6156986 [foxglove_bridge-17] [INFO] [1758443079.602150957] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_robot_3.qos_overrides./model/robot_3/odometry.publisher.reliability'.
+1758443080.6162145 [foxglove_bridge-17] [INFO] [1758443079.602176621] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate5.qos_overrides./parameter_events.publisher.reliability'.
+1758443080.6163297 [foxglove_bridge-17] [INFO] [1758443079.602203685] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate2.qos_overrides./parameter_events.publisher.durability'.
+1758443080.6164360 [foxglove_bridge-17] [INFO] [1758443079.602230143] [foxglove_bridge]: [WS] Unsubscribing from parameter '/waypoint_follower.autostart_node'.
+1758443080.6165450 [foxglove_bridge-17] [INFO] [1758443079.602255888] [foxglove_bridge]: [WS] Unsubscribing from parameter '/static_map_server.frame_id'.
+1758443080.6180913 [foxglove_bridge-17] [INFO] [1758443079.602346251] [foxglove_bridge]: [WS] Unsubscribing from parameter '/local_costmap/local_costmap.inflation_layer.inflation_radius'.
+1758443080.6183534 [foxglove_bridge-17] [INFO] [1758443079.602376409] [foxglove_bridge]: [WS] Unsubscribing from parameter '/local_costmap/local_costmap.voxel_layer.scan.obstacle_min_range'.
+1758443080.6184661 [foxglove_bridge-17] [INFO] [1758443079.602401829] [foxglove_bridge]: [WS] Unsubscribing from parameter '/planner_server.GridBased.use_astar'.
+1758443080.6185718 [foxglove_bridge-17] [INFO] [1758443079.602426929] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.voxel_layer.scan.obstacle_min_range'.
+1758443080.6186750 [foxglove_bridge-17] [INFO] [1758443079.602453503] [foxglove_bridge]: [WS] Unsubscribing from parameter '/velocity_smoother.use_realtime_priority'.
+1758443080.6202285 [foxglove_bridge-17] [INFO] [1758443079.602501180] [foxglove_bridge]: [WS] Unsubscribing from parameter '/slam_toolbox.link_match_minimum_response_fine'.
+1758443080.6203983 [foxglove_bridge-17] [INFO] [1758443079.602528735] [foxglove_bridge]: [WS] Unsubscribing from parameter '/waypoint_follower.bond_heartbeat_period'.
+1758443080.6205053 [foxglove_bridge-17] [INFO] [1758443079.602555905] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_robot_3.bridge_names'.
+1758443080.6206291 [foxglove_bridge-17] [INFO] [1758443079.602585094] [foxglove_bridge]: [WS] Unsubscribing from parameter '/velocity_smoother.qos_overrides./clock.subscription.depth'.
+1758443080.6207356 [foxglove_bridge-17] [INFO] [1758443079.602611964] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate10.qos_overrides./model/gate10/odometry.publisher.deadline'.
+1758443080.6208396 [foxglove_bridge-17] [INFO] [1758443079.602637580] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate4.qos_overrides./parameter_events.publisher.durability'.
+1758443080.6214418 [foxglove_bridge-17] [INFO] [1758443079.602662571] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.FollowPath.BaseObstacle.scale'.
+1758443080.6217549 [foxglove_bridge-17] [INFO] [1758443079.602687416] [foxglove_bridge]: [WS] Unsubscribing from parameter '/planner_server.expected_planner_frequency'.
+1758443080.6218708 [foxglove_bridge-17] [INFO] [1758443079.602713331] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.FollowPath.xy_goal_tolerance'.
+1758443080.6224444 [foxglove_bridge-17] [INFO] [1758443079.602739300] [foxglove_bridge]: [WS] Unsubscribing from parameter '/slam_toolbox.scan_buffer_maximum_scan_distance'.
+1758443080.6228695 [foxglove_bridge-17] [INFO] [1758443079.602765529] [foxglove_bridge]: [WS] Unsubscribing from parameter '/robot_state_publisher.robot_description'.
+1758443080.6229825 [foxglove_bridge-17] [INFO] [1758443079.602790927] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate5.qos_overrides./model/gate5/odometry.publisher.depth'.
+1758443080.6237197 [foxglove_bridge-17] [INFO] [1758443079.602818530] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.FollowPath.Oscillation.oscillation_reset_angle'.
+1758443080.6265185 [foxglove_bridge-17] [INFO] [1758443079.602845787] [foxglove_bridge]: [WS] Unsubscribing from parameter '/planner_server.bond_heartbeat_period'.
+1758443080.6266830 [foxglove_bridge-17] [INFO] [1758443079.602871215] [foxglove_bridge]: [WS] Unsubscribing from parameter '/velocity_smoother.scale_velocities'.
+1758443080.6267846 [foxglove_bridge-17] [INFO] [1758443079.602897234] [foxglove_bridge]: [WS] Unsubscribing from parameter '/docking_server.qos_overrides./clock.subscription.depth'.
+1758443080.6268849 [foxglove_bridge-17] [INFO] [1758443079.602922352] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.FollowPath.PathAlign.scale'.
+1758443080.6269877 [foxglove_bridge-17] [INFO] [1758443079.602947037] [foxglove_bridge]: [WS] Unsubscribing from parameter '/planner_server.GridBased.tolerance'.
+1758443080.6270943 [foxglove_bridge-17] [INFO] [1758443079.602969575] [foxglove_bridge]: [WS] Unsubscribing from parameter '/docking_server.controller_frequency'.
+1758443080.6271935 [foxglove_bridge-17] [INFO] [1758443079.602993368] [foxglove_bridge]: [WS] Unsubscribing from parameter '/planner_server.GridBased.plugin'.
+1758443080.6342444 [foxglove_bridge-17] [INFO] [1758443079.603018463] [foxglove_bridge]: [WS] Unsubscribing from parameter '/robot_state_publisher.use_sim_time'.
+1758443080.6344914 [foxglove_bridge-17] [INFO] [1758443079.603057812] [foxglove_bridge]: [WS] Unsubscribing from parameter '/bt_navigator.global_frame'.
+1758443080.6346004 [foxglove_bridge-17] [INFO] [1758443079.603084809] [foxglove_bridge]: [WS] Unsubscribing from parameter '/local_costmap/local_costmap.keepout_filter.plugin'.
+1758443080.6347311 [foxglove_bridge-17] [INFO] [1758443079.603110845] [foxglove_bridge]: [WS] Unsubscribing from parameter '/lifecycle_manager_navigation.bond_timeout'.
+1758443080.6348333 [foxglove_bridge-17] [INFO] [1758443079.603135528] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_burger.start_type_description_service'.
+1758443080.6349409 [foxglove_bridge-17] [INFO] [1758443079.603186958] [foxglove_bridge]: [WS] Unsubscribing from parameter '/planner_server.use_sim_time'.
+1758443080.6350756 [foxglove_bridge-17] [INFO] [1758443079.603214900] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.obstacle_layer.enabled'.
+1758443080.6351829 [foxglove_bridge-17] [INFO] [1758443079.603243375] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate7.override_timestamps_with_wall_time'.
+1758443080.6352880 [foxglove_bridge-17] [INFO] [1758443079.603268368] [foxglove_bridge]: [WS] Unsubscribing from parameter '/smoother_server.autostart_node'.
+1758443080.6353931 [foxglove_bridge-17] [INFO] [1758443079.603293791] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate9.bridge_names'.
+1758443080.6354973 [foxglove_bridge-17] [INFO] [1758443079.603319138] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.bond_heartbeat_period'.
+1758443080.6356020 [foxglove_bridge-17] [INFO] [1758443079.603344205] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate4.config_file'.
+1758443080.6383634 [foxglove_bridge-17] [INFO] [1758443079.603368662] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.FollowPath.vtheta_samples'.
+1758443080.6386225 [foxglove_bridge-17] [INFO] [1758443079.722146763] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_burger.qos_overrides./parameter_events.publisher.history'.
+1758443080.6387269 [foxglove_bridge-17] [INFO] [1758443079.722192876] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate9.subscription_heartbeat'.
+1758443080.6388261 [foxglove_bridge-17] [INFO] [1758443079.722226225] [foxglove_bridge]: [WS] Unsubscribing from parameter '/waypoint_follower./bond_disable_heartbeat_timeout'.
+1758443080.6389759 [foxglove_bridge-17] [INFO] [1758443079.722252537] [foxglove_bridge]: [WS] Unsubscribing from parameter '/behavior_server./bond_disable_heartbeat_timeout'.
+1758443080.6390891 [foxglove_bridge-17] [INFO] [1758443079.722281030] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate2.qos_overrides./model/gate2/odometry.publisher.deadline'.
+1758443080.6391957 [foxglove_bridge-17] [INFO] [1758443079.722308925] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate3.qos_overrides./model/gate3/odometry.publisher.durability'.
+1758443080.6392934 [foxglove_bridge-17] [INFO] [1758443079.722337776] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_robot_3.qos_overrides./model/robot_3/odometry.publisher.history'.
+1758443080.6393952 [foxglove_bridge-17] [INFO] [1758443079.722365597] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate9.start_type_description_service'.
+1758443080.6394961 [foxglove_bridge-17] [INFO] [1758443079.722394517] [foxglove_bridge]: [WS] Unsubscribing from parameter '/velocity_smoother.odom_duration'.
+1758443080.6395967 [foxglove_bridge-17] [INFO] [1758443079.722422401] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate10.qos_overrides./parameter_events.publisher.durability'.
+1758443080.6396968 [foxglove_bridge-17] [INFO] [1758443079.722453037] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate4.override_timestamps_with_wall_time'.
+1758443080.6397965 [foxglove_bridge-17] [INFO] [1758443079.722481854] [foxglove_bridge]: [WS] Unsubscribing from parameter '/docking_server.max_retries'.
+1758443080.6398969 [foxglove_bridge-17] [INFO] [1758443079.722510604] [foxglove_bridge]: [WS] Unsubscribing from parameter '/docking_server.base_frame'.
+1758443080.6399922 [foxglove_bridge-17] [INFO] [1758443079.722538012] [foxglove_bridge]: [WS] Unsubscribing from parameter '/ros_gz_bridge.bridge_names'.
+1758443080.6401000 [foxglove_bridge-17] [INFO] [1758443079.722564139] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate1.lazy'.
+1758443080.6402035 [foxglove_bridge-17] [INFO] [1758443079.722592057] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate9.qos_overrides./parameter_events.publisher.reliability'.
+1758443080.6403210 [foxglove_bridge-17] [INFO] [1758443079.722620490] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate2.bridge_names'.
+1758443080.6404202 [foxglove_bridge-17] [INFO] [1758443079.722646568] [foxglove_bridge]: [WS] Unsubscribing from parameter '/slam_toolbox.qos_overrides./clock.subscription.history'.
+1758443080.6405208 [foxglove_bridge-17] [INFO] [1758443079.722673624] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server./bond_disable_heartbeat_timeout'.
+1758443080.6406770 [foxglove_bridge-17] [INFO] [1758443079.722701943] [foxglove_bridge]: [WS] Unsubscribing from parameter '/waypoint_follower.loop_rate'.
+1758443080.6407723 [foxglove_bridge-17] [INFO] [1758443079.722731137] [foxglove_bridge]: [WS] Unsubscribing from parameter '/waypoint_follower.qos_overrides./clock.subscription.reliability'.
+1758443080.6408758 [foxglove_bridge-17] [INFO] [1758443079.722757311] [foxglove_bridge]: [WS] Unsubscribing from parameter '/local_costmap/local_costmap.footprint_padding'.
+1758443080.6409740 [foxglove_bridge-17] [INFO] [1758443079.722783707] [foxglove_bridge]: [WS] Unsubscribing from parameter '/lifecycle_manager_navigation.qos_overrides./parameter_events.publisher.depth'.
+1758443080.6410944 [foxglove_bridge-17] [INFO] [1758443079.722889304] [foxglove_bridge]: [WS] Unsubscribing from parameter '/static_map_server.bond_heartbeat_period'.
+1758443080.6412053 [foxglove_bridge-17] [INFO] [1758443079.722919632] [foxglove_bridge]: [WS] Unsubscribing from parameter '/behavior_server.autostart_node'.
+1758443080.6413045 [foxglove_bridge-17] [INFO] [1758443079.722945340] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.FollowPath.min_vel_x'.
+1758443080.6414030 [foxglove_bridge-17] [INFO] [1758443079.722973238] [foxglove_bridge]: [WS] Unsubscribing from parameter '/waypoint_follower.action_server_result_timeout'.
+1758443080.6417074 [foxglove_bridge-17] [INFO] [1758443079.723000563] [foxglove_bridge]: [WS] Unsubscribing from parameter '/slam_toolbox.solver_plugin'.
+1758443080.6418059 [foxglove_bridge-17] [INFO] [1758443079.723026012] [foxglove_bridge]: [WS] Unsubscribing from parameter '/robot_state_publisher.publish_frequency'.
+1758443080.6418982 [foxglove_bridge-17] [INFO] [1758443079.723060923] [foxglove_bridge]: [WS] Unsubscribing from parameter '/planner_server.costmap_update_timeout'.
+1758443080.6419935 [foxglove_bridge-17] [INFO] [1758443079.723091759] [foxglove_bridge]: [WS] Unsubscribing from parameter '/docking_server.use_sim_time'.
+1758443080.6421041 [foxglove_bridge-17] [INFO] [1758443079.723168571] [foxglove_bridge]: [WS] Unsubscribing from parameter '/static_map_server.qos_overrides./clock.subscription.reliability'.
+1758443080.6422088 [foxglove_bridge-17] [INFO] [1758443079.723196582] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate2.qos_overrides./model/gate2/odometry.publisher.depth'.
+1758443080.6430576 [foxglove_bridge-17] [INFO] [1758443079.723223234] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate9.qos_overrides./model/gate9/odometry.publisher.deadline'.
+1758443080.6433122 [foxglove_bridge-17] [INFO] [1758443079.723258490] [foxglove_bridge]: [WS] Unsubscribing from parameter '/smoother_server.use_sim_time'.
+1758443080.6434150 [foxglove_bridge-17] [INFO] [1758443079.723288238] [foxglove_bridge]: [WS] Unsubscribing from parameter '/behavior_server.qos_overrides./clock.subscription.durability'.
+1758443080.6435192 [foxglove_bridge-17] [INFO] [1758443079.723314148] [foxglove_bridge]: [WS] Unsubscribing from parameter '/smoother_server.simple_smoother.w_smooth'.
+1758443080.6436231 [foxglove_bridge-17] [INFO] [1758443079.723340455] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.FollowPath.sim_time'.
+1758443080.6437209 [foxglove_bridge-17] [INFO] [1758443079.723364774] [foxglove_bridge]: [WS] Unsubscribing from parameter '/planner_server.action_server_result_timeout'.
+1758443080.6438191 [foxglove_bridge-17] [INFO] [1758443079.723391212] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_robot_4.qos_overrides./model/robot_4/odometry.publisher.durability'.
+1758443080.6439378 [foxglove_bridge-17] [INFO] [1758443079.723420254] [foxglove_bridge]: [WS] Unsubscribing from parameter '/behavior_server.global_footprint_topic'.
+1758443080.6440361 [foxglove_bridge-17] [INFO] [1758443079.723448168] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_robot_4.subscription_heartbeat'.
+1758443080.6441686 [foxglove_bridge-17] [INFO] [1758443079.723474812] [foxglove_bridge]: [WS] Unsubscribing from parameter '/ros_gz_bridge.subscription_heartbeat'.
+1758443080.6442697 [foxglove_bridge-17] [INFO] [1758443079.723501419] [foxglove_bridge]: [WS] Unsubscribing from parameter '/bt_navigator.qos_overrides./clock.subscription.history'.
+1758443080.6443713 [foxglove_bridge-17] [INFO] [1758443079.723530280] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate8.qos_overrides./model/gate8/odometry.publisher.depth'.
+1758443080.6444702 [foxglove_bridge-17] [INFO] [1758443079.723556396] [foxglove_bridge]: [WS] Unsubscribing from parameter '/slam_toolbox.position_covariance_scale'.
+1758443080.6445704 [foxglove_bridge-17] [INFO] [1758443079.723581311] [foxglove_bridge]: [WS] Unsubscribing from parameter '/smoother_server.qos_overrides./clock.subscription.depth'.
+1758443080.6446743 [foxglove_bridge-17] [INFO] [1758443079.723606692] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.FollowPath.decel_lim_x'.
+1758443080.6447692 [foxglove_bridge-17] [INFO] [1758443079.723633193] [foxglove_bridge]: [WS] Unsubscribing from parameter '/smoother_server.robot_base_frame'.
+1758443080.6448824 [foxglove_bridge-17] [INFO] [1758443079.723659078] [foxglove_bridge]: [WS] Unsubscribing from parameter '/lidar_3d_node.h_scan_intensity'.
+1758443080.6449821 [foxglove_bridge-17] [INFO] [1758443079.723687346] [foxglove_bridge]: [WS] Unsubscribing from parameter '/position_aggregator_node.start_type_description_service'.
+1758443080.6521423 [foxglove_bridge-17] [INFO] [1758443079.758026330] [foxglove_bridge]: [WS] Unsubscribing from parameter '/behavior_server.local_footprint_topic'.
+1758443080.6524990 [foxglove_bridge-17] [INFO] [1758443079.758212239] [foxglove_bridge]: [WS] Unsubscribing from parameter '/smoother_server.simple_smoother.plugin'.
+1758443080.6526241 [foxglove_bridge-17] [INFO] [1758443079.758340879] [foxglove_bridge]: [WS] Unsubscribing from parameter '/smoother_server.costmap_topic'.
+1758443080.6527679 [foxglove_bridge-17] [INFO] [1758443079.758375130] [foxglove_bridge]: [WS] Unsubscribing from parameter '/lifecycle_manager_static_map.bond_respawn_max_duration'.
+1758443080.6528907 [foxglove_bridge-17] [INFO] [1758443079.758405847] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate1.use_sim_time'.
+1758443080.6529942 [foxglove_bridge-17] [INFO] [1758443079.758435905] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate1.qos_overrides./model/gate1/odometry.publisher.reliability'.
+1758443080.6531086 [foxglove_bridge-17] [INFO] [1758443079.758464639] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.progress_checker.plugin'.
+1758443080.6532097 [foxglove_bridge-17] [INFO] [1758443079.758491537] [foxglove_bridge]: [WS] Unsubscribing from parameter '/docking_server.qos_overrides./clock.subscription.reliability'.
+1758443080.6533103 [foxglove_bridge-17] [INFO] [1758443079.758520869] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_burger.override_timestamps_with_wall_time'.
+1758443080.6534121 [foxglove_bridge-17] [INFO] [1758443079.758548179] [foxglove_bridge]: [WS] Unsubscribing from parameter '/behavior_server.drive_on_heading.plugin'.
+1758443080.6535132 [foxglove_bridge-17] [INFO] [1758443079.758576953] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.FollowPath.BaseObstacle.class'.
+1758443080.6536140 [foxglove_bridge-17] [INFO] [1758443079.778721896] [foxglove_bridge]: [WS] Unsubscribing from parameter '/slam_toolbox.scan_topic'.
+1758443080.6537421 [foxglove_bridge-17] [INFO] [1758443079.778774325] [foxglove_bridge]: [WS] Unsubscribing from parameter '/local_costmap/local_costmap.robot_radius'.
+1758443080.6538379 [foxglove_bridge-17] [INFO] [1758443079.778801561] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_robot_3.qos_overrides./model/robot_3/odometry.publisher.deadline'.
+1758443080.6539466 [foxglove_bridge-17] [INFO] [1758443079.778831126] [foxglove_bridge]: [WS] Unsubscribing from parameter '/slam_toolbox.mode'.
+1758443080.6540401 [foxglove_bridge-17] [INFO] [1758443079.778857598] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.FollowPath.trajectory_generator_name'.
+1758443080.6541421 [foxglove_bridge-17] [INFO] [1758443079.778885143] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_robot_3.use_sim_time'.
+1758443080.6542349 [foxglove_bridge-17] [INFO] [1758443079.778912153] [foxglove_bridge]: [WS] Unsubscribing from parameter '/behavior_server.transform_tolerance'.
+1758443080.6543279 [foxglove_bridge-17] [INFO] [1758443079.778937076] [foxglove_bridge]: [WS] Unsubscribing from parameter '/bt_navigator.odom_topic'.
+1758443080.6544199 [foxglove_bridge-17] [INFO] [1758443079.778962277] [foxglove_bridge]: [WS] Unsubscribing from parameter '/docking_server.fixed_frame'.
+1758443080.6545131 [foxglove_bridge-17] [INFO] [1758443079.778986445] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.min_theta_velocity_threshold'.
+1758443080.6546068 [foxglove_bridge-17] [INFO] [1758443079.779010586] [foxglove_bridge]: [WS] Unsubscribing from parameter '/lifecycle_manager_navigation.attempt_respawn_reconnection'.
+1758443080.6547318 [foxglove_bridge-17] [INFO] [1758443079.779035355] [foxglove_bridge]: [WS] Unsubscribing from parameter '/docking_server.bond_heartbeat_period'.
+1758443080.6548257 [foxglove_bridge-17] [INFO] [1758443079.781109457] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.voxel_layer.scan.observation_persistence'.
+1758443080.6582434 [foxglove_bridge-17] [INFO] [1758443079.781164946] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.qos_overrides./clock.subscription.depth'.
+1758443080.6585064 [foxglove_bridge-17] [INFO] [1758443079.781196231] [foxglove_bridge]: [WS] Unsubscribing from parameter '/static_map_server.start_type_description_service'.
+1758443080.6586096 [foxglove_bridge-17] [INFO] [1758443079.781223844] [foxglove_bridge]: [WS] Unsubscribing from parameter '/ros_gz_bridge.qos_overrides./scan.publisher.depth'.
+1758443080.6587119 [foxglove_bridge-17] [INFO] [1758443079.781249050] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate8.qos_overrides./parameter_events.publisher.history'.
+1758443080.6588151 [foxglove_bridge-17] [INFO] [1758443079.781275113] [foxglove_bridge]: [WS] Unsubscribing from parameter '/docking_server./bond_disable_heartbeat_timeout'.
+1758443080.6589620 [foxglove_bridge-17] [INFO] [1758443079.781300436] [foxglove_bridge]: [WS] Unsubscribing from parameter '/docking_server.autostart_node'.
+1758443080.6590784 [foxglove_bridge-17] [INFO] [1758443079.781324720] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate6.override_timestamps_with_wall_time'.
+1758443080.6591799 [foxglove_bridge-17] [INFO] [1758443079.781362066] [foxglove_bridge]: [WS] Unsubscribing from parameter '/local_costmap/local_costmap.publish_frequency'.
+1758443080.6592753 [foxglove_bridge-17] [INFO] [1758443079.781389160] [foxglove_bridge]: [WS] Unsubscribing from parameter '/robot_state_publisher.qos_overrides./tf_static.publisher.reliability'.
+1758443080.6593773 [foxglove_bridge-17] [INFO] [1758443079.781502951] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate9.config_file'.
+1758443080.6594810 [foxglove_bridge-17] [INFO] [1758443079.781530236] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.voxel_layer.scan.expected_update_rate'.
+1758443080.6595824 [foxglove_bridge-17] [INFO] [1758443079.781556731] [foxglove_bridge]: [WS] Unsubscribing from parameter '/docking_server.dock_prestaging_tolerance'.
+1758443080.6597483 [foxglove_bridge-17] [INFO] [1758443079.781583011] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate10.qos_overrides./model/gate10/odometry.publisher.depth'.
+1758443080.6598513 [foxglove_bridge-17] [INFO] [1758443079.781607652] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.qos_overrides./clock.subscription.history'.
+1758443080.6599560 [foxglove_bridge-17] [INFO] [1758443079.781632677] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate1.qos_overrides./model/gate1/odometry.publisher.depth'.
+1758443080.6600804 [foxglove_bridge-17] [INFO] [1758443079.781658619] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.qos_overrides./clock.subscription.durability'.
+1758443080.6601825 [foxglove_bridge-17] [INFO] [1758443079.781684122] [foxglove_bridge]: [WS] Unsubscribing from parameter '/velocity_smoother.enable_stamped_cmd_vel'.
+1758443080.6602817 [foxglove_bridge-17] [INFO] [1758443079.781709253] [foxglove_bridge]: [WS] Unsubscribing from parameter '/behavior_server.use_sim_time'.
+1758443080.6875896 [foxglove_bridge-17] [INFO] [1758443079.781736440] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_burger.qos_overrides./parameter_events.publisher.reliability'.
+1758443080.6877768 [foxglove_bridge-17] [INFO] [1758443079.781762549] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.FollowPath.publish_transformed_plan'.
+1758443080.6880281 [foxglove_bridge-17] [INFO] [1758443079.781795138] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate5.qos_overrides./parameter_events.publisher.durability'.
+1758443080.6906123 [foxglove_bridge-17] [INFO] [1758443079.781820906] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.FollowPath.publish_global_plan'.
+1758443080.6923022 [foxglove_bridge-17] [INFO] [1758443079.781845630] [foxglove_bridge]: [WS] Unsubscribing from parameter '/static_map_server.topic_name'.
+1758443080.6952705 [foxglove_bridge-17] [INFO] [1758443079.781872047] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_robot_2.qos_overrides./model/robot_2/odometry.publisher.deadline'.
+1758443080.6982512 [foxglove_bridge-17] [INFO] [1758443079.781897524] [foxglove_bridge]: [WS] Unsubscribing from parameter '/launch_ros_4850.use_sim_time'.
+1758443080.7021413 [foxglove_bridge-17] [INFO] [1758443079.781922332] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate3.start_type_description_service'.
+1758443080.7023294 [foxglove_bridge-17] [INFO] [1758443079.781947899] [foxglove_bridge]: [WS] Unsubscribing from parameter '/velocity_smoother.min_velocity'.
+1758443080.7043135 [foxglove_bridge-17] [INFO] [1758443079.782004873] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate8.qos_overrides./model/gate8/odometry.publisher.history'.
+1758443080.7045791 [foxglove_bridge-17] [INFO] [1758443079.782029286] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate6.subscription_heartbeat'.
+1758443080.7047319 [foxglove_bridge-17] [INFO] [1758443079.782063858] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate10.bridge_names'.
+1758443080.7062569 [foxglove_bridge-17] [INFO] [1758443079.782090597] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.robot_radius'.
+1758443080.7064152 [foxglove_bridge-17] [INFO] [1758443079.782115848] [foxglove_bridge]: [WS] Unsubscribing from parameter '/velocity_smoother.max_decel'.
+1758443080.7093563 [foxglove_bridge-17] [INFO] [1758443079.782142165] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate10.start_type_description_service'.
+1758443080.7121191 [foxglove_bridge-17] [INFO] [1758443079.782166716] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate10.qos_overrides./parameter_events.publisher.reliability'.
+1758443080.7163386 [foxglove_bridge-17] [INFO] [1758443079.782190785] [foxglove_bridge]: [WS] Unsubscribing from parameter '/local_costmap/local_costmap.global_frame'.
+1758443080.7165208 [foxglove_bridge-17] [INFO] [1758443079.782214018] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_robot_2.qos_overrides./model/robot_2/odometry.publisher.durability'.
+1758443080.7166402 [foxglove_bridge-17] [INFO] [1758443079.782242065] [foxglove_bridge]: [WS] Unsubscribing from parameter '/velocity_smoother.qos_overrides./clock.subscription.durability'.
+1758443080.7167554 [foxglove_bridge-17] [INFO] [1758443079.782265441] [foxglove_bridge]: [WS] Unsubscribing from parameter '/robot_state_publisher.start_type_description_service'.
+1758443080.7168696 [foxglove_bridge-17] [INFO] [1758443079.782309636] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate9.qos_overrides./parameter_events.publisher.history'.
+1758443080.7169840 [foxglove_bridge-17] [INFO] [1758443079.782334923] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_burger.qos_overrides./model/burger/odometry.publisher.liveliness'.
+1758443080.7193904 [foxglove_bridge-17] [INFO] [1758443079.782359730] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate4.qos_overrides./model/gate4/odometry.publisher.deadline'.
+1758443080.7197375 [foxglove_bridge-17] [INFO] [1758443079.782385288] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate10.qos_overrides./model/gate10/odometry.publisher.reliability'.
+1758443080.7201331 [foxglove_bridge-17] [INFO] [1758443079.782408365] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate10.qos_overrides./model/gate10/odometry.publisher.history'.
+1758443080.7202566 [foxglove_bridge-17] [INFO] [1758443079.782431915] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_burger.qos_overrides./model/burger/odometry.publisher.depth'.
+1758443080.7206013 [foxglove_bridge-17] [INFO] [1758443079.782455420] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate10.qos_overrides./model/gate10/odometry.publisher.durability'.
+1758443080.7207308 [foxglove_bridge-17] [INFO] [1758443079.782483040] [foxglove_bridge]: [WS] Unsubscribing from parameter '/local_costmap/local_costmap.use_sim_time'.
+1758443080.7208481 [foxglove_bridge-17] [INFO] [1758443079.782507737] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate10.lazy'.
+1758443080.7209668 [foxglove_bridge-17] [INFO] [1758443079.782532507] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_robot_4.qos_overrides./model/robot_4/odometry.publisher.reliability'.
+1758443080.7222581 [foxglove_bridge-17] [INFO] [1758443079.782559375] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_burger.expand_gz_topic_names'.
+1758443080.7224190 [foxglove_bridge-17] [INFO] [1758443079.782585293] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.FollowPath.publish_trajectories'.
+1758443080.7225356 [foxglove_bridge-17] [INFO] [1758443079.782611520] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate10.use_sim_time'.
+1758443080.7226479 [foxglove_bridge-17] [INFO] [1758443079.782638996] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate10.expand_gz_topic_names'.
+1758443080.7227602 [foxglove_bridge-17] [INFO] [1758443079.782664651] [foxglove_bridge]: [WS] Unsubscribing from parameter '/waypoint_follower.qos_overrides./clock.subscription.history'.
+1758443080.7228718 [foxglove_bridge-17] [INFO] [1758443079.782697773] [foxglove_bridge]: [WS] Unsubscribing from parameter '/ros_gz_bridge.start_type_description_service'.
+1758443080.7229824 [foxglove_bridge-17] [INFO] [1758443079.782723599] [foxglove_bridge]: [WS] Unsubscribing from parameter '/smoother_server.qos_overrides./clock.subscription.durability'.
+1758443080.7231069 [foxglove_bridge-17] [INFO] [1758443079.782750073] [foxglove_bridge]: [WS] Unsubscribing from parameter '/local_costmap/local_costmap.bond_heartbeat_period'.
+1758443080.7232466 [foxglove_bridge-17] [INFO] [1758443079.782776300] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate10.config_file'.
+1758443080.7248714 [foxglove_bridge-17] [INFO] [1758443079.782801588] [foxglove_bridge]: [WS] Unsubscribing from parameter '/local_costmap/local_costmap.start_type_description_service'.
+1758443080.7251174 [foxglove_bridge-17] [INFO] [1758443079.782826884] [foxglove_bridge]: [WS] Unsubscribing from parameter '/lidar_3d_node.use_sim_time'.
+1758443080.7252810 [foxglove_bridge-17] [INFO] [1758443079.782853963] [foxglove_bridge]: [WS] Unsubscribing from parameter '/lifecycle_manager_navigation.use_sim_time'.
+1758443080.7269251 [foxglove_bridge-17] [INFO] [1758443079.782882149] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.FollowPath.Oscillation.x_only_threshold'.
+1758443080.7287152 [foxglove_bridge-17] [INFO] [1758443079.782906271] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate7.use_sim_time'.
+1758443080.7505622 [foxglove_bridge-17] [INFO] [1758443079.782931936] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate9.qos_overrides./model/gate9/odometry.publisher.liveliness'.
+1758443080.7509799 [foxglove_bridge-17] [INFO] [1758443079.782959382] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate8.use_sim_time'.
+1758443080.7510991 [foxglove_bridge-17] [INFO] [1758443079.782990394] [foxglove_bridge]: [WS] Unsubscribing from parameter '/ros_gz_bridge.use_sim_time'.
+1758443080.7512014 [foxglove_bridge-17] [INFO] [1758443079.783016332] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate7.bridge_names'.
+1758443080.7512994 [foxglove_bridge-17] [INFO] [1758443079.799201006] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate4.subscription_heartbeat'.
+1758443080.7513964 [foxglove_bridge-17] [INFO] [1758443079.799513585] [foxglove_bridge]: [WS] Unsubscribing from parameter '/slam_toolbox.paused_new_measurements'.
+1758443080.7514944 [foxglove_bridge-17] [INFO] [1758443079.799544733] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate1.start_type_description_service'.
+1758443080.7515898 [foxglove_bridge-17] [INFO] [1758443079.799572779] [foxglove_bridge]: [WS] Unsubscribing from parameter '/planner_server.start_type_description_service'.
+1758443080.7516847 [foxglove_bridge-17] [INFO] [1758443079.799623874] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate7.qos_overrides./parameter_events.publisher.history'.
+1758443080.7517855 [foxglove_bridge-17] [INFO] [1758443079.799655334] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate7.qos_overrides./model/gate7/odometry.publisher.liveliness'.
+1758443080.7518876 [foxglove_bridge-17] [INFO] [1758443079.799682738] [foxglove_bridge]: [WS] Unsubscribing from parameter '/robot_state_publisher.qos_overrides./tf_static.publisher.depth'.
+1758443080.7519913 [foxglove_bridge-17] [INFO] [1758443079.799708170] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate7.qos_overrides./model/gate7/odometry.publisher.history'.
+1758443080.7521014 [foxglove_bridge-17] [INFO] [1758443079.799733829] [foxglove_bridge]: [WS] Unsubscribing from parameter '/polygon_node.start_type_description_service'.
+1758443080.7522092 [foxglove_bridge-17] [INFO] [1758443079.799758018] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate7.qos_overrides./model/gate7/odometry.publisher.durability'.
+1758443080.7652702 [foxglove_bridge-17] [INFO] [1758443079.799783735] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate6.qos_overrides./parameter_events.publisher.durability'.
+1758443080.7654827 [foxglove_bridge-17] [INFO] [1758443079.799811948] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate6.use_sim_time'.
+1758443080.7655880 [foxglove_bridge-17] [INFO] [1758443079.799836685] [foxglove_bridge]: [WS] Unsubscribing from parameter '/slam_toolbox.qos_overrides./tf.publisher.reliability'.
+1758443080.7657068 [foxglove_bridge-17] [INFO] [1758443079.799863329] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate4.use_sim_time'.
+1758443080.7658029 [foxglove_bridge-17] [INFO] [1758443079.799894940] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate7.subscription_heartbeat'.
+1758443080.7658973 [foxglove_bridge-17] [INFO] [1758443079.799920223] [foxglove_bridge]: [WS] Unsubscribing from parameter '/lifecycle_manager_navigation.diagnostic_updater.period'.
+1758443080.7659922 [foxglove_bridge-17] [INFO] [1758443079.799945604] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.obstacle_layer.scan.raytrace_max_range'.
+1758443080.7662346 [foxglove_bridge-17] [INFO] [1758443079.799970981] [foxglove_bridge]: [WS] Unsubscribing from parameter '/lifecycle_manager_static_map.bond_timeout'.
+1758443080.7663381 [foxglove_bridge-17] [INFO] [1758443079.799996428] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate5.subscription_heartbeat'.
+1758443080.7664335 [foxglove_bridge-17] [INFO] [1758443079.800021653] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate3.qos_overrides./model/gate3/odometry.publisher.history'.
+1758443080.7690983 [foxglove_bridge-17] [INFO] [1758443079.800062671] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate8.qos_overrides./model/gate8/odometry.publisher.reliability'.
+1758443080.7694676 [foxglove_bridge-17] [INFO] [1758443079.800091485] [foxglove_bridge]: [WS] Unsubscribing from parameter '/behavior_server.enable_stamped_cmd_vel'.
+1758443080.7724547 [foxglove_bridge-17] [INFO] [1758443079.800117573] [foxglove_bridge]: [WS] Unsubscribing from parameter '/behavior_server.projection_time'.
+1758443080.7725794 [foxglove_bridge-17] [INFO] [1758443079.800146143] [foxglove_bridge]: [WS] Unsubscribing from parameter '/slam_toolbox.qos_overrides./clock.subscription.reliability'.
+1758443080.8043292 [foxglove_bridge-17] [INFO] [1758443079.800170612] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate8.qos_overrides./model/gate8/odometry.publisher.deadline'.
+1758443080.8044791 [foxglove_bridge-17] [INFO] [1758443079.800197418] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate6.start_type_description_service'.
+1758443080.8045821 [foxglove_bridge-17] [INFO] [1758443079.800223097] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.FollowPath.prune_plan'.
+1758443080.8046861 [foxglove_bridge-17] [INFO] [1758443079.800255331] [foxglove_bridge]: [WS] Unsubscribing from parameter '/behavior_server.action_server_result_timeout'.
+1758443080.8047886 [foxglove_bridge-17] [INFO] [1758443079.800282586] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate7.lazy'.
+1758443080.8048863 [foxglove_bridge-17] [INFO] [1758443079.800337665] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate4.expand_gz_topic_names'.
+1758443080.8050089 [foxglove_bridge-17] [INFO] [1758443079.800365886] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate6.qos_overrides./model/gate6/odometry.publisher.history'.
+1758443080.8093679 [foxglove_bridge-17] [INFO] [1758443079.800392795] [foxglove_bridge]: [WS] Unsubscribing from parameter '/waypoint_follower.global_frame_id'.
+1758443080.8095233 [foxglove_bridge-17] [INFO] [1758443079.800419894] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.FollowPath.Oscillation.oscillation_reset_time'.
+1758443080.8096249 [foxglove_bridge-17] [INFO] [1758443079.800446748] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_burger.qos_overrides./model/burger/odometry.publisher.deadline'.
+1758443080.8097525 [foxglove_bridge-17] [INFO] [1758443079.800473242] [foxglove_bridge]: [WS] Unsubscribing from parameter '/bt_navigator.goals_blackboard_id'.
+1758443080.8098512 [foxglove_bridge-17] [INFO] [1758443079.800499311] [foxglove_bridge]: [WS] Unsubscribing from parameter '/local_costmap/local_costmap.voxel_layer.scan.observation_persistence'.
+1758443080.8099618 [foxglove_bridge-17] [INFO] [1758443079.800525041] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate7.config_file'.
+1758443080.8100669 [foxglove_bridge-17] [INFO] [1758443079.800550925] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate7.qos_overrides./model/gate7/odometry.publisher.deadline'.
+1758443080.8101642 [foxglove_bridge-17] [INFO] [1758443079.800576642] [foxglove_bridge]: [WS] Unsubscribing from parameter '/slam_toolbox.loop_search_space_resolution'.
+1758443080.8102589 [foxglove_bridge-17] [INFO] [1758443079.800630682] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate6.qos_overrides./model/gate6/odometry.publisher.depth'.
+1758443080.8103526 [foxglove_bridge-17] [INFO] [1758443079.800677613] [foxglove_bridge]: [WS] Unsubscribing from parameter '/behavior_server.qos_overrides./clock.subscription.depth'.
+1758443080.8104455 [foxglove_bridge-17] [INFO] [1758443079.800708832] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate4.qos_overrides./parameter_events.publisher.history'.
+1758443080.8105383 [foxglove_bridge-17] [INFO] [1758443079.800736023] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate6.lazy'.
+1758443080.8106303 [foxglove_bridge-17] [INFO] [1758443079.800762134] [foxglove_bridge]: [WS] Unsubscribing from parameter '/ros_gz_bridge.qos_overrides./tf.publisher.depth'.
+1758443080.8107233 [foxglove_bridge-17] [INFO] [1758443079.800787311] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate6.expand_gz_topic_names'.
+1758443080.8396502 [foxglove_bridge-17] [INFO] [1758443079.800812907] [foxglove_bridge]: [WS] Unsubscribing from parameter '/behavior_server.global_frame'.
+1758443080.8398380 [foxglove_bridge-17] [INFO] [1758443079.800838252] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate4.qos_overrides./model/gate4/odometry.publisher.reliability'.
+1758443080.8399451 [foxglove_bridge-17] [INFO] [1758443079.800864876] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate3.config_file'.
+1758443080.8400843 [foxglove_bridge-17] [INFO] [1758443079.800889884] [foxglove_bridge]: [WS] Unsubscribing from parameter '/slam_toolbox.correlation_search_space_dimension'.
+1758443080.8401933 [foxglove_bridge-17] [INFO] [1758443079.800915443] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate6.bridge_names'.
+1758443080.8403177 [foxglove_bridge-17] [INFO] [1758443079.800940796] [foxglove_bridge]: [WS] Unsubscribing from parameter '/planner_server.qos_overrides./clock.subscription.reliability'.
+1758443080.8404193 [foxglove_bridge-17] [INFO] [1758443079.800966863] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_robot_4.qos_overrides./parameter_events.publisher.durability'.
+1758443080.8405216 [foxglove_bridge-17] [INFO] [1758443079.800992482] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate5.qos_overrides./model/gate5/odometry.publisher.liveliness'.
+1758443080.8406205 [foxglove_bridge-17] [INFO] [1758443079.801018200] [foxglove_bridge]: [WS] Unsubscribing from parameter '/lifecycle_manager_navigation.qos_overrides./clock.subscription.history'.
+1758443080.8407195 [foxglove_bridge-17] [INFO] [1758443079.801052472] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.min_x_velocity_threshold'.
+1758443080.8408201 [foxglove_bridge-17] [INFO] [1758443079.801078878] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate5.qos_overrides./model/gate5/odometry.publisher.deadline'.
+1758443080.8409731 [foxglove_bridge-17] [INFO] [1758443079.801109449] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_robot_2.qos_overrides./model/robot_2/odometry.publisher.history'.
+1758443080.8411050 [foxglove_bridge-17] [INFO] [1758443079.801132566] [foxglove_bridge]: [WS] Unsubscribing from parameter '/robot_state_publisher.qos_overrides./joint_states.subscription.reliability'.
+1758443080.8412261 [foxglove_bridge-17] [INFO] [1758443079.801177868] [foxglove_bridge]: [WS] Unsubscribing from parameter '/slam_toolbox.map_start_pose'.
+1758443080.8413260 [foxglove_bridge-17] [INFO] [1758443079.801201985] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.failure_tolerance'.
+1758443080.8414242 [foxglove_bridge-17] [INFO] [1758443079.801224137] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate5.expand_gz_topic_names'.
+1758443080.8415201 [foxglove_bridge-17] [INFO] [1758443079.801247614] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate8.bridge_names'.
+1758443080.8416142 [foxglove_bridge-17] [INFO] [1758443079.801274940] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.min_y_velocity_threshold'.
+1758443080.8417118 [foxglove_bridge-17] [INFO] [1758443079.801302782] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate5.config_file'.
+1758443080.8672533 [foxglove_bridge-17] [INFO] [1758443079.801326551] [foxglove_bridge]: [WS] Unsubscribing from parameter '/slam_toolbox.interactive_mode'.
+1758443080.8677094 [foxglove_bridge-17] [INFO] [1758443079.801354379] [foxglove_bridge]: [WS] Unsubscribing from parameter '/slam_toolbox.minimum_travel_distance'.
+1758443080.8678193 [foxglove_bridge-17] [INFO] [1758443079.801379028] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate5.use_sim_time'.
+1758443080.8679237 [foxglove_bridge-17] [INFO] [1758443079.801402639] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate5.bridge_names'.
+1758443080.8680263 [foxglove_bridge-17] [INFO] [1758443079.801427477] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate4.qos_overrides./model/gate4/odometry.publisher.liveliness'.
+1758443080.8681493 [foxglove_bridge-17] [INFO] [1758443079.801453624] [foxglove_bridge]: [WS] Unsubscribing from parameter '/ros_gz_bridge.qos_overrides./tf.publisher.durability'.
+1758443080.8682480 [foxglove_bridge-17] [INFO] [1758443079.801479159] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate4.qos_overrides./model/gate4/odometry.publisher.history'.
+1758443080.8683438 [foxglove_bridge-17] [INFO] [1758443079.801505624] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate4.lazy'.
+1758443080.8684392 [foxglove_bridge-17] [INFO] [1758443079.801530946] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate4.qos_overrides./parameter_events.publisher.depth'.
+1758443080.8685410 [foxglove_bridge-17] [INFO] [1758443079.801557001] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate4.bridge_names'.
+1758443080.8686354 [foxglove_bridge-17] [INFO] [1758443079.801585983] [foxglove_bridge]: [WS] Unsubscribing from parameter '/launch_ros_4850.start_type_description_service'.
+1758443080.8687291 [foxglove_bridge-17] [INFO] [1758443079.801611218] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate3.lazy'.
+1758443080.8688209 [foxglove_bridge-17] [INFO] [1758443079.801637765] [foxglove_bridge]: [WS] Unsubscribing from parameter '/planner_server./bond_disable_heartbeat_timeout'.
+1758443080.8689139 [foxglove_bridge-17] [INFO] [1758443079.801664046] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_robot_4.use_sim_time'.
+1758443080.8690064 [foxglove_bridge-17] [INFO] [1758443079.801687520] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.obstacle_layer.scan.obstacle_max_range'.
+1758443080.8839569 [foxglove_bridge-17] [INFO] [1758443079.801710419] [foxglove_bridge]: [WS] Unsubscribing from parameter '/behavior_server.cycle_frequency'.
+1758443080.8842995 [foxglove_bridge-17] [INFO] [1758443079.801762016] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_robot_4.start_type_description_service'.
+1758443080.8844137 [foxglove_bridge-17] [INFO] [1758443079.801789084] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_robot_4.qos_overrides./parameter_events.publisher.reliability'.
+1758443080.8845415 [foxglove_bridge-17] [INFO] [1758443079.801956956] [foxglove_bridge]: [WS] Unsubscribing from parameter '/ros_gz_bridge.qos_overrides./odom.publisher.depth'.
+1758443080.8846393 [foxglove_bridge-17] [INFO] [1758443079.802015818] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.controller_plugins'.
+1758443080.8847344 [foxglove_bridge-17] [INFO] [1758443079.802055507] [foxglove_bridge]: [WS] Unsubscribing from parameter '/smoother_server.bond_heartbeat_period'.
+1758443080.8848298 [foxglove_bridge-17] [INFO] [1758443079.802083209] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_robot_2.qos_overrides./parameter_events.publisher.reliability'.
+1758443080.8849378 [foxglove_bridge-17] [INFO] [1758443079.802120903] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.goal_checker.stateful'.
+1758443080.8850369 [foxglove_bridge-17] [INFO] [1758443079.802149010] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_robot_4.qos_overrides./parameter_events.publisher.depth'.
+1758443080.8851521 [foxglove_bridge-17] [INFO] [1758443079.802206278] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_robot_4.qos_overrides./model/robot_4/odometry.publisher.liveliness'.
+1758443080.8852470 [foxglove_bridge-17] [INFO] [1758443079.802233919] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate5.start_type_description_service'.
+1758443080.8853424 [foxglove_bridge-17] [INFO] [1758443079.802258763] [foxglove_bridge]: [WS] Unsubscribing from parameter '/slam_toolbox.qos_overrides./tf.publisher.history'.
+1758443080.8854349 [foxglove_bridge-17] [INFO] [1758443079.802283574] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.progress_checker.required_movement_radius'.
+1758443080.8855283 [foxglove_bridge-17] [INFO] [1758443079.802310668] [foxglove_bridge]: [WS] Unsubscribing from parameter '/bt_navigator.filter_duration'.
+1758443080.8856206 [foxglove_bridge-17] [INFO] [1758443079.802335272] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.voxel_layer.scan.raytrace_max_range'.
+1758443080.8857124 [foxglove_bridge-17] [INFO] [1758443079.802361084] [foxglove_bridge]: [WS] Unsubscribing from parameter '/waypoint_follower.qos_overrides./clock.subscription.durability'.
+1758443080.8858061 [foxglove_bridge-17] [INFO] [1758443079.802386684] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_robot_4.qos_overrides./model/robot_4/odometry.publisher.history'.
+1758443080.8858998 [foxglove_bridge-17] [INFO] [1758443079.802413147] [foxglove_bridge]: [WS] Unsubscribing from parameter '/ros_gz_bridge.qos_overrides./scan.publisher.durability'.
+1758443080.8859899 [foxglove_bridge-17] [INFO] [1758443079.802439759] [foxglove_bridge]: [WS] Unsubscribing from parameter '/bt_navigator.goal_blackboard_id'.
+1758443080.8860898 [foxglove_bridge-17] [INFO] [1758443079.802549389] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_robot_4.override_timestamps_with_wall_time'.
+1758443080.8861833 [foxglove_bridge-17] [INFO] [1758443079.802577944] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_robot_4.expand_gz_topic_names'.
+1758443080.8862729 [foxglove_bridge-17] [INFO] [1758443079.802602790] [foxglove_bridge]: [WS] Unsubscribing from parameter '/static_map_server./bond_disable_heartbeat_timeout'.
+1758443080.8863666 [foxglove_bridge-17] [INFO] [1758443079.802628801] [foxglove_bridge]: [WS] Unsubscribing from parameter '/docking_server.qos_overrides./clock.subscription.durability'.
+1758443080.8864608 [foxglove_bridge-17] [INFO] [1758443079.802655354] [foxglove_bridge]: [WS] Unsubscribing from parameter '/smoother_server.qos_overrides./clock.subscription.reliability'.
+1758443080.8865528 [foxglove_bridge-17] [INFO] [1758443079.802681646] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate3.subscription_heartbeat'.
+1758443080.8866699 [foxglove_bridge-17] [INFO] [1758443079.802709449] [foxglove_bridge]: [WS] Unsubscribing from parameter '/local_costmap/local_costmap.observation_sources'.
+1758443080.8867640 [foxglove_bridge-17] [INFO] [1758443079.802737396] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate7.start_type_description_service'.
+1758443080.8868544 [foxglove_bridge-17] [INFO] [1758443079.802763011] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.always_send_full_costmap'.
+1758443080.8869462 [foxglove_bridge-17] [INFO] [1758443079.802944030] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.origin_y'.
+1758443080.8870363 [foxglove_bridge-17] [INFO] [1758443079.802975034] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate3.qos_overrides./parameter_events.publisher.reliability'.
+1758443080.9011850 [foxglove_bridge-17] [INFO] [1758443079.803025435] [foxglove_bridge]: [WS] Unsubscribing from parameter '/planner_server.planner_plugins'.
+1758443080.9032764 [foxglove_bridge-17] [INFO] [1758443079.803061139] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate9.qos_overrides./model/gate9/odometry.publisher.durability'.
+1758443080.9036169 [foxglove_bridge-17] [INFO] [1758443079.803089008] [foxglove_bridge]: [WS] Unsubscribing from parameter '/waypoint_follower.use_sim_time'.
+1758443080.9037261 [foxglove_bridge-17] [INFO] [1758443079.803117221] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate3.qos_overrides./parameter_events.publisher.history'.
+1758443080.9038279 [foxglove_bridge-17] [INFO] [1758443079.803144913] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_robot_2.qos_overrides./parameter_events.publisher.depth'.
+1758443080.9039237 [foxglove_bridge-17] [INFO] [1758443079.803178680] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate3.qos_overrides./parameter_events.publisher.durability'.
+1758443080.9040210 [foxglove_bridge-17] [INFO] [1758443079.803202669] [foxglove_bridge]: [WS] Unsubscribing from parameter '/ros_gz_bridge.qos_overrides./tf.publisher.history'.
+1758443080.9192150 [foxglove_bridge-17] [INFO] [1758443079.803228271] [foxglove_bridge]: [WS] Unsubscribing from parameter '/smoother_server.qos_overrides./clock.subscription.history'.
+1758443080.9195728 [foxglove_bridge-17] [INFO] [1758443079.803287040] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate3.qos_overrides./model/gate3/odometry.publisher.liveliness'.
+1758443080.9196930 [foxglove_bridge-17] [INFO] [1758443079.803316604] [foxglove_bridge]: [WS] Unsubscribing from parameter '/ros_gz_bridge.qos_overrides./tf.publisher.liveliness'.
+1758443080.9198062 [foxglove_bridge-17] [INFO] [1758443079.803342889] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate3.qos_overrides./model/gate3/odometry.publisher.depth'.
+1758443080.9199183 [foxglove_bridge-17] [INFO] [1758443079.803369216] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.obstacle_layer.scan.inf_is_valid'.
+1758443080.9200301 [foxglove_bridge-17] [INFO] [1758443079.803395025] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.FollowPath.publish_cost_grid_pc'.
+1758443080.9201517 [foxglove_bridge-17] [INFO] [1758443079.803420787] [foxglove_bridge]: [WS] Unsubscribing from parameter '/behavior_server.qos_overrides./clock.subscription.history'.
+1758443080.9202631 [foxglove_bridge-17] [INFO] [1758443079.803447008] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate3.override_timestamps_with_wall_time'.
+1758443080.9203801 [foxglove_bridge-17] [INFO] [1758443079.803471712] [foxglove_bridge]: [WS] Unsubscribing from parameter '/planner_server.GridBased.allow_unknown'.
+1758443080.9204872 [foxglove_bridge-17] [INFO] [1758443079.803529311] [foxglove_bridge]: [WS] Unsubscribing from parameter '/robot_state_publisher.qos_overrides./clock.subscription.reliability'.
+1758443080.9205940 [foxglove_bridge-17] [INFO] [1758443079.803556381] [foxglove_bridge]: [WS] Unsubscribing from parameter '/bt_navigator.robot_base_frame'.
+1758443080.9207263 [foxglove_bridge-17] [INFO] [1758443079.803581215] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.FollowPath.include_last_point'.
+1758443080.9208398 [foxglove_bridge-17] [INFO] [1758443079.803607011] [foxglove_bridge]: [WS] Unsubscribing from parameter '/behavior_server.local_frame'.
+1758443080.9237194 [foxglove_bridge-17] [INFO] [1758443079.803632375] [foxglove_bridge]: [WS] Unsubscribing from parameter '/behavior_server.spin.plugin'.
+1758443080.9243658 [foxglove_bridge-17] [INFO] [1758443079.803657419] [foxglove_bridge]: [WS] Unsubscribing from parameter '/lifecycle_manager_navigation.qos_overrides./parameter_events.publisher.durability'.
+1758443080.9254549 [foxglove_bridge-17] [INFO] [1758443079.803681979] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.FollowPath.acc_lim_x'.
+1758443080.9258945 [foxglove_bridge-17] [INFO] [1758443079.803706779] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.FollowPath.Oscillation.class'.
+1758443080.9261777 [foxglove_bridge-17] [INFO] [1758443079.803731410] [foxglove_bridge]: [WS] Unsubscribing from parameter '/planner_server.qos_overrides./clock.subscription.durability'.
+1758443080.9269185 [foxglove_bridge-17] [INFO] [1758443079.803755617] [foxglove_bridge]: [WS] Unsubscribing from parameter '/velocity_smoother.odom_topic'.
+1758443080.9271133 [foxglove_bridge-17] [INFO] [1758443079.803781185] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate1.subscription_heartbeat'.
+1758443080.9272280 [foxglove_bridge-17] [INFO] [1758443079.803808174] [foxglove_bridge]: [WS] Unsubscribing from parameter '/behavior_server.cmd_vel_teleop'.
+1758443080.9273319 [foxglove_bridge-17] [INFO] [1758443079.803831818] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate6.qos_overrides./model/gate6/odometry.publisher.durability'.
+1758443080.9274378 [foxglove_bridge-17] [INFO] [1758443079.803861121] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_robot_4.qos_overrides./model/robot_4/odometry.publisher.deadline'.
+1758443080.9286904 [foxglove_bridge-17] [INFO] [1758443079.803886925] [foxglove_bridge]: [WS] Unsubscribing from parameter '/behavior_server.assisted_teleop.plugin'.
+1758443080.9288592 [foxglove_bridge-17] [INFO] [1758443079.803916026] [foxglove_bridge]: [WS] Unsubscribing from parameter '/robot_state_publisher.qos_overrides./joint_states.subscription.depth'.
+1758443080.9289737 [foxglove_bridge-17] [INFO] [1758443079.803941876] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate5.qos_overrides./model/gate5/odometry.publisher.reliability'.
+1758443080.9290905 [foxglove_bridge-17] [INFO] [1758443079.803995001] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate1.qos_overrides./model/gate1/odometry.publisher.history'.
+1758443080.9291997 [foxglove_bridge-17] [INFO] [1758443079.804027310] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_robot_2.expand_gz_topic_names'.
+1758443080.9293058 [foxglove_bridge-17] [INFO] [1758443079.804059910] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate1.qos_overrides./model/gate1/odometry.publisher.deadline'.
+1758443080.9332266 [foxglove_bridge-17] [INFO] [1758443079.804087600] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate1.override_timestamps_with_wall_time'.
+1758443080.9334295 [foxglove_bridge-17] [INFO] [1758443079.804148969] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate7.qos_overrides./parameter_events.publisher.reliability'.
+1758443080.9335372 [foxglove_bridge-17] [INFO] [1758443079.804181088] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.FollowPath.GoalAlign.class'.
+1758443080.9336376 [foxglove_bridge-17] [INFO] [1758443079.804205632] [foxglove_bridge]: [WS] Unsubscribing from parameter '/planner_server.qos_overrides./clock.subscription.depth'.
+1758443080.9337602 [foxglove_bridge-17] [INFO] [1758443079.804230239] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate4.qos_overrides./parameter_events.publisher.reliability'.
+1758443080.9338660 [foxglove_bridge-17] [INFO] [1758443079.804257994] [foxglove_bridge]: [WS] Unsubscribing from parameter '/robot_state_publisher.qos_overrides./tf.publisher.history'.
+1758443080.9339681 [foxglove_bridge-17] [INFO] [1758443079.804286683] [foxglove_bridge]: [WS] Unsubscribing from parameter '/bt_navigator.default_nav_to_pose_bt_xml'.
+1758443080.9363501 [foxglove_bridge-17] [INFO] [1758443079.804313175] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_robot_4.config_file'.
+1758443080.9364734 [foxglove_bridge-17] [INFO] [1758443079.804337960] [foxglove_bridge]: [WS] Unsubscribing from parameter '/lifecycle_manager_navigation.qos_overrides./clock.subscription.reliability'.
+1758443080.9365766 [foxglove_bridge-17] [INFO] [1758443079.804366094] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_robot_3.qos_overrides./parameter_events.publisher.reliability'.
+1758443080.9366813 [foxglove_bridge-17] [INFO] [1758443079.804392036] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate6.config_file'.
+1758443080.9367828 [foxglove_bridge-17] [INFO] [1758443079.804421670] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate1.config_file'.
+1758443080.9368811 [foxglove_bridge-17] [INFO] [1758443079.804449639] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.costmap_update_timeout'.
+1758443080.9369838 [foxglove_bridge-17] [INFO] [1758443079.804475404] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate1.bridge_names'.
+1758443080.9370997 [foxglove_bridge-17] [INFO] [1758443079.804504251] [foxglove_bridge]: [WS] Unsubscribing from parameter '/lidar_3d_node.v_scan_intensity'.
+1758443080.9372022 [foxglove_bridge-17] [INFO] [1758443079.804539166] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.FollowPath.RotateToGoal.lookahead_time'.
+1758443080.9373066 [foxglove_bridge-17] [INFO] [1758443079.804570359] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_robot_2.subscription_heartbeat'.
+1758443080.9374082 [foxglove_bridge-17] [INFO] [1758443079.804597095] [foxglove_bridge]: [WS] Unsubscribing from parameter '/local_costmap/local_costmap.origin_x'.
+1758443080.9375107 [foxglove_bridge-17] [INFO] [1758443079.804622636] [foxglove_bridge]: [WS] Unsubscribing from parameter '/robot_state_publisher.qos_overrides./clock.subscription.history'.
+1758443080.9376144 [foxglove_bridge-17] [INFO] [1758443079.804648109] [foxglove_bridge]: [WS] Unsubscribing from parameter '/behavior_server.simulate_ahead_time'.
+1758443080.9377213 [foxglove_bridge-17] [INFO] [1758443079.804676046] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap.obstacle_layer.scan.topic'.
+1758443080.9378204 [foxglove_bridge-17] [INFO] [1758443079.804703232] [foxglove_bridge]: [WS] Unsubscribing from parameter '/ros_gz_bridge.qos_overrides./clock.publisher.history'.
+1758443080.9379218 [foxglove_bridge-17] [INFO] [1758443079.804731304] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_burger.qos_overrides./model/burger/odometry.publisher.history'.
+1758443080.9380329 [foxglove_bridge-17] [INFO] [1758443079.804760813] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate7.qos_overrides./parameter_events.publisher.depth'.
+1758443080.9582126 [foxglove_bridge-17] [INFO] [1758443079.804786663] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate10.qos_overrides./parameter_events.publisher.history'.
+1758443080.9694252 [foxglove_bridge-17] [INFO] [1758443079.804816555] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate9.qos_overrides./parameter_events.publisher.depth'.
+1758443080.9697309 [foxglove_bridge-17] [INFO] [1758443079.804844078] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_robot_2.qos_overrides./parameter_events.publisher.history'.
+1758443080.9698570 [foxglove_bridge-17] [INFO] [1758443079.804867193] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_robot_2.qos_overrides./parameter_events.publisher.durability'.
+1758443080.9699669 [foxglove_bridge-17] [INFO] [1758443079.804895411] [foxglove_bridge]: [WS] Unsubscribing from parameter '/slam_toolbox.map_update_interval'.
+1758443080.9700897 [foxglove_bridge-17] [INFO] [1758443079.804924211] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_robot_2.qos_overrides./model/robot_2/odometry.publisher.reliability'.
+1758443080.9701946 [foxglove_bridge-17] [INFO] [1758443079.804979960] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.FollowPath.PathAlign.aggregation_type'.
+1758443080.9702995 [foxglove_bridge-17] [INFO] [1758443079.805005718] [foxglove_bridge]: [WS] Unsubscribing from parameter '/global_costmap/global_costmap./bond_disable_heartbeat_timeout'.
+1758443080.9804132 [foxglove_bridge-17] [INFO] [1758443079.805031301] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_robot_4.qos_overrides./parameter_events.publisher.history'.
+1758443080.9805913 [foxglove_bridge-17] [INFO] [1758443079.805093253] [foxglove_bridge]: [WS] Unsubscribing from parameter '/slam_toolbox.scan_queue_size'.
+1758443080.9807048 [foxglove_bridge-17] [INFO] [1758443079.805121690] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate1.qos_overrides./parameter_events.publisher.durability'.
+1758443080.9920259 [foxglove_bridge-17] [INFO] [1758443079.805146554] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.FollowPath.plugin'.
+1758443080.9924023 [foxglove_bridge-17] [INFO] [1758443079.805170183] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.FollowPath.marker_lifetime'.
+1758443080.9925156 [foxglove_bridge-17] [INFO] [1758443079.805195800] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate3.bridge_names'.
+1758443080.9926219 [foxglove_bridge-17] [INFO] [1758443079.805221908] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate8.override_timestamps_with_wall_time'.
+1758443080.9927630 [foxglove_bridge-17] [INFO] [1758443079.805250326] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_robot_2.qos_overrides./model/robot_2/odometry.publisher.depth'.
+1758443080.9928718 [foxglove_bridge-17] [INFO] [1758443079.805275287] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_robot_2.override_timestamps_with_wall_time'.
+1758443080.9929724 [foxglove_bridge-17] [INFO] [1758443079.805302050] [foxglove_bridge]: [WS] Unsubscribing from parameter '/planner_server.qos_overrides./clock.subscription.history'.
+1758443080.9930854 [foxglove_bridge-17] [INFO] [1758443079.805329582] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.FollowPath.BaseObstacle.sum_scores'.
+1758443080.9931872 [foxglove_bridge-17] [INFO] [1758443079.805356352] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_robot_2.lazy'.
+1758443080.9932942 [foxglove_bridge-17] [INFO] [1758443079.805381606] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.FollowPath.max_vel_y'.
+1758443080.9933984 [foxglove_bridge-17] [INFO] [1758443079.805407704] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate10.qos_overrides./parameter_events.publisher.depth'.
+1758443080.9935086 [foxglove_bridge-17] [INFO] [1758443079.805434068] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate1.qos_overrides./parameter_events.publisher.history'.
+1758443080.9936135 [foxglove_bridge-17] [INFO] [1758443079.805460722] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.FollowPath.discretize_by_time'.
+1758443081.0056012 [foxglove_bridge-17] [INFO] [1758443079.805487352] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_robot_2.config_file'.
+1758443081.0059700 [foxglove_bridge-17] [INFO] [1758443079.805514270] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_robot_2.bridge_names'.
+1758443081.0060952 [foxglove_bridge-17] [INFO] [1758443079.805542499] [foxglove_bridge]: [WS] Unsubscribing from parameter '/behavior_server.robot_base_frame'.
+1758443081.0062025 [foxglove_bridge-17] [INFO] [1758443079.805568581] [foxglove_bridge]: [WS] Unsubscribing from parameter '/bt_navigator.use_sim_time'.
+1758443081.0063059 [foxglove_bridge-17] [INFO] [1758443079.805595376] [foxglove_bridge]: [WS] Unsubscribing from parameter '/local_costmap/local_costmap.voxel_layer.scan.topic'.
+1758443081.0064116 [foxglove_bridge-17] [INFO] [1758443079.805620390] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_robot_3.override_timestamps_with_wall_time'.
+1758443081.0065169 [foxglove_bridge-17] [INFO] [1758443079.805651602] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate10.qos_overrides./model/gate10/odometry.publisher.liveliness'.
+1758443081.0066197 [foxglove_bridge-17] [INFO] [1758443079.805679021] [foxglove_bridge]: [WS] Unsubscribing from parameter '/bt_navigator.qos_overrides./clock.subscription.reliability'.
+1758443081.0067196 [foxglove_bridge-17] [INFO] [1758443079.805706631] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.FollowPath.critics'.
+1758443081.0068195 [foxglove_bridge-17] [INFO] [1758443079.805733810] [foxglove_bridge]: [WS] Unsubscribing from parameter '/ros_gz_bridge.qos_overrides./tf.publisher.reliability'.
+1758443081.0069249 [foxglove_bridge-17] [INFO] [1758443079.805759616] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate1.expand_gz_topic_names'.
+1758443081.0070274 [foxglove_bridge-17] [INFO] [1758443079.805816603] [foxglove_bridge]: [WS] Unsubscribing from parameter '/slam_toolbox.yaw_covariance_scale'.
+1758443081.0202858 [foxglove_bridge-17] [INFO] [1758443079.805842591] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.FollowPath.max_speed_xy'.
+1758443081.0204313 [foxglove_bridge-17] [INFO] [1758443079.805868476] [foxglove_bridge]: [WS] Unsubscribing from parameter '/bt_navigator.plugin_lib_names'.
+1758443081.0205345 [foxglove_bridge-17] [INFO] [1758443079.805894294] [foxglove_bridge]: [WS] Unsubscribing from parameter '/bt_navigator.path_blackboard_id'.
+1758443081.0206349 [foxglove_bridge-17] [INFO] [1758443079.805919614] [foxglove_bridge]: [WS] Unsubscribing from parameter '/ros_gz_bridge.qos_overrides./clock.publisher.depth'.
+1758443081.0207372 [foxglove_bridge-17] [INFO] [1758443079.805943661] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_robot_4.lazy'.
+1758443081.0208375 [foxglove_bridge-17] [INFO] [1758443079.805967089] [foxglove_bridge]: [WS] Unsubscribing from parameter '/bt_navigator.navigators'.
+1758443081.0254161 [foxglove_bridge-17] [INFO] [1758443079.805992500] [foxglove_bridge]: [WS] Unsubscribing from parameter '/bt_navigator.navigate_to_pose.plugin'.
+1758443081.0312099 [foxglove_bridge-17] [INFO] [1758443079.806020543] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate1.qos_overrides./parameter_events.publisher.reliability'.
+1758443081.0315101 [foxglove_bridge-17] [INFO] [1758443079.806056086] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate3.expand_gz_topic_names'.
+1758443081.0316179 [foxglove_bridge-17] [INFO] [1758443079.806083170] [foxglove_bridge]: [WS] Unsubscribing from parameter '/bt_navigator.navigate_through_poses.plugin'.
+1758443081.0317209 [foxglove_bridge-17] [INFO] [1758443079.806108094] [foxglove_bridge]: [WS] Unsubscribing from parameter '/velocity_smoother.qos_overrides./clock.subscription.reliability'.
+1758443081.0318229 [foxglove_bridge-17] [INFO] [1758443079.806159771] [foxglove_bridge]: [WS] Unsubscribing from parameter '/bt_navigator.error_code_name_prefixes'.
+1758443081.0319254 [foxglove_bridge-17] [INFO] [1758443079.806187168] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.FollowPath.short_circuit_trajectory_evaluation'.
+1758443081.0471120 [foxglove_bridge-17] [INFO] [1758443079.806212635] [foxglove_bridge]: [WS] Unsubscribing from parameter '/bt_navigator.bond_heartbeat_period'.
+1758443081.0475104 [foxglove_bridge-17] [INFO] [1758443079.806261713] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_robot_2.qos_overrides./model/robot_2/odometry.publisher.liveliness'.
+1758443081.0476348 [foxglove_bridge-17] [INFO] [1758443079.806285027] [foxglove_bridge]: [WS] Unsubscribing from parameter '/bt_navigator.always_reload_bt_xml'.
+1758443081.0477440 [foxglove_bridge-17] [INFO] [1758443079.806310436] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate8.qos_overrides./model/gate8/odometry.publisher.durability'.
+1758443081.0478542 [foxglove_bridge-17] [INFO] [1758443079.806333541] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.FollowPath.PathDist.aggregation_type'.
+1758443081.0479620 [foxglove_bridge-17] [INFO] [1758443079.806359040] [foxglove_bridge]: [WS] Unsubscribing from parameter '/bt_navigator./bond_disable_heartbeat_timeout'.
+1758443081.0480793 [foxglove_bridge-17] [INFO] [1758443079.806384162] [foxglove_bridge]: [WS] Unsubscribing from parameter '/ros_gz_bridge.qos_overrides./scan.publisher.liveliness'.
+1758443081.0481844 [foxglove_bridge-17] [INFO] [1758443079.806410346] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.FollowPath.PathAlign.class'.
+1758443081.0482919 [foxglove_bridge-17] [INFO] [1758443079.806437249] [foxglove_bridge]: [WS] Unsubscribing from parameter '/controller_server.FollowPath.Oscillation.oscillation_reset_dist'.
+1758443081.0484085 [foxglove_bridge-17] [INFO] [1758443079.806463146] [foxglove_bridge]: [WS] Unsubscribing from parameter '/odometry_bridge_gate8.qos_overrides./parameter_events.publisher.durability'.
+1758443081.0485215 [foxglove_bridge-17] [INFO] [1758443079.806492966] [foxglove_bridge]: [WS] Unsubscribing from parameter '/docking_server.undock_angular_tolerance'.
+1758443081.0486331 [foxglove_bridge-17] [INFO] [1758443079.807984211] [foxglove_bridge]: [WS] Unsubscribing from connection graph updates.
+1758443081.0985446 [foxglove_bridge-17] [INFO] [1758443080.128692957] [foxglove_bridge]: Removed channel 105 for topic "/initialpose" (geometry_msgs/msg/PoseWithCovarianceStamped)
+1758443081.1042225 [foxglove_bridge-17] [INFO] [1758443080.128820896] [foxglove_bridge]: Removed channel 104 for topic "/move_base_simple/goal" (geometry_msgs/msg/PoseStamped)
+1758443081.1229305 [foxglove_bridge-17] [INFO] [1758443080.992420397] [foxglove_bridge]: Removed channel 114 for topic "/input_pose" (geometry_msgs/msg/PoseStamped)
+1758443082.4108098 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+1758443082.4334095 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+1758443082.6298094 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+1758443082.7038050 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1758443082.7700064 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1758443083.0367589 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1758443083.0879445 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1758443083.1312501 [ERROR] [lidar_3d-34]: process has died [pid 4940, exit code -2, cmd '/dev_final/install/pose_annotation/lib/pose_annotation/lidar_3d --ros-args -r __node:=lidar_3d_node'].
+1758443083.1326351 [ERROR] [polygon-35]: process has died [pid 4942, exit code -2, cmd '/dev_final/install/pose_annotation/lib/pose_annotation/polygon --ros-args -r __node:=polygon_node'].
+1758443083.1333582 [ERROR] [polygon_to_occupancy_grid-36]: process has died [pid 4943, exit code -2, cmd '/dev_final/install/pose_annotation/lib/pose_annotation/polygon_to_occupancy_grid --ros-args -r __node:=polygon_to_occupancy_grid'].
+1758443083.1349592 [ERROR] [label-33]: process has died [pid 4939, exit code -2, cmd '/dev_final/install/pose_annotation/lib/pose_annotation/label --ros-args -r __node:=pose_annotation_label_node'].
+1758443083.1375799 [ERROR] [position-32]: process has died [pid 4937, exit code -2, cmd '/dev_final/install/pose_annotation/lib/pose_annotation/position --ros-args -r __node:=position_aggregator_node'].
+1758443083.1426830 [ERROR] [velocity_smoother-13]: process has died [pid 4916, exit code -2, cmd '/opt/ros/jazzy/lib/nav2_velocity_smoother/velocity_smoother --ros-args --log-level info --ros-args -r __node:=velocity_smoother -p use_sim_time:=True --params-file /tmp/launch_params_km817742 -r /tf:=tf -r /tf_static:=tf_static -r cmd_vel:=cmd_vel_nav'].
+1758443083.1806099 [ERROR] [filter_info_publisher-37]: process has died [pid 4945, exit code -2, cmd '/dev_final/install/pose_annotation/lib/pose_annotation/filter_info_publisher --ros-args -r __node:=filter_info_publisher'].
+1758443083.2039692 [ERROR] [lifecycle_manager-39]: process has died [pid 4950, exit code -2, cmd '/opt/ros/jazzy/lib/nav2_lifecycle_manager/lifecycle_manager --ros-args -r __node:=lifecycle_manager_static_map --params-file /tmp/launch_params_nw11z1xz --params-file /tmp/launch_params_n4uedg4e'].
+1758443083.2332826 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1758443083.3543987 [ERROR] [foxglove_bridge-17]: process has died [pid 4920, exit code -2, cmd '/opt/ros/jazzy/lib/foxglove_bridge/foxglove_bridge --ros-args -r __node:=foxglove_bridge --params-file /tmp/launch_params_0efr2jvq'].
+1758443083.3597603 [ERROR] [collision_monitor-14]: process has died [pid 4917, exit code -2, cmd '/opt/ros/jazzy/lib/nav2_collision_monitor/collision_monitor --ros-args --log-level info --ros-args -r __node:=collision_monitor -p use_sim_time:=True --params-file /tmp/launch_params_km817742 -r /tf:=tf -r /tf_static:=tf_static'].
+1758443083.3751905 [ERROR] [async_slam_toolbox_node-6]: process has died [pid 4908, exit code -2, cmd '/opt/ros/jazzy/lib/slam_toolbox/async_slam_toolbox_node --ros-args -r __node:=slam_toolbox -r __ns:=/ --params-file /opt/ros/jazzy/share/slam_toolbox/config/mapper_params_online_async.yaml --params-file /tmp/launch_params_ej8oyehs'].
+1758443083.4081466 [foxglove_bridge-17] [INFO] [1758443082.191602855] [rclcpp]: signal_handler(signum=2)
+1758443083.4084280 [foxglove_bridge-17] [INFO] [1758443082.424495221] [rclcpp]: signal_handler(signum=2)
+1758443083.4762614 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1758443083.5576537 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1758443083.5583370 [ERROR] [waypoint_follower-12]: process has died [pid 4914, exit code -2, cmd '/opt/ros/jazzy/lib/nav2_waypoint_follower/waypoint_follower --ros-args --log-level info --ros-args -r __node:=waypoint_follower -p use_sim_time:=True --params-file /tmp/launch_params_km817742 -r /tf:=tf -r /tf_static:=tf_static'].
+1758443083.6170282 [foxglove_bridge-17] [INFO] [1758443082.490117823] [rclcpp]: signal_handler(signum=2)
+1758443083.6941893 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1758443083.7317343 [foxglove_bridge-17] [INFO] [1758443082.612609280] [rclcpp]: signal_handler(signum=2)
+1758443083.7927449 [ERROR] [smoother_server-8]: process has died [pid 4910, exit code -2, cmd '/opt/ros/jazzy/lib/nav2_smoother/smoother_server --ros-args --log-level info --ros-args -r __node:=smoother_server -p use_sim_time:=True --params-file /tmp/launch_params_km817742 -r /tf:=tf -r /tf_static:=tf_static'].
+1758443083.8816230 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1758443083.9492652 [foxglove_bridge-17] [INFO] [1758443082.734364389] [rclcpp]: signal_handler(signum=2)
+1758443084.0962977 [foxglove_bridge-17] [INFO] [1758443082.939016422] [rclcpp]: signal_handler(signum=2)
+1758443084.1002820 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1758443084.1648834 [foxglove_bridge-17] [INFO] [1758443083.042702598] [rclcpp]: signal_handler(signum=2)
+1758443084.1653051 [foxglove_bridge-17] [INFO] [1758443083.111147655] [foxglove_bridge]: Shutting down foxglove_bridge
+1758443084.1654532 [foxglove_bridge-17] [INFO] [1758443083.111246453] [foxglove_bridge]: [WS] Stopping WebSocket server
+1758443084.1655650 [foxglove_bridge-17] [INFO] [1758443083.111307005] [foxglove_bridge]: [WS] All WebSocket connections closed
+1758443084.1656671 [foxglove_bridge-17] [INFO] [1758443083.111312598] [foxglove_bridge]: [WS] Waiting for WebSocket server run loop to terminate
+1758443084.1657655 [foxglove_bridge-17] [INFO] [1758443083.113434760] [foxglove_bridge]: [WS] asio handle_accept error: asio.system:125 (Operation aborted.)
+1758443084.1658657 [foxglove_bridge-17] [INFO] [1758443083.115402922] [foxglove_bridge]: [WS] Error getting remote endpoint: asio.system:9 (Bad file descriptor)
+1758443084.1851783 [foxglove_bridge-17] [INFO] [1758443083.115468638] [foxglove_bridge]: [WS] asio async_shutdown error: asio.system:9 (Bad file descriptor)
+1758443084.1853406 [foxglove_bridge-17] [ERROR] [1758443083.115482594] [foxglove_bridge]: [WS] handle_accept error: Operation aborted.
+1758443084.1892304 [foxglove_bridge-17] [INFO] [1758443083.115489384] [foxglove_bridge]: [WS] Stopping acceptance of new connections because the underlying transport is no longer listening.
+1758443084.1893961 [foxglove_bridge-17] [INFO] [1758443083.115526495] [foxglove_bridge]: [WS] WebSocket server run loop stopped
+1758443084.1895056 [foxglove_bridge-17] [INFO] [1758443083.124634236] [foxglove_bridge]: [WS] WebSocket server run loop terminated
+1758443084.1896133 [foxglove_bridge-17] [INFO] [1758443083.124665004] [foxglove_bridge]: Shutdown complete
+1758443084.2785699 [INFO] [parameter_bridge-20]: process has finished cleanly [pid 4923]
+1758443084.3219960 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1758443084.3673129 [INFO] [parameter_bridge-4]: process has finished cleanly [pid 4904]
+1758443084.3928678 [INFO] [parameter_bridge-18]: process has finished cleanly [pid 4921]
+1758443084.3965154 [INFO] [parameter_bridge-22]: process has finished cleanly [pid 4927]
+1758443084.5159488 [INFO] [parameter_bridge-31]: process has finished cleanly [pid 4936]
+1758443084.5660877 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1758443084.5835674 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1758443084.5867689 [INFO] [parameter_bridge-28]: process has finished cleanly [pid 4933]
+1758443084.7055805 [INFO] [parameter_bridge-27]: process has finished cleanly [pid 4932]
+1758443084.7646685 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1758443084.9258094 [INFO] [parameter_bridge-21]: process has finished cleanly [pid 4926]
+1758443084.9609287 [INFO] [parameter_bridge-29]: process has finished cleanly [pid 4934]
+1758443085.0279803 [INFO] [parameter_bridge-25]: process has finished cleanly [pid 4930]
+1758443085.1104078 [INFO] [parameter_bridge-24]: process has finished cleanly [pid 4929]
+1758443085.3204322 [INFO] [parameter_bridge-30]: process has finished cleanly [pid 4935]
+1758443085.3387046 [INFO] [parameter_bridge-23]: process has finished cleanly [pid 4928]
+1758443085.4035461 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1758443085.7634537 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1758443086.6155493 [INFO] [parameter_bridge-26]: process has finished cleanly [pid 4931]
+1758443087.3102612 [ERROR] [gazebo-2]: process has died [pid 4902, exit code -2, cmd 'ruby /opt/ros/jazzy/opt/gz_tools_vendor/bin/gz sim -g -v2  --force-version 8'].
+1758443087.3243406 [INFO] [launch]: process[gazebo-2] was required: shutting down launched system

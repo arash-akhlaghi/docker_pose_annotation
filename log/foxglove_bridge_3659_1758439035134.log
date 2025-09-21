@@ -1,0 +1,19 @@
+[INFO] [1758439035.237909433] [foxglove_bridge_component_manager]: Load Library: /opt/ros/jazzy/lib/libfoxglove_bridge_component.so
+[INFO] [1758439035.315152294] [foxglove_bridge_component_manager]: Found class: rclcpp_components::NodeFactoryTemplate<foxglove_bridge::FoxgloveBridge>
+[INFO] [1758439035.315275413] [foxglove_bridge_component_manager]: Instantiate class: rclcpp_components::NodeFactoryTemplate<foxglove_bridge::FoxgloveBridge>
+[INFO] [1758439035.324909200] [foxglove_bridge]: Starting foxglove_bridge (jazzy, 0.8.5@) with WebSocket++/0.8.2
+[INFO] [1758439035.328187957] [foxglove_bridge]: [WS] Server running without TLS
+[INFO] [1758439035.330918561] [foxglove_bridge]: [WS] WebSocket server listening at ws://0.0.0.0:8765
+[INFO] [1758439035.330918558] [foxglove_bridge]: [WS] WebSocket server run loop started
+[INFO] [1758439053.178617022] [foxglove_bridge]: [WS] Client 127.0.0.1:56310 connected via /
+[INFO] [1758439053.324653063] [foxglove_bridge]: [WS] Subscribing to connection graph updates.
+[INFO] [1758439054.268156610] [foxglove_bridge]: Client 127.0.0.1:56310 is advertising "/move_base_simple/goal" (geometry_msgs/PoseStamped) on channel 1 with encoding "cdr"
+[INFO] [1758439054.271404688] [foxglove_bridge]: Client 127.0.0.1:56310 is advertising "/clicked_point" (geometry_msgs/PointStamped) on channel 2 with encoding "cdr"
+[INFO] [1758439054.274886590] [foxglove_bridge]: Client 127.0.0.1:56310 is advertising "/initialpose" (geometry_msgs/PoseWithCovarianceStamped) on channel 3 with encoding "cdr"
+[INFO] [1758439054.837543653] [foxglove_bridge]: Client 127.0.0.1:56310 is advertising "/input_pose" (geometry_msgs/PoseStamped) on channel 4 with encoding "cdr"
+[INFO] [1758439054.859438705] [foxglove_bridge]: Client 127.0.0.1:56310 is advertising "/goal_pose" (geometry_msgs/PoseStamped) on channel 5 with encoding "cdr"
+[INFO] [1758439056.347361612] [foxglove_bridge]: Subscribing to topic "/rosout" (rcl_interfaces/msg/Log) on channel 1 with reliablity "reliable"
+[INFO] [1758439056.491552039] [foxglove_bridge]: Subscribing to topic "/goal_pose" (geometry_msgs/msg/PoseStamped) on channel 8 with reliablity "reliable"
+[ERROR] [1758439134.212018927] [foxglove_bridge]: [WS] Handshake ended with HTTP error: 426
+[ERROR] [1758439134.549510491] [foxglove_bridge]: [WS] Handshake ended with HTTP error: 426
+[INFO] [1758439481.518839542] [rclcpp]: signal_handler(signum=2)

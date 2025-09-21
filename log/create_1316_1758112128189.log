@@ -1,0 +1,4 @@
+[INFO] [1758112129.533680696] [ros_gz_sim]: Requesting list of world names.
+[INFO] [1758112134.537627840] [ros_gz_sim]: Requesting list of world names.
+[INFO] [1758112139.538059954] [ros_gz_sim]: Requesting list of world names.
+[INFO] [1758112139.835603586] [rclcpp]: signal_handler(signum=2)

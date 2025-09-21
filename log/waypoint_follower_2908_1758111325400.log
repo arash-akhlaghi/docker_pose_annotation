@@ -1,0 +1,8 @@
+[INFO] [1758111325.897627055] [waypoint_follower]: 
+	waypoint_follower lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1758111325.920639703] [waypoint_follower]: Creating
+[INFO] [1758111659.086148914] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758111659.108479990] [waypoint_follower]: Running Nav2 LifecycleNode rcl preshutdown (waypoint_follower)
+[INFO] [1758111659.130535452] [waypoint_follower]: Destroying bond (waypoint_follower) to lifecycle manager.

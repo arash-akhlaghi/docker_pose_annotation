@@ -1,0 +1,8 @@
+[INFO] [1758112289.421193860] [controller_server]: 
+	controller_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1758112289.831212867] [controller_server]: Creating controller server
+[INFO] [1758112297.569520436] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758112297.577846816] [controller_server]: Running Nav2 LifecycleNode rcl preshutdown (controller_server)
+[INFO] [1758112297.581690576] [controller_server]: Destroying bond (controller_server) to lifecycle manager.

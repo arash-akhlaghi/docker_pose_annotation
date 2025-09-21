@@ -1,0 +1,7 @@
+[INFO] [1758109431.809816275] [collision_monitor]: 
+	collision_monitor lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1758110009.744215683] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758110009.774917263] [collision_monitor]: Running Nav2 LifecycleNode rcl preshutdown (collision_monitor)
+[INFO] [1758110009.790098828] [collision_monitor]: Destroying bond (collision_monitor) to lifecycle manager.

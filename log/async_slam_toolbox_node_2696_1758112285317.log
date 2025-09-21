@@ -1,0 +1,5 @@
+[INFO] [1758112289.960802348] [slam_toolbox]: Node using stack size 40000000
+[INFO] [1758112291.699851231] [slam_toolbox]: Configuring
+[INFO] [1758112291.999124700] [slam_toolbox]: Using solver plugin solver_plugins::CeresSolver
+[INFO] [1758112292.154289673] [slam_toolbox]: CeresSolver: Using SCHUR_JACOBI preconditioner.
+[INFO] [1758112297.799372121] [rclcpp]: signal_handler(signum=2)

@@ -1,0 +1,10 @@
+[INFO] [1758109437.571229613] [controller_server]: 
+	controller_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1758109437.934131716] [controller_server]: Creating controller server
+[INFO] [1758109445.029236709] [local_costmap.local_costmap]: 
+	local_costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1758109445.231386159] [local_costmap.local_costmap]: Creating Costmap

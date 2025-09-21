@@ -1,0 +1,41 @@
+[INFO] [1758441635.315000616] [foxglove_bridge]: Load Library: /opt/ros/jazzy/lib/libfoxglove_bridge_component.so
+[INFO] [1758441635.560092977] [foxglove_bridge]: Found class: rclcpp_components::NodeFactoryTemplate<foxglove_bridge::FoxgloveBridge>
+[INFO] [1758441635.560247796] [foxglove_bridge]: Instantiate class: rclcpp_components::NodeFactoryTemplate<foxglove_bridge::FoxgloveBridge>
+[WARN] [1758441635.578593785] [rcl.logging_rosout]: Publisher already registered for node name: 'foxglove_bridge'. If this is due to multiple nodes with the same name then all logs for the logger named 'foxglove_bridge' will go out over the existing publisher. As soon as any node with that name is destructed it will unregister the publisher, preventing any further logs for that name from being published on the rosout topic.
+[INFO] [1758441637.620833056] [foxglove_bridge]: Starting foxglove_bridge (jazzy, 0.8.5@) with WebSocket++/0.8.2
+[INFO] [1758441637.653729280] [foxglove_bridge]: [WS] Server running without TLS
+[INFO] [1758441637.661448854] [foxglove_bridge]: [WS] WebSocket server run loop started
+[INFO] [1758441637.662870241] [foxglove_bridge]: [WS] WebSocket server listening at ws://0.0.0.0:8765
+[INFO] [1758441739.641074656] [foxglove_bridge]: [WS] Client 127.0.0.1:59944 connected via /
+[ERROR] [1758441759.515593954] [foxglove_bridge]: Failed to retrieve parameters from node '/bt_navigator_navigate_through_poses_rclcpp_node': Failed to retrieve parameter names for node '/bt_navigator_navigate_through_poses_rclcpp_node'
+[WARN] [1758441759.517084395] [foxglove_bridge]: Adding node /bt_navigator_navigate_through_poses_rclcpp_node to the ignore list to prevent repeated timeouts or failures in future parameter requests.
+[ERROR] [1758441759.517276753] [foxglove_bridge]: Failed to retrieve parameters from node '/bt_navigator_navigate_to_pose_rclcpp_node': Failed to retrieve parameter names for node '/bt_navigator_navigate_to_pose_rclcpp_node'
+[WARN] [1758441759.517840234] [foxglove_bridge]: Adding node /bt_navigator_navigate_to_pose_rclcpp_node to the ignore list to prevent repeated timeouts or failures in future parameter requests.
+[INFO] [1758441759.558304440] [foxglove_bridge]: [WS] Subscribing to connection graph updates.
+[INFO] [1758441759.923701256] [foxglove_bridge]: Client 127.0.0.1:59944 is advertising "/move_base_simple/goal" (geometry_msgs/PoseStamped) on channel 1 with encoding "cdr"
+[INFO] [1758441759.955187876] [foxglove_bridge]: Client 127.0.0.1:59944 is advertising "/clicked_point" (geometry_msgs/PointStamped) on channel 2 with encoding "cdr"
+[INFO] [1758441760.027373816] [foxglove_bridge]: Client 127.0.0.1:59944 is advertising "/initialpose" (geometry_msgs/PoseWithCovarianceStamped) on channel 3 with encoding "cdr"
+[INFO] [1758441760.399339686] [foxglove_bridge]: Client 127.0.0.1:59944 is advertising "/input_pose" (geometry_msgs/PoseStamped) on channel 4 with encoding "cdr"
+[INFO] [1758441760.412703122] [foxglove_bridge]: Client 127.0.0.1:59944 is advertising "/goal_pose" (geometry_msgs/PoseStamped) on channel 5 with encoding "cdr"
+[WARN] [1758441760.414158613] [foxglove_bridge]: Limiting history depth for topic '/rosout' to 25 (was 48). You may want to increase the max_qos_depth parameter value.
+[INFO] [1758441760.414283575] [foxglove_bridge]: Subscribing to topic "/rosout" (rcl_interfaces/msg/Log) on channel 9 with reliablity "reliable"
+[INFO] [1758441760.436426717] [foxglove_bridge]: Subscribing to topic "/tf" (tf2_msgs/msg/TFMessage) on channel 13 with reliablity "reliable"
+[INFO] [1758441760.599279364] [foxglove_bridge]: Subscribing to topic "/tf_static" (tf2_msgs/msg/TFMessage) on channel 3 with reliablity "reliable"
+[INFO] [1758441760.624138361] [foxglove_bridge]: Subscribing to topic "/global_costmap/obstacle_layer" (nav_msgs/msg/OccupancyGrid) on channel 95 with reliablity "reliable"
+[INFO] [1758441760.666499134] [foxglove_bridge]: Subscribing to topic "/global_costmap/static_layer" (nav_msgs/msg/OccupancyGrid) on channel 86 with reliablity "reliable"
+[INFO] [1758441760.684701289] [foxglove_bridge]: Subscribing to topic "/local_costmap/published_footprint" (geometry_msgs/msg/PolygonStamped) on channel 58 with reliablity "reliable"
+[INFO] [1758441760.707933526] [foxglove_bridge]: Subscribing to topic "/merged_cloud" (sensor_msgs/msg/PointCloud2) on channel 54 with reliablity "best_effort"
+[INFO] [1758441760.742524616] [foxglove_bridge]: Subscribing to topic "/scan" (sensor_msgs/msg/LaserScan) on channel 39 with reliablity "reliable"
+[INFO] [1758441760.753875382] [foxglove_bridge]: Subscribing to topic "/visualization_markers" (visualization_msgs/msg/MarkerArray) on channel 51 with reliablity "reliable"
+[INFO] [1758441760.822201862] [foxglove_bridge]: Subscribing to topic "/global_costmap/costmap" (nav_msgs/msg/OccupancyGrid) on channel 93 with reliablity "reliable"
+[INFO] [1758441760.836170712] [foxglove_bridge]: Subscribing to topic "/global_costmap/published_footprint" (geometry_msgs/msg/PolygonStamped) on channel 75 with reliablity "reliable"
+[INFO] [1758441760.846645378] [foxglove_bridge]: Subscribing to topic "/goal_pose" (geometry_msgs/msg/PoseStamped) on channel 105 with reliablity "reliable"
+[INFO] [1758441760.861650753] [foxglove_bridge]: Subscribing to topic "/local_costmap/costmap" (nav_msgs/msg/OccupancyGrid) on channel 65 with reliablity "reliable"
+[INFO] [1758441760.957774591] [foxglove_bridge]: Subscribing to topic "/local_plan" (nav_msgs/msg/Path) on channel 73 with reliablity "reliable"
+[INFO] [1758441761.047470257] [foxglove_bridge]: Subscribing to topic "/map" (nav_msgs/msg/OccupancyGrid) on channel 36 with reliablity "reliable"
+[INFO] [1758441761.099814514] [foxglove_bridge]: Subscribing to topic "/marker" (visualization_msgs/msg/MarkerArray) on channel 72 with reliablity "reliable"
+[INFO] [1758441761.191583599] [foxglove_bridge]: Subscribing to topic "/pose" (geometry_msgs/msg/PoseWithCovarianceStamped) on channel 46 with reliablity "reliable"
+[INFO] [1758441761.204336950] [foxglove_bridge]: Subscribing to topic "/received_global_plan" (nav_msgs/msg/Path) on channel 69 with reliablity "reliable"
+[INFO] [1758441761.225541045] [foxglove_bridge]: Subscribing to topic "/robot_description" (std_msgs/msg/String) on channel 5 with reliablity "reliable"
+[INFO] [1758441761.238545955] [foxglove_bridge]: Subscribing to topic "/global_costmap/clearing_endpoints" (sensor_msgs/msg/PointCloud2) on channel 94 with reliablity "reliable"
+[INFO] [1758441956.950870688] [rclcpp]: signal_handler(signum=2)

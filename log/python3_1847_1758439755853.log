@@ -1,0 +1,6 @@
+[INFO] [1758439759.101856636] [pose_annotation_label_node]: Starting Manual World-to-Map Converter.
+[INFO] [1758439760.400609023] [pose_annotation_label_node]: Node initialized. Waiting for data on /world_positions.
+[ERROR] [1758439762.550255817] [pose_annotation_label_node]: Could not get 'base_link'->'map' transform. Is navigation running? Error: "map" passed to lookupTransform argument target_frame does not exist. 
+[ERROR] [1758439764.572722414] [pose_annotation_label_node]: Could not get 'base_link'->'map' transform. Is navigation running? Error: "map" passed to lookupTransform argument target_frame does not exist. 
+[ERROR] [1758439766.585035916] [pose_annotation_label_node]: Could not get 'base_link'->'map' transform. Is navigation running? Error: "map" passed to lookupTransform argument target_frame does not exist. 
+[ERROR] [1758439768.604035923] [pose_annotation_label_node]: Could not get 'base_link'->'map' transform. Is navigation running? Error: "map" passed to lookupTransform argument target_frame does not exist. 

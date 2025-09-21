@@ -1,0 +1,57 @@
+1758111791.0571911 [INFO] [launch]: All log files can be found below /home/ubuntu/.ros/log/2025-09-17-12-23-11-050729-neo-47998
+1758111791.0575867 [INFO] [launch]: Default logging verbosity is set to INFO
+1758111829.0215392 [INFO] [launch.user]: [WARN] nav2_custom_params.yaml not found in /dev_final/install/pose_annotation/share/pose_annotation/params; using default nav2 params at /opt/ros/jazzy/share/nav2_bringup/params/nav2_params.yaml.
+1758111831.5749331 [INFO] [gazebo-1]: process started with pid [57317]
+1758111831.5852194 [INFO] [gazebo-2]: process started with pid [57323]
+1758111831.5856724 [INFO] [create-3]: process started with pid [57324]
+1758111831.6070158 [INFO] [parameter_bridge-4]: process started with pid [57325]
+1758111831.6298022 [INFO] [robot_state_publisher-5]: process started with pid [57327]
+1758111831.6345689 [INFO] [async_slam_toolbox_node-6]: process started with pid [57329]
+1758111831.6434608 [INFO] [controller_server-7]: process started with pid [57330]
+1758111831.6562653 [INFO] [smoother_server-8]: process started with pid [57331]
+1758111831.6565104 [INFO] [planner_server-9]: process started with pid [57332]
+1758111831.7187181 [INFO] [behavior_server-10]: process started with pid [57333]
+1758111831.7194476 [INFO] [bt_navigator-11]: process started with pid [57334]
+1758111831.7197378 [INFO] [waypoint_follower-12]: process started with pid [57336]
+1758111831.7199562 [INFO] [velocity_smoother-13]: process started with pid [57337]
+1758111831.7281206 [INFO] [collision_monitor-14]: process started with pid [57338]
+1758111831.7479782 [INFO] [opennav_docking-15]: process started with pid [57339]
+1758111831.7817001 [INFO] [lifecycle_manager-16]: process started with pid [57351]
+1758111831.7819839 [INFO] [foxglove_bridge-17]: process started with pid [57352]
+1758111831.7845237 [INFO] [parameter_bridge-18]: process started with pid [57353]
+1758111831.8093541 [INFO] [parameter_bridge-19]: process started with pid [57354]
+1758111831.8565574 [INFO] [parameter_bridge-20]: process started with pid [57355]
+1758111831.9321039 [INFO] [parameter_bridge-21]: process started with pid [57356]
+1758111831.9323022 [INFO] [parameter_bridge-22]: process started with pid [57358]
+1758111831.9324539 [INFO] [parameter_bridge-23]: process started with pid [57372]
+1758111831.9326026 [INFO] [parameter_bridge-24]: process started with pid [57380]
+1758111831.9327867 [INFO] [parameter_bridge-25]: process started with pid [57407]
+1758111831.9533117 [INFO] [parameter_bridge-26]: process started with pid [57417]
+1758111831.9708767 [INFO] [parameter_bridge-27]: process started with pid [57419]
+1758111832.0401027 [INFO] [parameter_bridge-28]: process started with pid [57420]
+1758111832.0403547 [INFO] [parameter_bridge-29]: process started with pid [57421]
+1758111832.0405338 [INFO] [parameter_bridge-30]: process started with pid [57449]
+1758111832.0407257 [INFO] [parameter_bridge-31]: process started with pid [57454]
+1758111832.0409453 [INFO] [position-32]: process started with pid [57456]
+1758111832.8273885 [INFO] [label-33]: process started with pid [57935]
+1758111833.0508127 [INFO] [lidar_3d-34]: process started with pid [57980]
+1758111833.3508132 [INFO] [polygon-35]: process started with pid [58045]
+1758111834.0230157 [INFO] [polygon_to_occupancy_grid-36]: process started with pid [58147]
+1758111834.0235136 [INFO] [filter_info_publisher-37]: process started with pid [58151]
+1758111834.0237045 [INFO] [map_server-38]: process started with pid [58155]
+1758111834.0238602 [INFO] [lifecycle_manager-39]: process started with pid [58158]
+1758111835.8739130 [foxglove_bridge-17] [37;1m2025-09-17 12:23:55.865 [31;1m[[37;1mRTPS_TRANSPORT_SHM[31;1m Error] [37mFailed init_port fastrtps_port7002: open_and_lock_file failed[34;1m -> Function [36mopen_port_internal[m
+1758111836.1394074 [foxglove_bridge-17] [37;1m2025-09-17 12:23:56.128 [31;1m[[37;1mRTPS_TRANSPORT_SHM[31;1m Error] [37mFailed init_port fastrtps_port7012: open_and_lock_file failed[34;1m -> Function [36mopen_port_internal[m
+1758111837.4024203 [foxglove_bridge-17] [INFO] [1758111837.394338174] [foxglove_bridge]: Load Library: /opt/ros/jazzy/lib/libfoxglove_bridge_component.so
+1758111837.9076807 [foxglove_bridge-17] [INFO] [1758111837.897200574] [foxglove_bridge]: Found class: rclcpp_components::NodeFactoryTemplate<foxglove_bridge::FoxgloveBridge>
+1758111837.9084768 [foxglove_bridge-17] [INFO] [1758111837.897314586] [foxglove_bridge]: Instantiate class: rclcpp_components::NodeFactoryTemplate<foxglove_bridge::FoxgloveBridge>
+1758111838.1404123 [foxglove_bridge-17] [WARN] [1758111838.132020120] [rcl.logging_rosout]: Publisher already registered for node name: 'foxglove_bridge'. If this is due to multiple nodes with the same name then all logs for the logger named 'foxglove_bridge' will go out over the existing publisher. As soon as any node with that name is destructed it will unregister the publisher, preventing any further logs for that name from being published on the rosout topic.
+1758111850.0427351 [foxglove_bridge-17] [INFO] [1758111850.032214030] [foxglove_bridge]: Starting foxglove_bridge (jazzy, 0.8.5@) with WebSocket++/0.8.2
+1758111854.8738885 [foxglove_bridge-17] [INFO] [1758111854.866113665] [foxglove_bridge]: [WS] Server running without TLS
+1758111855.0398142 [foxglove_bridge-17] [INFO] [1758111854.926017769] [foxglove_bridge]: [WS] asio listen error: asio.system:98 (Address already in use)
+1758111855.1606843 [foxglove_bridge-17] terminate called after throwing an instance of 'std::runtime_error'
+1758111855.1609697 [foxglove_bridge-17]   what():  Failed to listen on port 8766: Address already in use
+1758111862.2940123 [ERROR] [foxglove_bridge-17]: process has died [pid 57352, exit code -6, cmd '/opt/ros/jazzy/lib/foxglove_bridge/foxglove_bridge --ros-args -r __node:=foxglove_bridge --params-file /tmp/launch_params_4otn7zdb'].
+1758111919.3916042 [INFO] [create-3]: process has finished cleanly [pid 57324]
+1758111953.8168371 [ERROR] [gazebo-2]: process has died [pid 57323, exit code 137, cmd 'ruby /opt/ros/jazzy/opt/gz_tools_vendor/bin/gz sim -g -v2  --force-version 8'].
+1758111953.9449325 [INFO] [launch]: process[gazebo-2] was required: shutting down launched system

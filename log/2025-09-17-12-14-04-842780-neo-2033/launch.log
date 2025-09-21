@@ -1,0 +1,21 @@
+1758111244.8450649 [INFO] [launch]: All log files can be found below /home/ubuntu/.ros/log/2025-09-17-12-14-04-842780-neo-2033
+1758111244.8453898 [INFO] [launch]: Default logging verbosity is set to INFO
+1758111247.3914676 [INFO] [gazebo-1]: process started with pid [2068]
+1758111247.3924925 [INFO] [gazebo-2]: process started with pid [2069]
+1758111247.3928213 [INFO] [create-3]: process started with pid [2070]
+1758111247.3930285 [INFO] [parameter_bridge-4]: process started with pid [2071]
+1758111247.3933234 [INFO] [robot_state_publisher-5]: process started with pid [2074]
+1758111256.9514446 [INFO] [create-3]: process has finished cleanly [pid 2070]
+1758111305.7458777 [INFO] [gazebo-2]: process has finished cleanly [pid 2069]
+1758111305.7493746 [INFO] [launch]: process[gazebo-2] was required: shutting down launched system
+1758111305.7567494 [INFO] [robot_state_publisher-5]: sending signal 'SIGINT' to process[robot_state_publisher-5]
+1758111305.7599540 [INFO] [parameter_bridge-4]: sending signal 'SIGINT' to process[parameter_bridge-4]
+1758111305.7638867 [INFO] [gazebo-1]: sending signal 'SIGINT' to process[gazebo-1]
+1758111305.8196065 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+1758111305.8531663 [ERROR] [robot_state_publisher-5]: process has died [pid 2074, exit code -2, cmd '/opt/ros/jazzy/lib/robot_state_publisher/robot_state_publisher --ros-args -r __node:=robot_state_publisher --params-file /tmp/launch_params_2p_vxx92'].
+1758111305.9997962 [INFO] [parameter_bridge-4]: process has finished cleanly [pid 2071]
+1758111306.0212615 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1758111306.1881015 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1758111306.4030573 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1758111306.7852969 [ERROR] [gazebo-1]: process has died [pid 2068, exit code -2, cmd 'ruby /opt/ros/jazzy/opt/gz_tools_vendor/bin/gz sim -r -s -v2 /dev_final/install/turtlebot3_gazebo/share/turtlebot3_gazebo/worlds/turtlebot3_house.world --force-version 8'].
+1758111306.7872388 [INFO] [launch]: process[gazebo-1] was required: shutting down launched system

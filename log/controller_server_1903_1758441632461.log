@@ -1,0 +1,93 @@
+[INFO] [1758441635.585268261] [controller_server]: 
+	controller_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1758441635.668499141] [controller_server]: Creating controller server
+[INFO] [1758441643.916964478] [local_costmap.local_costmap]: 
+	local_costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1758441644.079155871] [local_costmap.local_costmap]: Creating Costmap
+[INFO] [1758441645.971101146] [controller_server]: Configuring controller interface
+[INFO] [1758441645.971184709] [controller_server]: getting progress checker plugins..
+[INFO] [1758441646.132679734] [controller_server]: getting goal checker plugins..
+[INFO] [1758441646.174906216] [controller_server]: Controller frequency set to 10.0000Hz
+[INFO] [1758441646.175119818] [local_costmap.local_costmap]: Configuring
+[INFO] [1758441646.515467385] [local_costmap.local_costmap]: Using plugin "voxel_layer"
+[INFO] [1758441646.844336929] [local_costmap.local_costmap]: Subscribed to Topics: scan
+[INFO] [1758441647.085348477] [local_costmap.local_costmap]: Initialized plugin "voxel_layer"
+[INFO] [1758441647.085442581] [local_costmap.local_costmap]: Using plugin "inflation_layer"
+[INFO] [1758441647.110646308] [local_costmap.local_costmap]: Initialized plugin "inflation_layer"
+[INFO] [1758441647.110747231] [local_costmap.local_costmap]: Using costmap filter "keepout_filter"
+[INFO] [1758441647.151146007] [local_costmap.local_costmap]: Initialized costmap filter "keepout_filter"
+[INFO] [1758441647.351310237] [controller_server]: Created progress_checker : progress_checker of type nav2_controller::SimpleProgressChecker
+[INFO] [1758441647.353451880] [controller_server]: Controller Server has progress_checker  progress checkers available.
+[INFO] [1758441647.360514495] [controller_server]: Created goal checker : goal_checker of type nav2_controller::SimpleGoalChecker
+[INFO] [1758441647.368194041] [controller_server]: Controller Server has goal_checker  goal checkers available.
+[INFO] [1758441647.401071925] [controller_server]: Created controller : FollowPath of type dwb_core::DWBLocalPlanner
+[INFO] [1758441647.419765453] [controller_server]: Setting transform_tolerance to 0.200000
+[INFO] [1758441647.607032859] [controller_server]: Using critic "RotateToGoal" (dwb_critics::RotateToGoalCritic)
+[INFO] [1758441647.612223242] [controller_server]: Critic plugin initialized
+[INFO] [1758441647.612598940] [controller_server]: Using critic "Oscillation" (dwb_critics::OscillationCritic)
+[INFO] [1758441647.620242615] [controller_server]: Critic plugin initialized
+[INFO] [1758441647.620750016] [controller_server]: Using critic "BaseObstacle" (dwb_critics::BaseObstacleCritic)
+[INFO] [1758441647.621039552] [controller_server]: Critic plugin initialized
+[INFO] [1758441647.621207854] [controller_server]: Using critic "GoalAlign" (dwb_critics::GoalAlignCritic)
+[INFO] [1758441647.621709951] [controller_server]: Critic plugin initialized
+[INFO] [1758441647.621871073] [controller_server]: Using critic "PathAlign" (dwb_critics::PathAlignCritic)
+[INFO] [1758441647.624405691] [controller_server]: Critic plugin initialized
+[INFO] [1758441647.625269645] [controller_server]: Using critic "PathDist" (dwb_critics::PathDistCritic)
+[INFO] [1758441647.626252525] [controller_server]: Critic plugin initialized
+[INFO] [1758441647.626831129] [controller_server]: Using critic "GoalDist" (dwb_critics::GoalDistCritic)
+[INFO] [1758441647.627711942] [controller_server]: Critic plugin initialized
+[INFO] [1758441647.628694139] [controller_server]: Controller Server has FollowPath  controllers available.
+[INFO] [1758441654.990185661] [controller_server]: Activating
+[INFO] [1758441654.990272563] [local_costmap.local_costmap]: Activating
+[INFO] [1758441654.990290554] [local_costmap.local_costmap]: Checking transform
+[INFO] [1758441654.990367621] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1758441655.490582731] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1758441655.991140923] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1758441656.490448059] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1758441656.993187995] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1758441657.490424756] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1758441657.990516547] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1758441658.494397640] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1758441658.991975590] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1758441659.490978754] [local_costmap.local_costmap]: start
+[INFO] [1758441659.498569144] [local_costmap.local_costmap]: KeepoutFilter: Subscribing to "/costmap_filter_info" topic for filter info...
+[INFO] [1758441659.532040882] [local_costmap.local_costmap]: KeepoutFilter: Received filter info from /costmap_filter_info topic.
+[ERROR] [1758441659.532349702] [local_costmap.local_costmap]: KeepoutFilter: For proper use of keepout filter base and multiplier in CostmapFilterInfo message should be set to their default values (0.000000 and 1.000000)
+[INFO] [1758441659.532422926] [local_costmap.local_costmap]: KeepoutFilter: Subscribing to "/keepout_polygon" topic for filter mask...
+[WARN] [1758441659.544183237] [local_costmap.local_costmap]: New publisher discovered on topic '/keepout_polygon', offering incompatible QoS. No messages will be sent to it. Last incompatible policy: DURABILITY_QOS_POLICY
+[INFO] [1758441659.717986169] [controller_server]: Creating bond (controller_server) to lifecycle manager.
+[WARN] [1758441712.692270947] [local_costmap.local_costmap]: KeepoutFilter: Filter mask was not received
+[WARN] [1758441801.294618009] [local_costmap.local_costmap]: KeepoutFilter: Filter mask was not received
+[WARN] [1758441874.158667783] [local_costmap.local_costmap]: KeepoutFilter: Filter mask was not received
+[WARN] [1758441940.492627499] [local_costmap.local_costmap]: KeepoutFilter: Filter mask was not received
+[INFO] [1758441956.957192675] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441956.967507845] [controller_server]: Running Nav2 LifecycleNode rcl preshutdown (controller_server)
+[INFO] [1758441956.968945142] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441956.983025375] [controller_server]: Deactivating
+[INFO] [1758441957.014117469] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441957.042524714] [local_costmap.local_costmap]: Deactivating
+[INFO] [1758441957.171322545] [controller_server]: Destroying bond (controller_server) to lifecycle manager.
+[INFO] [1758441957.186420979] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441957.190372129] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441957.320684288] [controller_server]: Cleaning up
+[INFO] [1758441957.362398594] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441957.789680132] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441957.878811213] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441957.908332157] [local_costmap.local_costmap]: Cleaning up
+[INFO] [1758441958.028288071] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441958.218798947] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441958.410524267] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441958.740998587] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441959.066730267] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441959.199672645] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441959.324393425] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441959.642772223] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441959.939903782] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441960.131972552] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441961.390692362] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441961.497596746] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441961.910243591] [controller_server]: Destroying bond (controller_server) to lifecycle manager.

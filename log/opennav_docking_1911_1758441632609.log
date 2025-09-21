@@ -1,0 +1,35 @@
+[INFO] [1758441636.303887045] [docking_server]: 
+	docking_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1758441636.304155625] [docking_server]: Creating docking_server
+[INFO] [1758441654.365219626] [docking_server]: Configuring docking_server
+[INFO] [1758441654.365341568] [docking_server]: Controller frequency set to 50.0000Hz
+[INFO] [1758441654.860236359] [docking_server]: Created charging dock plugin nova_carter_dock of type opennav_docking::SimpleChargingDock
+[INFO] [1758441654.948699674] [docking_server]: Loading docks from parameter file.
+[INFO] [1758441654.952574403] [docking_server]: Docking Server has 1 dock types and 3 dock instances available.
+[INFO] [1758441668.599145667] [docking_server]: Activating docking_server
+[INFO] [1758441669.069828754] [docking_server]: Creating bond (docking_server) to lifecycle manager.
+[INFO] [1758441956.957564074] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441956.966086961] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441956.966605599] [docking_server]: Running Nav2 LifecycleNode rcl preshutdown (docking_server)
+[INFO] [1758441956.966920977] [docking_server]: Deactivating docking_server
+[INFO] [1758441957.013682829] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441957.186498133] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441957.190523800] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441957.349670965] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441957.791329096] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441957.892879623] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441958.025134839] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441958.218117767] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441958.411592518] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441958.741251322] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441959.067163167] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441959.200897115] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441959.324688101] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441959.642262261] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441959.940125290] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441960.132229747] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441960.419426471] [docking_server]: Destroying bond (docking_server) to lifecycle manager.
+[INFO] [1758441960.432845242] [docking_server]: Cleaning up docking_server
+[INFO] [1758441960.864244764] [docking_server]: Destroying bond (docking_server) to lifecycle manager.

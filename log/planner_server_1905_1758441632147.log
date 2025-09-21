@@ -1,0 +1,90 @@
+[INFO] [1758441639.917728044] [planner_server]: 
+	planner_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1758441639.956946084] [planner_server]: Creating
+[INFO] [1758441644.309316033] [global_costmap.global_costmap]: 
+	global_costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1758441644.310708891] [global_costmap.global_costmap]: Creating Costmap
+[INFO] [1758441648.015516918] [planner_server]: Configuring
+[INFO] [1758441648.015628704] [global_costmap.global_costmap]: Configuring
+[INFO] [1758441648.120722225] [global_costmap.global_costmap]: Using plugin "static_layer"
+[INFO] [1758441648.150682677] [global_costmap.global_costmap]: Subscribing to the map topic (/map) with transient local durability
+[INFO] [1758441648.165224001] [global_costmap.global_costmap]: Initialized plugin "static_layer"
+[INFO] [1758441648.165341959] [global_costmap.global_costmap]: Using plugin "obstacle_layer"
+[INFO] [1758441648.201290360] [global_costmap.global_costmap]: Subscribed to Topics: scan
+[INFO] [1758441648.246262435] [global_costmap.global_costmap]: Initialized plugin "obstacle_layer"
+[INFO] [1758441648.246346319] [global_costmap.global_costmap]: Using plugin "inflation_layer"
+[INFO] [1758441648.252357128] [global_costmap.global_costmap]: Initialized plugin "inflation_layer"
+[INFO] [1758441648.252444624] [global_costmap.global_costmap]: Using plugin "voxel_layer"
+[INFO] [1758441648.253536365] [global_costmap.global_costmap]: Subscribed to Topics: scan
+[INFO] [1758441648.296616905] [global_costmap.global_costmap]: Initialized plugin "voxel_layer"
+[INFO] [1758441648.296731027] [global_costmap.global_costmap]: Using costmap filter "keepout_filter"
+[INFO] [1758441648.314961445] [global_costmap.global_costmap]: Initialized costmap filter "keepout_filter"
+[INFO] [1758441648.635746881] [planner_server]: Created global planner plugin GridBased of type nav2_navfn_planner::NavfnPlanner
+[INFO] [1758441648.637974767] [planner_server]: Configuring plugin GridBased of type NavfnPlanner
+[INFO] [1758441648.649524903] [planner_server]: Planner Server has GridBased  planners available.
+[INFO] [1758441660.020174753] [planner_server]: Activating
+[INFO] [1758441660.020766971] [global_costmap.global_costmap]: Activating
+[INFO] [1758441660.020822739] [global_costmap.global_costmap]: Checking transform
+[INFO] [1758441660.020927258] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1758441660.521356141] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1758441661.021784971] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1758441661.520991089] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1758441662.021042365] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Lookup would require extrapolation at time 0.220000, but only time 0.400000 is in the buffer, when looking up transform from frame [base_footprint] to frame [map]
+[INFO] [1758441662.523200236] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Lookup would require extrapolation at time 0.240000, but only time 0.400000 is in the buffer, when looking up transform from frame [base_footprint] to frame [map]
+[INFO] [1758441663.023133905] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Lookup would require extrapolation at time 0.260000, but only time 0.400000 is in the buffer, when looking up transform from frame [base_footprint] to frame [map]
+[INFO] [1758441663.521010766] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Lookup would require extrapolation at time 0.300000, but only time 0.400000 is in the buffer, when looking up transform from frame [base_footprint] to frame [map]
+[INFO] [1758441664.022533359] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Lookup would require extrapolation at time 0.320000, but only time 0.400000 is in the buffer, when looking up transform from frame [base_footprint] to frame [map]
+[INFO] [1758441664.527707219] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Lookup would require extrapolation at time 0.360000, but only time 0.400000 is in the buffer, when looking up transform from frame [base_footprint] to frame [map]
+[INFO] [1758441665.021285043] [global_costmap.global_costmap]: start
+[INFO] [1758441665.050280692] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/costmap_filter_info" topic for filter info...
+[INFO] [1758441665.089625037] [global_costmap.global_costmap]: KeepoutFilter: Received filter info from /costmap_filter_info topic.
+[ERROR] [1758441665.089739138] [global_costmap.global_costmap]: KeepoutFilter: For proper use of keepout filter base and multiplier in CostmapFilterInfo message should be set to their default values (0.000000 and 1.000000)
+[INFO] [1758441665.089841499] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_polygon" topic for filter mask...
+[WARN] [1758441665.117473175] [global_costmap.global_costmap]: New publisher discovered on topic '/keepout_polygon', offering incompatible QoS. No messages will be sent to it. Last incompatible policy: DURABILITY_QOS_POLICY
+[INFO] [1758441665.474620573] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 72 X 47 at 0.050000 m/pix
+[INFO] [1758441666.059187743] [planner_server]: Activating plugin GridBased of type NavfnPlanner
+[INFO] [1758441666.100520582] [planner_server]: Creating bond (planner_server) to lifecycle manager.
+[WARN] [1758441713.022269621] [global_costmap.global_costmap]: KeepoutFilter: Filter mask was not received
+[WARN] [1758441802.022716989] [global_costmap.global_costmap]: KeepoutFilter: Filter mask was not received
+[WARN] [1758441875.024829011] [global_costmap.global_costmap]: KeepoutFilter: Filter mask was not received
+[WARN] [1758441941.028420818] [global_costmap.global_costmap]: KeepoutFilter: Filter mask was not received
+[INFO] [1758441956.954761490] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441956.955592656] [planner_server]: Running Nav2 LifecycleNode rcl preshutdown (planner_server)
+[INFO] [1758441956.960725807] [planner_server]: Deactivating
+[INFO] [1758441956.960938178] [global_costmap.global_costmap]: Deactivating
+[INFO] [1758441956.965460946] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441957.024754260] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441957.024897226] [planner_server]: Deactivating plugin GridBased of type NavfnPlanner
+[INFO] [1758441957.026319078] [planner_server]: Destroying bond (planner_server) to lifecycle manager.
+[INFO] [1758441957.130509004] [planner_server]: Cleaning up
+[INFO] [1758441957.186844853] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441957.236018904] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441957.349871016] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441957.786303184] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441957.877092763] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441958.026169660] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441958.218606278] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441958.411350420] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441958.741296920] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441959.066869814] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441959.199927501] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441959.323560685] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441959.643778369] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441959.939775072] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441960.132020252] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441961.390893714] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441961.496284225] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441961.843830626] [global_costmap.global_costmap]: Cleaning up
+[INFO] [1758441962.254479464] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441965.029342972] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441965.177586543] [planner_server]: Cleaning up plugin GridBased of type NavfnPlanner
+[INFO] [1758441965.183096657] [planner_server]: Destroying plugin GridBased of type NavfnPlanner
+[INFO] [1758441965.193714381] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441965.330409047] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441965.473308119] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441965.624014494] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441965.654442653] [planner_server]: Destroying bond (planner_server) to lifecycle manager.

@@ -1,0 +1,7 @@
+[INFO] [1758112288.883432526] [behavior_server]: 
+	behavior_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1758112297.283015084] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758112297.284319158] [behavior_server]: Running Nav2 LifecycleNode rcl preshutdown (behavior_server)
+[INFO] [1758112297.284457660] [behavior_server]: Destroying bond (behavior_server) to lifecycle manager.

@@ -1,0 +1,28 @@
+[INFO] [1758439749.054609972] [foxglove_bridge]: Load Library: /opt/ros/jazzy/lib/libfoxglove_bridge_component.so
+[INFO] [1758439749.094099239] [foxglove_bridge]: Found class: rclcpp_components::NodeFactoryTemplate<foxglove_bridge::FoxgloveBridge>
+[INFO] [1758439749.094181960] [foxglove_bridge]: Instantiate class: rclcpp_components::NodeFactoryTemplate<foxglove_bridge::FoxgloveBridge>
+[WARN] [1758439749.094487637] [rcl.logging_rosout]: Publisher already registered for node name: 'foxglove_bridge'. If this is due to multiple nodes with the same name then all logs for the logger named 'foxglove_bridge' will go out over the existing publisher. As soon as any node with that name is destructed it will unregister the publisher, preventing any further logs for that name from being published on the rosout topic.
+[INFO] [1758439750.037034339] [foxglove_bridge]: Starting foxglove_bridge (jazzy, 0.8.5@) with WebSocket++/0.8.2
+[INFO] [1758439750.066005060] [foxglove_bridge]: [WS] Server running without TLS
+[INFO] [1758439750.092224241] [foxglove_bridge]: [WS] WebSocket server listening at ws://0.0.0.0:8765
+[INFO] [1758439750.094106333] [foxglove_bridge]: [WS] WebSocket server run loop started
+[INFO] [1758439769.261553036] [foxglove_bridge]: Removed channel 21 for topic "/static_map_server/transition_event" (lifecycle_msgs/msg/TransitionEvent)
+[INFO] [1758439769.261694947] [foxglove_bridge]: Removed channel 50 for topic "/merged_cloud" (sensor_msgs/msg/PointCloud2)
+[INFO] [1758439769.261716890] [foxglove_bridge]: Removed channel 52 for topic "/vertical_scan/points" (sensor_msgs/msg/PointCloud2)
+[INFO] [1758439769.803276352] [foxglove_bridge]: Removed channel 67 for topic "/keepout_polygon" (nav_msgs/msg/OccupancyGrid)
+[INFO] [1758439769.803423201] [foxglove_bridge]: Removed channel 51 for topic "/costmap_filter_info" (nav2_msgs/msg/CostmapFilterInfo)
+[INFO] [1758439770.333314834] [foxglove_bridge]: Removed channel 27 for topic "/model/gate10/odometry" (nav_msgs/msg/Odometry)
+[INFO] [1758439770.333413189] [foxglove_bridge]: Removed channel 4 for topic "/model/gate9/odometry" (nav_msgs/msg/Odometry)
+[INFO] [1758439770.333442480] [foxglove_bridge]: Removed channel 46 for topic "/polygon_drawer" (geometry_msgs/msg/PolygonStamped)
+[INFO] [1758439770.333459766] [foxglove_bridge]: Removed channel 49 for topic "/clicked_point" (geometry_msgs/msg/PointStamped)
+[INFO] [1758439770.896641623] [foxglove_bridge]: Removed channel 25 for topic "/model/gate7/odometry" (nav_msgs/msg/Odometry)
+[INFO] [1758439770.896825686] [foxglove_bridge]: Removed channel 16 for topic "/model/gate6/odometry" (nav_msgs/msg/Odometry)
+[INFO] [1758439770.896860896] [foxglove_bridge]: Removed channel 10 for topic "/model/gate8/odometry" (nav_msgs/msg/Odometry)
+[INFO] [1758439771.490668115] [foxglove_bridge]: Removed channel 63 for topic "/visualization_markers" (visualization_msgs/msg/MarkerArray)
+[INFO] [1758439771.490816291] [foxglove_bridge]: Removed channel 29 for topic "/model/gate5/odometry" (nav_msgs/msg/Odometry)
+[INFO] [1758439771.490837600] [foxglove_bridge]: Removed channel 28 for topic "/world_positions" (std_msgs/msg/Float64MultiArray)
+[INFO] [1758439771.490860670] [foxglove_bridge]: Removed channel 17 for topic "/model/gate2/odometry" (nav_msgs/msg/Odometry)
+[INFO] [1758439771.490882377] [foxglove_bridge]: Removed channel 5 for topic "/model/gate4/odometry" (nav_msgs/msg/Odometry)
+[INFO] [1758439771.490904204] [foxglove_bridge]: Removed channel 31 for topic "/model/gate3/odometry" (nav_msgs/msg/Odometry)
+[INFO] [1758439771.490932907] [foxglove_bridge]: Removed channel 53 for topic "/map_frame_poses" (geometry_msgs/msg/PoseArray)
+[INFO] [1758439771.724254035] [rclcpp]: signal_handler(signum=2)

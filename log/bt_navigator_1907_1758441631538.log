@@ -1,0 +1,79 @@
+[INFO] [1758441635.570101940] [bt_navigator]: 
+	bt_navigator lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1758441635.659911414] [bt_navigator]: Creating
+[INFO] [1758441651.726693588] [bt_navigator]: Configuring
+[INFO] [1758441651.822839853] [bt_navigator]: Creating navigator id navigate_to_pose of type nav2_bt_navigator::NavigateToPoseNavigator
+[WARN] [1758441651.883581922] [bt_navigator]: Error_code parameters were not set. Using default values of: follow_path_error_code compute_path_error_code
+Make sure these match your BT and there are not other sources of error codes youreported to your application
+[INFO] [1758441653.123674494] [bt_navigator]: Creating navigator id navigate_through_poses of type nav2_bt_navigator::NavigateThroughPosesNavigator
+[INFO] [1758441666.902848481] [bt_navigator]: Activating
+[INFO] [1758441668.242926567] [bt_navigator]: Creating bond (bt_navigator) to lifecycle manager.
+[INFO] [1758441956.951740268] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441956.954506603] [bt_navigator]: Running Nav2 LifecycleNode rcl preshutdown (bt_navigator)
+[INFO] [1758441956.956078443] [bt_navigator]: Deactivating
+[INFO] [1758441956.966516587] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441956.990574793] [bt_navigator]: Destroying bond (bt_navigator) to lifecycle manager.
+[INFO] [1758441957.013853617] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441957.103161129] [bt_navigator]: Cleaning up
+[INFO] [1758441957.186211855] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441957.190573192] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441957.350526914] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441957.786095072] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441957.882443731] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441958.021064992] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441958.217392611] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441958.410402804] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441958.740867049] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441959.066682110] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441959.200025505] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441959.324733523] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441959.642181188] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441959.939951111] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441960.132073442] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441961.392156542] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441961.497703957] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441962.211874107] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441965.029318865] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441965.193575346] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441965.330345656] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441965.473086750] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441965.623952681] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441965.781651866] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441965.937148272] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441966.165598942] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441966.349623338] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441966.505917564] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441966.653726637] [rclcpp]: signal_handler(signum=15)
+[INFO] [1758441966.716294308] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441967.204916765] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441967.238433447] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441967.263720479] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441967.303817840] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441967.336416857] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441967.370624106] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441967.436753636] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441967.618592120] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441967.794553983] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441968.007056226] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441968.172964511] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441968.323148791] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441968.508562427] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441968.762786779] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441968.934293829] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441969.083642785] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441969.259714707] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441969.426998974] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441969.587247887] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441969.756311649] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441969.941378126] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441970.126892689] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441970.303495172] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441970.463774006] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441970.656101395] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441970.833602551] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441971.003829171] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441971.196537401] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441971.383572307] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441971.540517775] [rclcpp]: signal_handler(signum=2)

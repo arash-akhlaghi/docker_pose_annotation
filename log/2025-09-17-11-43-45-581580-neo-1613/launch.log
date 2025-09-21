@@ -1,0 +1,130 @@
+1758109425.5836272 [INFO] [launch]: All log files can be found below /home/ubuntu/.ros/log/2025-09-17-11-43-45-581580-neo-1613
+1758109425.5840070 [INFO] [launch]: Default logging verbosity is set to INFO
+1758109429.7189696 [INFO] [launch.user]: [WARN] nav2_custom_params.yaml not found in /dev_final/install/pose_annotation/share/pose_annotation/params; using default nav2 params at /opt/ros/jazzy/share/nav2_bringup/params/nav2_params.yaml.
+1758109430.6237826 [INFO] [gazebo-1]: process started with pid [1669]
+1758109430.6242204 [INFO] [gazebo-2]: process started with pid [1670]
+1758109430.6243906 [INFO] [create-3]: process started with pid [1671]
+1758109430.6245525 [INFO] [parameter_bridge-4]: process started with pid [1672]
+1758109430.6247382 [INFO] [robot_state_publisher-5]: process started with pid [1674]
+1758109430.6248991 [INFO] [async_slam_toolbox_node-6]: process started with pid [1676]
+1758109430.6250465 [INFO] [controller_server-7]: process started with pid [1677]
+1758109430.6252022 [INFO] [smoother_server-8]: process started with pid [1678]
+1758109430.6253450 [INFO] [planner_server-9]: process started with pid [1679]
+1758109430.6254904 [INFO] [behavior_server-10]: process started with pid [1680]
+1758109430.6256392 [INFO] [bt_navigator-11]: process started with pid [1681]
+1758109430.6258047 [INFO] [waypoint_follower-12]: process started with pid [1682]
+1758109430.6259658 [INFO] [velocity_smoother-13]: process started with pid [1683]
+1758109430.6261220 [INFO] [collision_monitor-14]: process started with pid [1684]
+1758109430.6262686 [INFO] [opennav_docking-15]: process started with pid [1685]
+1758109430.6264193 [INFO] [lifecycle_manager-16]: process started with pid [1686]
+1758109430.6271698 [INFO] [foxglove_bridge-17]: process started with pid [1689]
+1758109430.6273882 [INFO] [parameter_bridge-18]: process started with pid [1690]
+1758109430.6275358 [INFO] [parameter_bridge-19]: process started with pid [1691]
+1758109430.6276960 [INFO] [parameter_bridge-20]: process started with pid [1692]
+1758109430.6278377 [INFO] [parameter_bridge-21]: process started with pid [1693]
+1758109430.6279750 [INFO] [parameter_bridge-22]: process started with pid [1696]
+1758109430.6281128 [INFO] [parameter_bridge-23]: process started with pid [1697]
+1758109430.6282532 [INFO] [parameter_bridge-24]: process started with pid [1698]
+1758109430.6283946 [INFO] [parameter_bridge-25]: process started with pid [1699]
+1758109430.6285465 [INFO] [parameter_bridge-26]: process started with pid [1700]
+1758109430.6287870 [INFO] [parameter_bridge-27]: process started with pid [1701]
+1758109430.6289370 [INFO] [parameter_bridge-28]: process started with pid [1702]
+1758109430.6290822 [INFO] [parameter_bridge-29]: process started with pid [1703]
+1758109430.6292279 [INFO] [parameter_bridge-30]: process started with pid [1704]
+1758109430.6293669 [INFO] [parameter_bridge-31]: process started with pid [1705]
+1758109430.6294990 [INFO] [position-32]: process started with pid [1706]
+1758109430.6514418 [INFO] [label-33]: process started with pid [1708]
+1758109430.8585563 [INFO] [lidar_3d-34]: process started with pid [1723]
+1758109430.8715167 [INFO] [polygon-35]: process started with pid [1724]
+1758109431.1331429 [INFO] [polygon_to_occupancy_grid-36]: process started with pid [1752]
+1758109431.1334429 [INFO] [filter_info_publisher-37]: process started with pid [1754]
+1758109431.1335874 [INFO] [map_server-38]: process started with pid [1755]
+1758109431.1337352 [INFO] [lifecycle_manager-39]: process started with pid [1756]
+1758109437.1706431 [foxglove_bridge-17] [INFO] [1758109437.136480385] [foxglove_bridge_component_manager]: Load Library: /opt/ros/jazzy/lib/libfoxglove_bridge_component.so
+1758109438.3020298 [foxglove_bridge-17] [INFO] [1758109438.131724355] [foxglove_bridge_component_manager]: Found class: rclcpp_components::NodeFactoryTemplate<foxglove_bridge::FoxgloveBridge>
+1758109438.3302910 [foxglove_bridge-17] [INFO] [1758109438.133718619] [foxglove_bridge_component_manager]: Instantiate class: rclcpp_components::NodeFactoryTemplate<foxglove_bridge::FoxgloveBridge>
+1758109442.7614605 [foxglove_bridge-17] [INFO] [1758109442.753630251] [foxglove_bridge]: Starting foxglove_bridge (jazzy, 0.8.5@) with WebSocket++/0.8.2
+1758109443.1050880 [foxglove_bridge-17] [INFO] [1758109443.085685938] [foxglove_bridge]: [WS] Server running without TLS
+1758109443.1410112 [foxglove_bridge-17] [INFO] [1758109443.121317915] [foxglove_bridge]: [WS] asio listen error: asio.system:98 (Address already in use)
+1758109443.1584888 [foxglove_bridge-17] terminate called after throwing an instance of 'std::runtime_error'
+1758109443.1928847 [foxglove_bridge-17]   what():  Failed to listen on port 8765: Address already in use
+1758109446.7027466 [ERROR] [foxglove_bridge-17]: process has died [pid 1689, exit code -6, cmd '/opt/ros/jazzy/lib/foxglove_bridge/foxglove_bridge --ros-args --params-file /tmp/launch_params_4g3vw_8w --params-file /tmp/launch_params_1sgsaxri --params-file /tmp/launch_params_ty6p4xy6 --params-file /tmp/launch_params_erozwr5d --params-file /tmp/launch_params_4b1645m3 --params-file /tmp/launch_params_rjx0rxti --params-file /tmp/launch_params_eznw2o7_ --params-file /tmp/launch_params_abge8u3s --params-file /tmp/launch_params_sjltygl8 --params-file /tmp/launch_params_vhdp4mv3 --params-file /tmp/launch_params_4bpxs8ab --params-file /tmp/launch_params_h_p9gciz --params-file /tmp/launch_params_6kxdpc17 --params-file /tmp/launch_params_1p68hfxp --params-file /tmp/launch_params_jjnri732 --params-file /tmp/launch_params_a9mbeoln --params-file /tmp/launch_params_3gq1pz7v --params-file /tmp/launch_params_5f_b6mry'].
+1758109449.0913460 [INFO] [launch.user]: [LifecycleLaunch] Slamtoolbox node is activating.
+1758109453.4749248 [ERROR] [controller_server-7]: process has died [pid 1677, exit code -4, cmd '/opt/ros/jazzy/lib/nav2_controller/controller_server --ros-args --log-level info --ros-args -p use_sim_time:=True --params-file /tmp/launch_params_p8frd0l2 -r /tf:=tf -r /tf_static:=tf_static -r cmd_vel:=cmd_vel_nav'].
+1758109455.7725401 [INFO] [create-3]: process has finished cleanly [pid 1671]
+1758110009.8776183 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+1758110010.0671055 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1758110010.4902821 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1758110010.6263537 [ERROR] [bt_navigator-11]: process has died [pid 1681, exit code -2, cmd '/opt/ros/jazzy/lib/nav2_bt_navigator/bt_navigator --ros-args --log-level info --ros-args -r __node:=bt_navigator -p use_sim_time:=True --params-file /tmp/launch_params_p8frd0l2 -r /tf:=tf -r /tf_static:=tf_static'].
+1758110010.7718101 [ERROR] [async_slam_toolbox_node-6]: process has died [pid 1676, exit code -2, cmd '/opt/ros/jazzy/lib/slam_toolbox/async_slam_toolbox_node --ros-args -r __node:=slam_toolbox -r __ns:=/ --params-file /opt/ros/jazzy/share/slam_toolbox/config/mapper_params_online_async.yaml --params-file /tmp/launch_params_af_twxjs'].
+1758110010.7788610 [ERROR] [smoother_server-8]: process has died [pid 1678, exit code -2, cmd '/opt/ros/jazzy/lib/nav2_smoother/smoother_server --ros-args --log-level info --ros-args -r __node:=smoother_server -p use_sim_time:=True --params-file /tmp/launch_params_p8frd0l2 -r /tf:=tf -r /tf_static:=tf_static'].
+1758110010.9320054 [ERROR] [velocity_smoother-13]: process has died [pid 1683, exit code -2, cmd '/opt/ros/jazzy/lib/nav2_velocity_smoother/velocity_smoother --ros-args --log-level info --ros-args -r __node:=velocity_smoother -p use_sim_time:=True --params-file /tmp/launch_params_p8frd0l2 -r /tf:=tf -r /tf_static:=tf_static -r cmd_vel:=cmd_vel_nav'].
+1758110010.9858060 [ERROR] [waypoint_follower-12]: process has died [pid 1682, exit code -2, cmd '/opt/ros/jazzy/lib/nav2_waypoint_follower/waypoint_follower --ros-args --log-level info --ros-args -r __node:=waypoint_follower -p use_sim_time:=True --params-file /tmp/launch_params_p8frd0l2 -r /tf:=tf -r /tf_static:=tf_static'].
+1758110010.9977427 [ERROR] [collision_monitor-14]: process has died [pid 1684, exit code -2, cmd '/opt/ros/jazzy/lib/nav2_collision_monitor/collision_monitor --ros-args --log-level info --ros-args -r __node:=collision_monitor -p use_sim_time:=True --params-file /tmp/launch_params_p8frd0l2 -r /tf:=tf -r /tf_static:=tf_static'].
+1758110010.9996161 [ERROR] [opennav_docking-15]: process has died [pid 1685, exit code -2, cmd '/opt/ros/jazzy/lib/opennav_docking/opennav_docking --ros-args --log-level info --ros-args -r __node:=docking_server -p use_sim_time:=True --params-file /tmp/launch_params_p8frd0l2 -r /tf:=tf -r /tf_static:=tf_static'].
+1758110011.0955470 [ERROR] [behavior_server-10]: process has died [pid 1680, exit code -2, cmd '/opt/ros/jazzy/lib/nav2_behaviors/behavior_server --ros-args --log-level info --ros-args -r __node:=behavior_server -p use_sim_time:=True --params-file /tmp/launch_params_p8frd0l2 -r /tf:=tf -r /tf_static:=tf_static -r cmd_vel:=cmd_vel_nav'].
+1758110011.1081188 [ERROR] [position-32]: process has died [pid 1706, exit code -2, cmd '/dev_final/install/pose_annotation/lib/pose_annotation/position --ros-args -r __node:=position_aggregator_node'].
+1758110011.1127875 [ERROR] [label-33]: process has died [pid 1708, exit code -2, cmd '/dev_final/install/pose_annotation/lib/pose_annotation/label --ros-args -r __node:=pose_annotation_label_node'].
+1758110011.1158731 [ERROR] [polygon_to_occupancy_grid-36]: process has died [pid 1752, exit code -2, cmd '/dev_final/install/pose_annotation/lib/pose_annotation/polygon_to_occupancy_grid --ros-args -r __node:=polygon_to_occupancy_grid'].
+1758110011.1192508 [ERROR] [map_server-38]: process has died [pid 1755, exit code -2, cmd '/opt/ros/jazzy/lib/nav2_map_server/map_server --ros-args -r __node:=static_map_server --params-file /tmp/launch_params__mnzgd64 --params-file /tmp/launch_params_gugerq57 -r /map:=/static_map'].
+1758110011.9879065 [INFO] [parameter_bridge-23]: process has finished cleanly [pid 1697]
+1758110012.5464244 [INFO] [parameter_bridge-21]: process has finished cleanly [pid 1693]
+1758110012.5753064 [INFO] [parameter_bridge-20]: process has finished cleanly [pid 1692]
+1758110012.5896900 [INFO] [parameter_bridge-24]: process has finished cleanly [pid 1698]
+1758110012.6163752 [INFO] [parameter_bridge-26]: process has finished cleanly [pid 1700]
+1758110012.6613963 [INFO] [parameter_bridge-19]: process has finished cleanly [pid 1691]
+1758110012.7247925 [INFO] [parameter_bridge-28]: process has finished cleanly [pid 1702]
+1758110012.7307506 [INFO] [parameter_bridge-18]: process has finished cleanly [pid 1690]
+1758110012.7312949 [INFO] [parameter_bridge-31]: process has finished cleanly [pid 1705]
+1758110012.7898901 [INFO] [parameter_bridge-30]: process has finished cleanly [pid 1704]
+1758110012.8645372 [INFO] [parameter_bridge-25]: process has finished cleanly [pid 1699]
+1758110012.9055653 [INFO] [parameter_bridge-29]: process has finished cleanly [pid 1703]
+1758110012.9082358 [INFO] [parameter_bridge-27]: process has finished cleanly [pid 1701]
+1758110012.9098022 [INFO] [parameter_bridge-4]: process has finished cleanly [pid 1672]
+1758110013.0340364 [INFO] [parameter_bridge-22]: process has finished cleanly [pid 1696]
+1758110013.5947874 [INFO] [robot_state_publisher-5]: process has finished cleanly [pid 1674]
+1758110013.6353376 [INFO] [lifecycle_manager-39]: process has finished cleanly [pid 1756]
+1758110015.2809989 [ERROR] [filter_info_publisher-37]: process has died [pid 1754, exit code -2, cmd '/dev_final/install/pose_annotation/lib/pose_annotation/filter_info_publisher --ros-args -r __node:=filter_info_publisher'].
+1758110015.4524877 [INFO] [planner_server-9]: process has finished cleanly [pid 1679]
+1758110015.6349888 [ERROR] [lidar_3d-34]: process has died [pid 1723, exit code -2, cmd '/dev_final/install/pose_annotation/lib/pose_annotation/lidar_3d --ros-args -r __node:=lidar_3d_node'].
+1758110015.7705014 [ERROR] [polygon-35]: process has died [pid 1724, exit code -2, cmd '/dev_final/install/pose_annotation/lib/pose_annotation/polygon --ros-args -r __node:=polygon_node'].
+1758110017.5430999 [ERROR] [gazebo-2]: process has died [pid 1670, exit code -2, cmd 'ruby /opt/ros/jazzy/opt/gz_tools_vendor/bin/gz sim -g -v2  --force-version 8'].
+1758110017.5529306 [INFO] [launch]: process[gazebo-2] was required: shutting down launched system
+1758110018.4393313 [INFO] [lifecycle_manager-16]: sending signal 'SIGINT' to process[lifecycle_manager-16]
+1758110018.5148196 [INFO] [gazebo-1]: sending signal 'SIGINT' to process[gazebo-1]
+1758110021.0340235 [ERROR] [gazebo-1]: process has died [pid 1669, exit code -2, cmd 'ruby /opt/ros/jazzy/opt/gz_tools_vendor/bin/gz sim -r -s -v2 /dev_final/install/turtlebot3_gazebo/share/turtlebot3_gazebo/worlds/turtlebot3_house.world --force-version 8'].
+1758110021.0442777 [INFO] [launch]: process[gazebo-1] was required: shutting down launched system
+1758110021.1541407 [ERROR] [launch]: Caught exception in launch (see debug for traceback): Cannot shutdown a ROS adapter that is not running
+1758110023.4132290 [ERROR] [lifecycle_manager-16]: process[lifecycle_manager-16] failed to terminate '5' seconds after receiving 'SIGINT', escalating to 'SIGTERM'
+1758110023.4346886 [INFO] [lifecycle_manager-16]: sending signal 'SIGTERM' to process[lifecycle_manager-16]
+1758110026.0688024 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1758110026.5658779 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1758110026.6198301 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1758110026.6327310 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1758110026.6610782 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1758110026.6804690 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1758110026.7402043 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1758110026.8254747 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1758110026.8259101 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1758110026.8783498 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1758110026.8839846 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1758110026.8852043 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1758110026.9609876 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1758110027.0205686 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1758110027.0406165 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1758110027.0603545 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1758110027.0989323 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1758110027.1039042 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1758110027.1570089 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1758110027.1766152 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1758110027.2061582 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1758110027.8162215 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1758110027.8165281 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1758110027.8166425 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1758110027.8321204 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1758110027.9115713 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1758110028.1003113 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1758110028.2811320 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1758110028.4331367 [ERROR] [lifecycle_manager-16]: process[lifecycle_manager-16] failed to terminate '10.0' seconds after receiving 'SIGTERM', escalating to 'SIGKILL'
+1758110028.4615262 [INFO] [lifecycle_manager-16]: sending signal 'SIGKILL' to process[lifecycle_manager-16]
+1758110028.5166380 [ERROR] [lifecycle_manager-16]: process has died [pid 1686, exit code -9, cmd '/opt/ros/jazzy/lib/nav2_lifecycle_manager/lifecycle_manager --ros-args --log-level info --ros-args -r __node:=lifecycle_manager_navigation -p use_sim_time:=True --params-file /tmp/launch_params_wi87_h0_ --params-file /tmp/launch_params_vfpma0f0'].

@@ -1,0 +1,1 @@
+[INFO] [1758111866.381213055] [odometry_bridge_gate8]: Creating GZ->ROS Bridge: [/model/gate8/odometry (gz.msgs.Odometry) -> /model/gate8/odometry (nav_msgs/msg/Odometry)] (Lazy 0)

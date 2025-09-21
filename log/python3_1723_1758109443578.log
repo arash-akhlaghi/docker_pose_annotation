@@ -1,0 +1,8 @@
+[INFO] [1758109446.871507485] [lidar_3d_node]: Lidar3DFusion started.
+- scan_topic: /scan (LaserScan)
+- vertical_points_topic: /vertical_scan/points (PointCloud2)
+- target_frame: map
+- publish_topic: /merged_cloud
+- sync queue=10 slop=0.1s
+- point_scale: 1.0
+- h_scan_intensity: 50.0, v_scan_intensity: 100.0

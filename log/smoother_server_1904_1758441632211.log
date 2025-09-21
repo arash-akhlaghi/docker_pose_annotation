@@ -1,0 +1,35 @@
+[INFO] [1758441640.371755698] [smoother_server]: 
+	smoother_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1758441640.446597366] [smoother_server]: Creating smoother server
+[INFO] [1758441647.706080555] [smoother_server]: Configuring smoother server
+[INFO] [1758441647.901307696] [smoother_server]: Created smoother : simple_smoother of type nav2_smoother::SimpleSmoother
+[INFO] [1758441647.930175546] [smoother_server]: Smoother Server has simple_smoother  smoothers available.
+[INFO] [1758441659.853554886] [smoother_server]: Activating
+[INFO] [1758441659.853657257] [smoother_server]: Creating bond (smoother_server) to lifecycle manager.
+[INFO] [1758441956.953205635] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441956.954041750] [smoother_server]: Running Nav2 LifecycleNode rcl preshutdown (smoother_server)
+[INFO] [1758441956.954268426] [smoother_server]: Deactivating
+[INFO] [1758441956.954322236] [smoother_server]: Destroying bond (smoother_server) to lifecycle manager.
+[INFO] [1758441956.964291087] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441956.982403261] [smoother_server]: Cleaning up
+[INFO] [1758441957.013936188] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441957.185566845] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441957.190215622] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441957.350802929] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441957.791206438] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441957.875260918] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441958.022966358] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441958.217620610] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441958.410296549] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441958.740916888] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441959.066607004] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441959.199838528] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441959.322253634] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441959.643719471] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441959.939856008] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441960.131873710] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441961.390815752] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441961.494838191] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441961.772380350] [smoother_server]: Destroying bond (smoother_server) to lifecycle manager.

@@ -1,0 +1,9 @@
+[INFO] [1758110059.094108126] [smoother_server]: 
+	smoother_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1758110059.226954001] [smoother_server]: Creating smoother server
+[INFO] [1758110373.971713216] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758110373.986029281] [smoother_server]: Running Nav2 LifecycleNode rcl preshutdown (smoother_server)
+[INFO] [1758110373.986163354] [smoother_server]: Destroying bond (smoother_server) to lifecycle manager.
+[INFO] [1758110373.989745265] [rclcpp]: signal_handler(signum=2)

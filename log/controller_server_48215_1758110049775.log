@@ -1,0 +1,20 @@
+[INFO] [1758110053.991220083] [controller_server]: 
+	controller_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1758110054.328980035] [controller_server]: Creating controller server
+[INFO] [1758110068.891933236] [local_costmap.local_costmap]: 
+	local_costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1758110069.093967891] [local_costmap.local_costmap]: Creating Costmap
+[INFO] [1758110069.628978593] [controller_server]: Configuring controller interface
+[INFO] [1758110069.629047881] [controller_server]: getting progress checker plugins..
+[INFO] [1758110069.778158663] [controller_server]: getting goal checker plugins..
+[INFO] [1758110069.778589673] [controller_server]: Controller frequency set to 20.0000Hz
+[INFO] [1758110069.778745359] [local_costmap.local_costmap]: Configuring
+[INFO] [1758110073.106211753] [local_costmap.local_costmap]: Using plugin "voxel_layer"
+[INFO] [1758110074.519249790] [local_costmap.local_costmap]: Subscribed to Topics: scan
+[INFO] [1758110077.695187348] [local_costmap.local_costmap]: Initialized plugin "voxel_layer"
+[INFO] [1758110077.695324210] [local_costmap.local_costmap]: Using plugin "inflation_layer"
+[INFO] [1758110077.741480158] [local_costmap.local_costmap]: Initialized plugin "inflation_layer"

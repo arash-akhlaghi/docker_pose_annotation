@@ -1,0 +1,11 @@
+[INFO] [1758111330.716607722] [lifecycle_manager_static_map]: Creating
+[INFO] [1758111331.193925085] [lifecycle_manager_static_map]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[INFO] [1758111334.200816343] [lifecycle_manager_static_map]: Waiting for service static_map_server/get_state...
+[INFO] [1758111336.203934668] [lifecycle_manager_static_map]: Waiting for service static_map_server/get_state...
+[INFO] [1758111338.207548940] [lifecycle_manager_static_map]: Waiting for service static_map_server/get_state...
+[INFO] [1758111340.093516749] [lifecycle_manager_static_map]: [34m[1mStarting managed nodes bringup...[0m[0m
+[INFO] [1758111340.093618530] [lifecycle_manager_static_map]: [34m[1mConfiguring static_map_server[0m[0m
+[ERROR] [1758111341.832138475] [lifecycle_manager_static_map]: Failed to change state for node: static_map_server
+[ERROR] [1758111341.832294147] [lifecycle_manager_static_map]: Failed to bring up all requested nodes. Aborting bringup.
+[INFO] [1758111659.084769848] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758111659.113164596] [lifecycle_manager_static_map]: Running Nav2 LifecycleManager rcl preshutdown (lifecycle_manager_static_map)

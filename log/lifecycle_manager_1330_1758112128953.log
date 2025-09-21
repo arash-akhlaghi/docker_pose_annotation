@@ -1,0 +1,8 @@
+[INFO] [1758112133.361156135] [lifecycle_manager_navigation]: Creating
+[INFO] [1758112133.945688848] [lifecycle_manager_navigation]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[INFO] [1758112139.529417441] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758112139.530429402] [lifecycle_manager_navigation]: Running Nav2 LifecycleManager rcl preshutdown (lifecycle_manager_navigation)
+[INFO] [1758112140.097773132] [lifecycle_manager_navigation]: [34m[1mStarting managed nodes bringup...[0m[0m
+[INFO] [1758112140.097873110] [lifecycle_manager_navigation]: [34m[1mManaged nodes are active[0m[0m
+[INFO] [1758112140.097889750] [lifecycle_manager_navigation]: [34m[1mCreating bond timer...[0m[0m
+[INFO] [1758112141.274607174] [rclcpp]: signal_handler(signum=15)

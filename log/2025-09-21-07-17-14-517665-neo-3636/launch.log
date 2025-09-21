@@ -1,0 +1,61 @@
+1758439034.5227814 [INFO] [launch]: All log files can be found below /home/ubuntu/.ros/log/2025-09-21-07-17-14-517665-neo-3636
+1758439034.5231273 [INFO] [launch]: Default logging verbosity is set to INFO
+1758439035.0337052 [INFO] [foxglove_bridge-1]: process started with pid [3659]
+1758439035.2385409 [foxglove_bridge-1] [INFO] [1758439035.237909433] [foxglove_bridge_component_manager]: Load Library: /opt/ros/jazzy/lib/libfoxglove_bridge_component.so
+1758439035.3156433 [foxglove_bridge-1] [INFO] [1758439035.315152294] [foxglove_bridge_component_manager]: Found class: rclcpp_components::NodeFactoryTemplate<foxglove_bridge::FoxgloveBridge>
+1758439035.3159990 [foxglove_bridge-1] [INFO] [1758439035.315275413] [foxglove_bridge_component_manager]: Instantiate class: rclcpp_components::NodeFactoryTemplate<foxglove_bridge::FoxgloveBridge>
+1758439035.3258626 [foxglove_bridge-1] [INFO] [1758439035.324909200] [foxglove_bridge]: Starting foxglove_bridge (jazzy, 0.8.5@) with WebSocket++/0.8.2
+1758439035.3284883 [foxglove_bridge-1] [INFO] [1758439035.328187957] [foxglove_bridge]: [WS] Server running without TLS
+1758439035.3312409 [foxglove_bridge-1] [INFO] [1758439035.330918561] [foxglove_bridge]: [WS] WebSocket server listening at ws://0.0.0.0:8765
+1758439035.3323913 [foxglove_bridge-1] [INFO] [1758439035.330918558] [foxglove_bridge]: [WS] WebSocket server run loop started
+1758439053.1792433 [foxglove_bridge-1] [INFO] [1758439053.178617022] [foxglove_bridge]: [WS] Client 127.0.0.1:56310 connected via /
+1758439053.3263385 [foxglove_bridge-1] [INFO] [1758439053.324653063] [foxglove_bridge]: [WS] Subscribing to connection graph updates.
+1758439054.2697024 [foxglove_bridge-1] [INFO] [1758439054.268156610] [foxglove_bridge]: Client 127.0.0.1:56310 is advertising "/move_base_simple/goal" (geometry_msgs/PoseStamped) on channel 1 with encoding "cdr"
+1758439054.2727242 [foxglove_bridge-1] [INFO] [1758439054.271404688] [foxglove_bridge]: Client 127.0.0.1:56310 is advertising "/clicked_point" (geometry_msgs/PointStamped) on channel 2 with encoding "cdr"
+1758439054.2762632 [foxglove_bridge-1] [INFO] [1758439054.274886590] [foxglove_bridge]: Client 127.0.0.1:56310 is advertising "/initialpose" (geometry_msgs/PoseWithCovarianceStamped) on channel 3 with encoding "cdr"
+1758439054.8384602 [foxglove_bridge-1] [INFO] [1758439054.837543653] [foxglove_bridge]: Client 127.0.0.1:56310 is advertising "/input_pose" (geometry_msgs/PoseStamped) on channel 4 with encoding "cdr"
+1758439054.8601923 [foxglove_bridge-1] [INFO] [1758439054.859438705] [foxglove_bridge]: Client 127.0.0.1:56310 is advertising "/goal_pose" (geometry_msgs/PoseStamped) on channel 5 with encoding "cdr"
+1758439056.3477507 [foxglove_bridge-1] [INFO] [1758439056.347361612] [foxglove_bridge]: Subscribing to topic "/rosout" (rcl_interfaces/msg/Log) on channel 1 with reliablity "reliable"
+1758439056.4935114 [foxglove_bridge-1] [INFO] [1758439056.491552039] [foxglove_bridge]: Subscribing to topic "/goal_pose" (geometry_msgs/msg/PoseStamped) on channel 8 with reliablity "reliable"
+1758439134.2124703 [foxglove_bridge-1] [ERROR] [1758439134.212018927] [foxglove_bridge]: [WS] Handshake ended with HTTP error: 426
+1758439134.5505908 [foxglove_bridge-1] [ERROR] [1758439134.549510491] [foxglove_bridge]: [WS] Handshake ended with HTTP error: 426
+1758439481.5192056 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+1758439481.5245430 [foxglove_bridge-1] [INFO] [1758439481.518839542] [rclcpp]: signal_handler(signum=2)
+1758439481.5254769 [foxglove_bridge-1] [INFO] [1758439481.522947907] [foxglove_bridge]: Shutting down foxglove_bridge
+1758439481.5269032 [foxglove_bridge-1] [INFO] [1758439481.523001981] [foxglove_bridge]: [WS] Stopping WebSocket server
+1758439481.5273640 [foxglove_bridge-1] [INFO] [1758439481.523095617] [foxglove_bridge]: [WS] Closing 1 client connection(s)
+1758439481.5284629 [foxglove_bridge-1] [INFO] [1758439481.523173496] [foxglove_bridge]: [WS] asio handle_accept error: asio.system:125 (Operation aborted.)
+1758439481.5299180 [foxglove_bridge-1] [INFO] [1758439481.523198847] [foxglove_bridge]: [WS] Error getting remote endpoint: asio.system:9 (Bad file descriptor)
+1758439481.5309997 [foxglove_bridge-1] [INFO] [1758439481.523220628] [foxglove_bridge]: [WS] asio async_shutdown error: asio.system:9 (Bad file descriptor)
+1758439481.5322917 [foxglove_bridge-1] [ERROR] [1758439481.523233926] [foxglove_bridge]: [WS] handle_accept error: Operation aborted.
+1758439481.5324457 [foxglove_bridge-1] [INFO] [1758439481.523240355] [foxglove_bridge]: [WS] Stopping acceptance of new connections because the underlying transport is no longer listening.
+1758439481.5325730 [foxglove_bridge-1] [INFO] [1758439481.523566780] [foxglove_bridge]: [WS] WebSocket server run loop stopped
+1758439481.5326962 [foxglove_bridge-1] [INFO] [1758439481.524087414] [foxglove_bridge]: [WS] Client 127.0.0.1:56310 disconnected
+1758439481.5328298 [foxglove_bridge-1] [INFO] [1758439481.524119237] [foxglove_bridge]: [WS] Client 127.0.0.1:56310 unadvertising channel 5 due to disconnect
+1758439481.5329607 [foxglove_bridge-1] [INFO] [1758439481.524170533] [foxglove_bridge]: [WS] Error getting remote endpoint: asio.system:107 (Transport endpoint is not connected)
+1758439481.5330985 [foxglove_bridge-1] [INFO] [1758439481.524179227] [foxglove_bridge]: Client Unknown is no longer advertising /goal_pose (0 subscribers) on channel 5
+1758439481.5336652 [foxglove_bridge-1] [ERROR] [1758439481.528038060] [foxglove_bridge]: [WS] Exception caught when closing connection: Couldn't initialize rcl timer handle: the given context is not valid, either rcl_init() was not called or rcl_shutdown() was called., at ./src/rcl/guard_condition.c:67
+1758439481.5346370 [foxglove_bridge-1] [INFO] [1758439481.528095851] [foxglove_bridge]: [WS] Client 127.0.0.1:56310 unadvertising channel 4 due to disconnect
+1758439481.5348887 [foxglove_bridge-1] [INFO] [1758439481.528142799] [foxglove_bridge]: [WS] Error getting remote endpoint: asio.system:107 (Transport endpoint is not connected)
+1758439481.5350270 [foxglove_bridge-1] [INFO] [1758439481.528151510] [foxglove_bridge]: Client Unknown is no longer advertising /input_pose (0 subscribers) on channel 4
+1758439481.5351756 [foxglove_bridge-1] [ERROR] [1758439481.529764498] [foxglove_bridge]: [WS] Exception caught when closing connection: Couldn't initialize rcl timer handle: the given context is not valid, either rcl_init() was not called or rcl_shutdown() was called., at ./src/rcl/guard_condition.c:67
+1758439481.5353482 [foxglove_bridge-1] [INFO] [1758439481.529805635] [foxglove_bridge]: [WS] Client 127.0.0.1:56310 unadvertising channel 3 due to disconnect
+1758439481.5354819 [foxglove_bridge-1] [INFO] [1758439481.529858060] [foxglove_bridge]: [WS] Error getting remote endpoint: asio.system:107 (Transport endpoint is not connected)
+1758439481.5356081 [foxglove_bridge-1] [INFO] [1758439481.529866387] [foxglove_bridge]: Client Unknown is no longer advertising /initialpose (0 subscribers) on channel 3
+1758439481.5357363 [foxglove_bridge-1] [ERROR] [1758439481.530597566] [foxglove_bridge]: [WS] Exception caught when closing connection: Couldn't initialize rcl timer handle: the given context is not valid, either rcl_init() was not called or rcl_shutdown() was called., at ./src/rcl/guard_condition.c:67
+1758439481.5358672 [foxglove_bridge-1] [INFO] [1758439481.530629701] [foxglove_bridge]: [WS] Client 127.0.0.1:56310 unadvertising channel 2 due to disconnect
+1758439481.5359948 [foxglove_bridge-1] [INFO] [1758439481.530664685] [foxglove_bridge]: [WS] Error getting remote endpoint: asio.system:107 (Transport endpoint is not connected)
+1758439481.5361273 [foxglove_bridge-1] [INFO] [1758439481.530672882] [foxglove_bridge]: Client Unknown is no longer advertising /clicked_point (0 subscribers) on channel 2
+1758439481.5362427 [foxglove_bridge-1] [ERROR] [1758439481.531632518] [foxglove_bridge]: [WS] Exception caught when closing connection: Couldn't initialize rcl timer handle: the given context is not valid, either rcl_init() was not called or rcl_shutdown() was called., at ./src/rcl/guard_condition.c:67
+1758439481.5363591 [foxglove_bridge-1] [INFO] [1758439481.531666066] [foxglove_bridge]: [WS] Client 127.0.0.1:56310 unadvertising channel 1 due to disconnect
+1758439481.5364919 [foxglove_bridge-1] [INFO] [1758439481.531700202] [foxglove_bridge]: [WS] Error getting remote endpoint: asio.system:107 (Transport endpoint is not connected)
+1758439481.5366068 [foxglove_bridge-1] [INFO] [1758439481.531708659] [foxglove_bridge]: Client Unknown is no longer advertising /move_base_simple/goal (0 subscribers) on channel 1
+1758439481.5367212 [foxglove_bridge-1] [ERROR] [1758439481.532740726] [foxglove_bridge]: [WS] Exception caught when closing connection: Couldn't initialize rcl timer handle: the given context is not valid, either rcl_init() was not called or rcl_shutdown() was called., at ./src/rcl/guard_condition.c:67
+1758439481.5373085 [foxglove_bridge-1] [INFO] [1758439481.533994839] [foxglove_bridge]: [WS] All WebSocket connections closed
+1758439481.5379052 [foxglove_bridge-1] [INFO] [1758439481.534020873] [foxglove_bridge]: [WS] Waiting for WebSocket server run loop to terminate
+1758439481.5381298 [foxglove_bridge-1] [INFO] [1758439481.534150408] [foxglove_bridge]: [WS] WebSocket server run loop terminated
+1758439481.5382612 [foxglove_bridge-1] [INFO] [1758439481.534276576] [foxglove_bridge]: Shutdown complete
+1758439481.5384586 [foxglove_bridge-1] [INFO] [1758439481.534387430] [foxglove_bridge]: Unsubscribing from topic "/goal_pose" (geometry_msgs/msg/PoseStamped) on channel 8
+1758439481.5385973 [foxglove_bridge-1] [INFO] [1758439481.536085091] [foxglove_bridge]: Unsubscribing from topic "/rosout" (rcl_interfaces/msg/Log) on channel 1
+1758439481.5387249 [foxglove_bridge-1] [INFO] [1758439481.536155046] [foxglove_bridge]: [WS] Unsubscribing from connection graph updates.
+1758439481.6766167 [INFO] [foxglove_bridge-1]: process has finished cleanly [pid 3659]

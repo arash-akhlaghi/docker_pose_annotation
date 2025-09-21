@@ -1,0 +1,26 @@
+[INFO] [1758111330.704122222] [controller_server]: 
+	controller_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1758111331.088262333] [controller_server]: Creating controller server
+[INFO] [1758111342.124828799] [local_costmap.local_costmap]: 
+	local_costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1758111342.324156716] [local_costmap.local_costmap]: Creating Costmap
+[INFO] [1758111343.510206337] [controller_server]: Configuring controller interface
+[INFO] [1758111343.510285849] [controller_server]: getting progress checker plugins..
+[INFO] [1758111343.541127352] [controller_server]: getting goal checker plugins..
+[INFO] [1758111343.583398073] [controller_server]: Controller frequency set to 20.0000Hz
+[INFO] [1758111343.583629967] [local_costmap.local_costmap]: Configuring
+[INFO] [1758111344.700746425] [local_costmap.local_costmap]: Using plugin "voxel_layer"
+[INFO] [1758111344.810743671] [local_costmap.local_costmap]: Subscribed to Topics: scan
+[INFO] [1758111345.358908124] [local_costmap.local_costmap]: Initialized plugin "voxel_layer"
+[INFO] [1758111345.359011523] [local_costmap.local_costmap]: Using plugin "inflation_layer"
+[INFO] [1758111345.379934480] [local_costmap.local_costmap]: Initialized plugin "inflation_layer"
+[INFO] [1758111345.793785979] [controller_server]: Created progress_checker : progress_checker of type nav2_controller::SimpleProgressChecker
+[INFO] [1758111345.800816426] [controller_server]: Controller Server has progress_checker  progress checkers available.
+[INFO] [1758111345.806631460] [controller_server]: Created goal checker : general_goal_checker of type nav2_controller::SimpleGoalChecker
+[INFO] [1758111345.820427709] [controller_server]: Controller Server has general_goal_checker  goal checkers available.
+[INFO] [1758111345.853259887] [controller_server]: Created controller : FollowPath of type nav2_mppi_controller::MPPIController
+[INFO] [1758111345.998067198] [controller_server]: Controller period is equal to model dt. Control sequence shifting is ON

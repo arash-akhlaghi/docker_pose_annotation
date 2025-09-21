@@ -1,0 +1,13 @@
+build/
+install/
+log/
+__pycache__/
+*.pyc
+*.pyo
+*.swp
+.git
+.gitignore
+*.egg-info/
+.DS_Store
+.vscode/
+*.sqlite3

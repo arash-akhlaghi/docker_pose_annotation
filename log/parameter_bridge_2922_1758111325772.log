@@ -1,0 +1,2 @@
+[INFO] [1758111327.491867409] [odometry_bridge_gate3]: Creating GZ->ROS Bridge: [/model/gate3/odometry (gz.msgs.Odometry) -> /model/gate3/odometry (nav_msgs/msg/Odometry)] (Lazy 0)
+[INFO] [1758111659.066624099] [rclcpp]: signal_handler(signum=2)

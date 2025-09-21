@@ -1,0 +1,25 @@
+[INFO] [1758440086.257016368] [static_map_server]: 
+	static_map_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1758440086.257249046] [static_map_server]: Creating
+[INFO] [1758440088.052746982] [static_map_server]: Configuring
+[INFO] [1758440088.052869158] [map_io]: Loading yaml file: /dev_final/install/pose_annotation/share/pose_annotation/maps/mappp.yaml
+[INFO] [1758440088.071178651] [map_io]: resolution: 0.05
+[INFO] [1758440088.071230841] [map_io]: origin[0]: -9.6
+[INFO] [1758440088.071243700] [map_io]: origin[1]: -11.8
+[INFO] [1758440088.071254652] [map_io]: origin[2]: 0
+[INFO] [1758440088.071265545] [map_io]: free_thresh: 0.196
+[INFO] [1758440088.071275875] [map_io]: occupied_thresh: 0.65
+[INFO] [1758440088.071287984] [map_io]: mode: trinary
+[INFO] [1758440088.071298329] [map_io]: negate: 0
+[INFO] [1758440088.114077381] [map_io]: Loading image_file: /home/neo/ros2_ws/src/pose_annotation/maps/mappp.pgm
+[ERROR] [1758440088.138672584] [map_io]: Failed to load image file /home/neo/ros2_ws/src/pose_annotation/maps/mappp.pgm for reason: Magick: Unable to open file (/home/neo/ros2_ws/src/pose_annotation/maps/mappp.pgm) reported by magick/blob.c:3118 (OpenBlob)
+[ERROR] [1758440088.138919173] [static_map_server]: Caught exception in callback for transition 10
+[ERROR] [1758440088.139005180] [static_map_server]: Original error: Failed to load map yaml file: /dev_final/install/pose_annotation/share/pose_annotation/maps/mappp.yaml
+[WARN] [1758440088.139125623] [static_map_server]: Error occurred while doing error handling.
+[FATAL] [1758440088.139151806] [static_map_server]: Lifecycle node static_map_server does not have error state implemented
+[WARN] [1758440088.278394806] [static_map_server.rclcpp]: failed to send response to /static_map_server/change_state (timeout): client will not receive response, at ./src/rmw_response.cpp:153, at ./src/rcl/service.c:400
+[INFO] [1758440725.229252196] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758440725.229453683] [static_map_server]: Running Nav2 LifecycleNode rcl preshutdown (static_map_server)
+[INFO] [1758440725.229607440] [static_map_server]: Destroying bond (static_map_server) to lifecycle manager.

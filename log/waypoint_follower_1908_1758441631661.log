@@ -1,0 +1,32 @@
+[INFO] [1758441634.689886436] [waypoint_follower]: 
+	waypoint_follower lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1758441634.738848246] [waypoint_follower]: Creating
+[INFO] [1758441653.651871739] [waypoint_follower]: Configuring
+[INFO] [1758441654.341747149] [waypoint_follower]: Created waypoint_task_executor : wait_at_waypoint of type nav2_waypoint_follower::WaitAtWaypoint
+[INFO] [1758441668.416791870] [waypoint_follower]: Activating
+[INFO] [1758441668.416992407] [waypoint_follower]: Creating bond (waypoint_follower) to lifecycle manager.
+[INFO] [1758441956.954568451] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441956.969890181] [waypoint_follower]: Running Nav2 LifecycleNode rcl preshutdown (waypoint_follower)
+[INFO] [1758441956.970118836] [waypoint_follower]: Deactivating
+[INFO] [1758441956.970177696] [waypoint_follower]: Destroying bond (waypoint_follower) to lifecycle manager.
+[INFO] [1758441956.973631603] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441957.013783687] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441957.186565517] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441957.190812643] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441957.349744478] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441957.392560796] [waypoint_follower]: Cleaning up
+[INFO] [1758441957.791140051] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441957.884271962] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441958.035228230] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441958.218314488] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441958.411670699] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441958.741206287] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441959.066776181] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441959.200365281] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441959.323632599] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441959.643840999] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441959.940174705] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441960.131750107] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441960.587858106] [waypoint_follower]: Destroying bond (waypoint_follower) to lifecycle manager.

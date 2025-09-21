@@ -1,0 +1,1088 @@
+[INFO] [1758442982.256308883] [pose_annotation_label_node]: Starting Manual World-to-Map Converter.
+[INFO] [1758442983.217775758] [pose_annotation_label_node]: Node initialized. Waiting for data on /world_positions.
+[ERROR] [1758442985.248606011] [pose_annotation_label_node]: Could not get 'base_link'->'map' transform. Is navigation running? Error: "map" passed to lookupTransform argument target_frame does not exist. 
+[ERROR] [1758442987.265462562] [pose_annotation_label_node]: Could not get 'base_link'->'map' transform. Is navigation running? Error: "map" passed to lookupTransform argument target_frame does not exist. 
+[ERROR] [1758442989.315294134] [pose_annotation_label_node]: Could not get 'base_link'->'map' transform. Is navigation running? Error: "map" passed to lookupTransform argument target_frame does not exist. 
+[ERROR] [1758442991.374320085] [pose_annotation_label_node]: Could not get 'base_link'->'map' transform. Is navigation running? Error: "map" passed to lookupTransform argument target_frame does not exist. 
+[ERROR] [1758442993.418549853] [pose_annotation_label_node]: Could not get 'base_link'->'map' transform. Is navigation running? Error: "map" passed to lookupTransform argument target_frame does not exist. 
+[ERROR] [1758442995.445353528] [pose_annotation_label_node]: Could not get 'base_link'->'map' transform. Is navigation running? Error: "map" passed to lookupTransform argument target_frame does not exist. 
+[ERROR] [1758442997.489567796] [pose_annotation_label_node]: Could not get 'base_link'->'map' transform. Is navigation running? Error: "map" passed to lookupTransform argument target_frame does not exist. 
+[ERROR] [1758442999.643057350] [pose_annotation_label_node]: Could not get 'base_link'->'map' transform. Is navigation running? Error: "map" passed to lookupTransform argument target_frame does not exist. 
+[ERROR] [1758443001.661599499] [pose_annotation_label_node]: Could not get 'base_link'->'map' transform. Is navigation running? Error: "map" passed to lookupTransform argument target_frame does not exist. 
+[ERROR] [1758443003.676742617] [pose_annotation_label_node]: Could not get 'base_link'->'map' transform. Is navigation running? Error: "map" passed to lookupTransform argument target_frame does not exist. 
+[ERROR] [1758443005.696709717] [pose_annotation_label_node]: Could not get 'base_link'->'map' transform. Is navigation running? Error: "map" passed to lookupTransform argument target_frame does not exist. 
+[ERROR] [1758443007.719914122] [pose_annotation_label_node]: Could not get 'base_link'->'map' transform. Is navigation running? Error: "map" passed to lookupTransform argument target_frame does not exist. 
+[ERROR] [1758443009.744007979] [pose_annotation_label_node]: Could not get 'base_link'->'map' transform. Is navigation running? Error: Lookup would require extrapolation at time 0.020000, but only time 0.400000 is in the buffer, when looking up transform from frame [base_link] to frame [map]
+[ERROR] [1758443011.841748884] [pose_annotation_label_node]: Could not get 'base_link'->'map' transform. Is navigation running? Error: Lookup would require extrapolation at time 0.020000, but only time 0.400000 is in the buffer, when looking up transform from frame [base_link] to frame [map]
+[ERROR] [1758443013.903543083] [pose_annotation_label_node]: Could not get 'base_link'->'map' transform. Is navigation running? Error: Lookup would require extrapolation at time 0.020000, but only time 0.400000 is in the buffer, when looking up transform from frame [base_link] to frame [map]
+[ERROR] [1758443016.106108727] [pose_annotation_label_node]: Could not get 'base_link'->'map' transform. Is navigation running? Error: Lookup would require extrapolation into the past.  Requested time 0.020000 but the earliest data is at time 0.400000, when looking up transform from frame [base_link] to frame [map]
+[ERROR] [1758443018.134461265] [pose_annotation_label_node]: Could not get 'base_link'->'map' transform. Is navigation running? Error: Lookup would require extrapolation into the past.  Requested time 0.020000 but the earliest data is at time 0.400000, when looking up transform from frame [base_link] to frame [map]
+[ERROR] [1758443020.168409323] [pose_annotation_label_node]: Could not get 'base_link'->'map' transform. Is navigation running? Error: Lookup would require extrapolation into the past.  Requested time 0.020000 but the earliest data is at time 0.400000, when looking up transform from frame [base_link] to frame [map]
+[ERROR] [1758443022.201704364] [pose_annotation_label_node]: Could not get 'base_link'->'map' transform. Is navigation running? Error: Lookup would require extrapolation into the past.  Requested time 0.020000 but the earliest data is at time 0.400000, when looking up transform from frame [base_link] to frame [map]
+[ERROR] [1758443024.228861220] [pose_annotation_label_node]: Could not get 'base_link'->'map' transform. Is navigation running? Error: Lookup would require extrapolation into the past.  Requested time 0.020000 but the earliest data is at time 0.400000, when looking up transform from frame [base_link] to frame [map]
+[ERROR] [1758443026.270439121] [pose_annotation_label_node]: Could not get 'base_link'->'map' transform. Is navigation running? Error: Lookup would require extrapolation into the past.  Requested time 0.020000 but the earliest data is at time 0.400000, when looking up transform from frame [base_link] to frame [map]
+[INFO] [1758443026.390560218] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443026.847950599] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443026.852159284] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443026.867339606] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443026.870468638] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443026.883942181] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443026.887246650] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443026.967203444] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443026.970294078] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443026.984497266] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443026.991432354] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443027.028416041] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443027.031173673] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443027.042595184] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443027.045323485] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443027.057157055] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443027.059894161] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443027.070867478] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443027.077204231] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443027.093849509] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443027.098369637] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443027.113280425] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443027.116570784] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443027.128661427] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443027.132224423] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443027.151109622] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443027.155432969] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443027.178465298] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443027.255955022] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443027.294368847] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443027.360224142] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443027.402812131] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443027.455862439] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443027.473400806] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443027.568692448] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443027.604259639] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443027.645842232] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443027.705019420] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443027.742154395] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443027.775383855] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443027.887333823] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443027.929868126] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443027.975710918] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443027.995764633] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443028.059719766] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443028.090601630] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443028.171672363] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443028.262675400] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443028.269160758] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443028.305050279] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443028.352852686] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443028.550956088] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443028.647290555] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443028.685077671] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443028.690953768] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443028.704347736] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443028.707389453] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443028.724222261] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443028.741842941] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443028.779678464] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443028.855542900] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443028.949875096] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443028.955711408] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443028.973238840] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443029.064463516] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443029.180801802] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443029.191738681] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443029.229883539] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443029.236541165] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443029.265979734] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443029.344122016] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443029.418116900] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443029.605115424] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443029.646917163] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443029.650598505] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443029.669874657] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443029.697285900] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443029.711022887] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443029.770779935] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443029.791808713] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443029.836841112] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443029.855884240] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443029.935524268] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443029.951853004] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443030.034448909] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443030.177793164] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443030.239982137] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443030.398093066] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443030.407541558] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443030.425439862] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443030.429478879] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443030.483131811] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443030.486572811] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443030.532201281] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443030.642434360] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443030.721731075] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443030.726366360] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443030.743061639] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443030.746151686] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443030.761199467] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443030.875026581] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443031.001087217] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443031.004347054] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443031.019971508] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443031.033686914] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443031.044649706] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443031.146543184] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443031.160980907] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443031.240517311] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443031.294930388] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443031.369957960] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443031.388941135] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443031.433479210] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443031.449098853] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443031.562669946] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443031.616872664] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443031.651653944] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443031.745753421] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443031.751356632] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443031.766533407] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443031.835219289] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443031.852156925] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443031.938903377] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443032.154579338] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443032.210836683] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443032.282764331] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443032.289059404] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443032.375540897] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443032.447646613] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443032.476551512] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443032.482611168] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443032.528913407] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443032.535713691] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443032.594166144] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443032.614399310] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443032.642424608] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443032.648689753] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443032.662632399] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443032.741765025] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443032.753839544] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443032.840783533] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443032.933017028] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443033.205690619] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443033.228387958] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443033.243144410] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443033.298453958] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443033.302797912] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443033.315311990] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443033.446622820] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443033.465881881] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443033.535485061] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443033.556652035] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443033.659239192] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443033.688184041] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443033.735136613] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443033.813316378] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443033.877807181] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443034.047400088] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443034.059016805] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443034.091660512] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443034.101120805] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443034.150750253] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443034.163800167] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443034.181577812] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443034.283686864] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443034.311225976] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443034.336932878] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443034.371791534] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443034.537956016] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443034.580179233] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443034.585707871] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443034.610925206] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443034.741764397] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443034.765938888] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443034.770130362] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443034.801345699] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443034.851315779] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443034.865212964] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443034.955742139] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443034.994522571] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443035.078385808] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443035.158561151] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443035.221795428] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443035.311901016] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443035.332153956] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443035.553032259] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443035.566288353] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443035.617583360] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443035.622319862] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443035.636425172] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443035.642816247] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443035.663373407] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443035.713188567] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443035.754385914] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443035.758394914] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443035.771935829] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443035.961329623] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443035.996488099] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443036.000787100] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443036.023398658] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443036.053350373] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443036.090430454] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443036.140441163] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443036.156372951] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443036.420172488] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443036.535716724] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443036.554618273] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443036.627458694] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443036.634527110] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443036.661344535] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443036.667327962] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443036.706301783] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443036.776419024] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443036.897341302] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443036.906838877] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443036.977833045] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443037.017898778] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443037.140691187] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443037.164220292] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443037.209521593] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443037.213622267] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443037.229770187] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443037.268647056] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443037.284820519] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443037.370906382] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443037.412779494] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443037.434607717] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443037.467692347] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443037.562974197] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443037.602431500] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443037.661190647] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443037.674867594] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443037.824553191] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443037.841078521] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443037.931853848] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443037.977176007] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443037.981029243] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443037.998202821] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443038.119859894] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443038.166768829] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443038.260780914] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443038.278994596] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443038.335851009] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443038.744871002] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443038.941517675] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443038.953426074] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443038.958302866] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443038.972993630] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443038.977651221] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443038.990455048] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443038.995563000] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443039.008707777] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443039.012650681] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443039.027415935] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443039.044582315] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443039.106954056] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443039.166761878] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443039.210353060] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443039.284867708] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443039.304617931] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443039.337020267] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443039.386872820] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443039.434591187] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443039.468551615] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443039.642331343] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443039.685485454] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443039.736547094] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443039.753818506] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443039.840243093] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443039.852385057] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443039.949016367] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443039.986493489] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443040.034243856] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443040.058981969] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443040.153115711] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443040.201849636] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443040.239569764] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443040.300775386] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443040.383079432] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443040.399212277] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443040.453282288] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443040.472761185] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443040.571300353] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443040.595530929] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443040.680790606] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443040.801129404] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443040.837774492] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443040.889815388] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443040.901101858] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443040.961210774] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443040.974034594] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443040.996711068] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443041.055726672] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443041.087441941] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443041.140697459] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443041.220123416] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443041.240110337] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443041.256512787] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443041.342553819] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443041.440178574] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443041.443961409] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443041.457005713] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443041.538848851] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443041.561402037] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443041.668792766] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443041.707394174] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443041.792662404] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443041.834742204] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443041.853952254] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443041.877485443] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443042.016145592] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443042.054655263] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443042.058681177] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443042.081667459] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443042.349009063] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443042.363487742] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443042.371938415] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443042.385679118] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443042.469509096] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443042.569324129] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443042.577826410] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443042.689999788] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443042.700628670] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443042.784694913] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443042.817765066] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443042.878748906] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443042.883018677] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443042.898340217] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443042.937004725] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443042.957066920] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443043.052572376] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443043.141652470] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443043.166248749] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443043.201032831] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443043.237238981] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443043.248184811] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443043.350346812] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443043.377408608] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443043.496477228] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443043.534321872] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443043.543702791] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443043.560394147] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443043.634453884] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443043.651303221] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443043.744561840] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443043.762656936] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443043.847999004] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443043.863940448] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443043.945701116] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443043.972958815] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443044.052912291] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443044.085185133] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443044.160549936] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443044.186493950] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443044.262546185] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443044.277787999] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443044.467279630] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443044.501522208] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443044.507591515] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443044.602012443] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443044.605875728] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443044.632795005] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443044.648912901] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443044.788792850] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443044.796095671] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443044.827950938] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443044.874538250] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443044.922528897] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443044.954555716] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443044.980447766] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443045.050601533] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443045.076103861] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443045.145380077] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443045.183943509] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443045.272783690] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443045.315566131] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443045.348662209] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443045.413768613] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443045.524787470] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443045.622939603] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443045.628301394] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443045.761864905] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443045.766093834] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443045.852720244] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443045.864474041] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443045.903380032] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443045.907886953] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443045.925470863] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443045.948179977] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443045.989786536] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443046.038699830] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443046.059891985] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443046.142133742] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443046.200256100] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443046.258968384] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443046.278457584] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443046.343042260] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443046.383717886] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443046.439650630] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443046.457413477] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443046.542244593] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443046.587852232] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443046.814361382] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443046.910000736] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443046.938926903] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443047.131841858] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443047.151648502] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443047.211427393] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443047.223391993] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443047.252685514] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443047.255917089] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443047.343444569] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443047.347413233] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443047.365561635] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443047.369553499] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443047.398795846] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443047.401936382] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443047.413884291] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443047.442693139] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443047.464449369] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443047.549804492] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443047.603360308] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443047.642838378] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443047.665615459] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443047.738815375] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443047.753623914] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443047.839328654] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443047.863022209] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443047.933435638] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443047.952864249] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443048.045658242] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443048.077873369] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443048.138939700] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443048.155097186] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443048.246395016] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443048.308229163] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443048.391932873] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443048.469663354] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443048.474211007] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443048.495370413] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443048.533505076] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443048.547720236] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443048.684092520] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443048.770162069] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443048.787803445] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443048.841621607] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443048.875725775] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443048.919004054] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443048.943505975] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443048.962133650] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443049.038452014] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443049.050358699] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443049.137661430] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443049.175722303] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443049.271037390] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443049.319821762] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443049.369143391] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443049.399987383] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443049.572235693] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443049.609187752] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443049.614992175] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443049.648901084] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443049.657900836] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443049.676509163] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443049.751615512] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443049.779131156] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443049.865575663] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443049.925481439] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443049.953654440] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443049.982526696] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443050.045427395] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443050.064821225] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443050.880796232] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443050.908213215] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443050.915888106] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443050.943610105] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443050.948027388] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443050.970722400] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443051.100611755] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443051.128527808] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443051.151374000] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443051.183514369] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443051.262769084] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443051.279340659] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443051.335019264] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443051.359739012] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443051.459296675] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443051.470840480] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443051.540959625] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443051.558058905] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443051.670670732] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443051.767866977] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443051.801130217] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443051.950619134] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443051.953828823] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443051.964255128] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443051.967098578] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443052.185760375] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443052.227601475] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443052.247423602] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443052.250430042] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443052.297992095] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443052.338863304] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443052.378502721] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443052.448085938] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443052.477954778] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443052.560836948] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443052.626225536] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443052.638763813] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443052.653304446] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443052.743368953] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443052.778317097] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443052.858733854] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443052.927432190] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443052.965284573] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443053.008710687] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443053.037803455] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443053.058507717] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443053.137428213] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443053.158491586] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443053.357389005] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443053.419061155] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443053.422506281] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443053.463788112] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443053.480616948] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443053.560881684] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443053.637233369] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443053.671126656] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443053.675150099] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443053.719301138] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443053.763657677] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443053.867118042] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443053.907875240] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443053.982002473] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443054.008396486] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443054.074881219] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443054.104987298] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443054.207233425] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443054.210568254] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443054.225179658] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443054.243655713] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443054.426041199] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443054.435835418] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443054.456031320] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443054.459328546] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443054.495757580] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443054.556092648] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443054.662240468] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443054.866522404] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443054.976969341] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443054.981010127] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443055.000340329] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443055.004148062] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443055.020298388] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443055.024331114] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443055.052410575] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443055.055363887] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443055.074896902] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443055.219791017] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443055.439006586] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443055.442678557] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443055.487194076] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443055.492145693] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443055.509600113] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443055.515868418] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443055.535190815] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443055.581858881] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443055.609870716] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443055.733473174] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443055.759681296] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443055.763316805] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443055.777024683] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443055.837719154] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443055.860187875] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443056.069255950] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443056.142470545] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443056.147492185] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443056.175731676] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443056.192979885] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443056.277181559] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443056.282982326] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443056.320495888] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443056.393129852] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443056.410281120] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443056.473399589] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443056.490410012] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443056.537477069] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443056.571855154] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443056.717577768] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443056.848783823] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443056.855085086] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443056.874083166] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443056.878663947] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443056.901672041] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443056.937305188] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443057.112333109] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443057.122837756] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443057.160531860] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443057.201380571] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443057.277401376] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443057.280651205] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443057.296979567] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443057.475031355] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443057.499313343] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443057.515963944] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443057.532531493] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443057.553636504] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443057.566270649] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443057.650514332] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443057.715346914] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443057.829088887] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443057.877852427] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443057.891375969] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443057.911459278] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443057.951186948] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443057.976724202] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443058.041351715] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443058.090753738] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443058.139850311] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443058.191400312] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443058.238415913] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443058.255526549] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443058.346558693] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443058.389196586] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443058.437925680] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443058.470941240] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443058.574019986] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443058.598803183] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443058.642451822] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443058.666324396] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443058.740026118] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443058.938304308] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443058.942708631] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443058.960057294] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443058.964359640] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443058.978183238] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443059.043578285] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443059.064749427] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443059.139917471] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443059.242999215] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443059.258327998] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443059.295717068] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443059.337541336] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443059.361961915] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443059.435842600] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443059.450974335] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443059.546536477] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443059.679695517] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443059.796872520] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443059.864855100] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443059.871870209] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443059.895027782] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443059.900349472] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443059.921613435] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443059.943006235] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443059.968496293] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443060.059037073] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443060.120744883] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443060.136234166] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443060.154972490] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443060.251467678] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443060.272496530] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443060.347832254] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443060.363378209] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443060.441164701] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443060.476814556] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443060.614609387] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443060.729807648] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443060.741382425] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443060.776676952] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443060.789732043] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443060.805494710] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443060.849633274] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443060.960705141] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443060.971082938] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443060.996415605] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443061.046121138] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443061.067324925] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443061.169858950] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443061.201500437] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443061.239998214] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443061.255129338] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443061.380769707] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443061.404265428] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443061.505354504] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443061.565249103] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443061.569085509] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443061.593544150] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443061.642598670] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443061.663925168] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443061.750685672] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443061.774245297] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443061.861552246] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443061.881943855] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443061.953882753] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443061.970749490] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443062.046702151] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443062.060757996] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443062.135597185] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443062.159859313] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443062.255764380] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443062.356556524] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443062.388503022] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443062.463334852] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443062.491749447] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443062.700763704] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443062.704823803] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443062.719602536] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443062.726061254] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443062.749280024] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443062.752992873] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443062.775308729] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443062.876734907] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443063.005245622] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443063.018553028] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443063.099336532] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443063.105239508] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443063.128133210] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443063.211366597] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443063.231953100] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443063.345237437] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443063.369576307] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443063.372684543] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443063.423697193] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443063.464380280] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443063.502973601] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443063.536282213] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443063.564738989] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443063.679633259] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443063.753684408] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443063.757920060] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443063.794744375] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443063.841294590] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443063.855679977] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443063.963204860] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443064.016484176] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443064.047845005] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443064.229796634] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443064.271661918] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443064.358291773] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443064.375647829] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443064.471141447] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443064.489615050] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443064.538866474] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443064.543783866] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443064.557404351] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443064.573358458] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443064.628274297] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443064.656503322] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443064.732684465] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443064.743935405] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443065.043608483] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443065.171482672] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443065.185654005] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443065.189572575] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443065.204543449] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443065.208215265] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443065.221111819] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443065.224278384] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443065.236724851] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443065.304000160] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443065.323549839] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443065.351784323] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443065.398212773] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443065.432110614] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443065.460457076] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443065.563061571] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443065.634235108] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443065.761417071] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443065.809768158] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443065.826174174] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443065.856660408] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443065.862686070] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443065.881334209] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443065.964290743] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443065.988629772] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443066.094633260] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443066.184392321] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443066.199155951] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443066.209895770] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443066.480165225] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443066.560094595] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443066.569218444] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443066.592279461] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443066.629364421] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443066.778242787] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443066.843254298] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443067.014694246] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443067.045026623] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443067.087427269] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443067.093271983] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443067.120743654] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443067.152132932] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443067.192232829] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443067.197337795] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443067.212677458] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443067.217253195] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443067.249494105] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443067.278656773] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443067.321676414] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443067.329539460] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443067.380475692] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443067.391888437] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443067.424952936] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443067.447381719] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443067.487853651] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443067.566285628] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443067.649850720] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443067.658785777] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443067.690082169] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443067.790503753] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443067.822231568] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443067.835786511] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443067.879605581] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443068.049631896] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443068.321140272] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443068.362914949] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443068.524548743] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443068.538795671] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443068.591798715] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443068.606327581] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443068.645834747] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443068.649414170] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443068.670153629] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443068.673598372] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443068.753610905] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443068.759715602] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443068.775817100] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443068.780434842] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443068.798799221] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443068.802042459] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443068.815014292] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443068.881474594] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443068.904897736] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443068.956038602] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443069.067388568] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443069.178504476] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443069.245673469] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443069.250542236] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443069.268007225] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443069.417410644] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443069.456206050] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443069.459256694] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443069.470940973] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443069.566470893] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443069.584253114] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443069.642983363] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443069.678130875] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443069.742596902] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443069.792201825] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443069.837875172] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443069.850552414] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443069.957973723] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443069.982532397] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443070.066014387] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443070.089722513] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443070.139575826] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443070.175916695] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443070.284019494] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443070.397679462] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443070.435564583] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443070.631989363] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443070.635334084] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443070.647853194] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443070.650625788] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443070.670338153] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443070.677520431] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443070.701089111] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443070.750871074] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443070.802096388] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443070.841664715] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443070.856619830] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443070.952416331] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443071.062853372] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443071.069021585] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443071.101815473] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443071.137583025] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443071.157960848] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443071.233852193] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443071.278969297] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443071.350281626] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443071.391305816] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443071.446258224] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443071.529670020] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443071.538735859] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443071.570965892] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443071.646939495] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443071.674366085] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443071.743547844] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443071.780337517] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443071.850399835] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443071.972416016] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443072.010408978] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443072.119595050] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443072.250246284] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443072.297883461] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443072.312244429] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443072.378324866] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443072.396639307] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443072.451818846] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443072.459678558] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443072.478220907] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443072.481681386] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443072.498921870] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443072.536494505] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443072.558558436] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443072.651023246] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443072.681520817] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443072.737118303] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443072.767831619] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443072.881132072] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443072.897703636] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443072.938536663] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443072.964389273] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443073.041171795] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443073.089705598] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443073.150863074] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443073.181338793] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443073.294030125] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443073.314282186] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443073.333561586] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443073.365677861] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443073.459586954] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443073.482498840] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443073.546598438] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443073.582684515] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443073.648456639] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443073.681593768] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443073.738286248] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443073.807455766] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443073.834846473] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443073.901772001] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443073.933569470] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443073.951571149] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443074.041035043] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443074.097528271] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443074.136871326] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443074.185705901] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443074.290985145] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443074.349752258] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443074.370383740] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443074.393659590] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443074.462614569] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443074.481135411] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443074.550813556] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443074.587668415] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443074.639825551] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443074.706105456] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443074.740499878] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443074.756822517] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443074.833929155] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443074.857615160] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443074.947511500] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443074.968334017] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443075.067042047] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443075.083814847] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443075.158161882] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443075.180184848] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443075.256645462] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443075.288519653] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443075.359456575] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443075.423599138] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443075.450954254] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443075.516513471] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443075.554923899] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443075.580512826] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443075.647373284] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443075.665028570] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443075.738829981] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443075.770337316] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443075.850262379] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443075.872255327] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443075.969489900] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443075.988737695] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443076.040922363] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443076.114545024] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443076.135252285] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443076.274009511] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443076.303591330] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443076.356365283] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443076.401740451] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443076.466416224] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443076.472557528] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443076.490484992] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443076.534510727] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443076.651116634] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443076.657420294] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443076.801812313] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443076.808685571] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443076.846142501] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443076.849760502] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443076.863831008] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443076.940802417] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443076.956860534] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443077.040852573] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443077.072453449] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443077.145486164] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443077.390597122] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443077.397156123] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443077.411920843] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443077.416143112] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443077.459491895] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443077.496120345] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443077.514074249] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443077.548432980] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443077.587452049] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443077.637189491] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443077.726107514] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443077.750557628] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443077.893769286] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443077.898573408] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443077.913187007] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443077.935001596] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443077.959773561] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443078.049521038] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443078.071740411] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443078.136509275] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443078.159529843] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443078.326020559] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443078.373859062] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443078.383817766] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443078.558963326] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443078.567053611] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443078.587315136] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443078.611352101] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443078.735024758] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443078.743971214] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443078.758747940] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443078.762807333] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443078.776969776] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443078.881630889] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443078.895647629] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443078.935965436] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443078.951436078] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443079.053484450] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443079.148277521] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443079.155523739] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443079.236795726] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443079.300183663] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443079.327221508] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443079.339826804] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443079.558781264] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443079.564570892] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443079.580516285] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443079.590243109] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443079.602386665] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443079.762934700] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443080.255866840] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443080.258825727] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443080.276609449] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443080.287945399] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443080.464609606] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443080.470628216] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443080.491417680] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443080.495078453] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443080.544966186] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443080.547977834] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443080.560788423] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443080.564105506] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443080.582565259] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443080.586972826] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443080.605463899] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443080.608076289] [pose_annotation_label_node]: Base_link is at (x=0.000, y=0.000) in 'world' frame.
+[INFO] [1758443080.620187465] [pose_annotation_label_node]: Published 14 poses and 25 markers.
+[INFO] [1758443080.623253038] [pose_annotation_la

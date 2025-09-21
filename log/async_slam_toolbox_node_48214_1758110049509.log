@@ -1,0 +1,11 @@
+[INFO] [1758110053.305654877] [slam_toolbox]: Node using stack size 40000000
+[INFO] [1758110069.224650990] [slam_toolbox]: Configuring
+[INFO] [1758110070.872873453] [slam_toolbox]: Using solver plugin solver_plugins::CeresSolver
+[INFO] [1758110071.164866830] [slam_toolbox]: CeresSolver: Using SCHUR_JACOBI preconditioner.
+[INFO] [1758110078.450557712] [slam_toolbox]: Activating
+[INFO] [1758110094.331743008] [slam_toolbox]: Message Filter dropping message: frame 'base_scan' at time 0.002 for reason 'discarding message because the queue is full'
+[INFO] [1758110094.332243155] [slam_toolbox]: Message Filter dropping message: frame 'base_scan' at time 0.002 for reason 'discarding message because the queue is full'
+[INFO] [1758110094.332474422] [slam_toolbox]: Message Filter dropping message: frame 'base_scan' at time 0.002 for reason 'discarding message because the queue is full'
+[INFO] [1758110101.906984619] [slam_toolbox]: Message Filter dropping message: frame 'base_scan' at time 0.002 for reason 'discarding message because the queue is full'
+[WARN] [1758110101.926099633] [slam_toolbox]: maximum laser range setting (20.0 m) exceeds the capabilities of the used Lidar (3.5 m)
+[INFO] [1758110373.966822750] [rclcpp]: signal_handler(signum=2)

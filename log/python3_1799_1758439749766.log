@@ -1,0 +1,126 @@
+[INFO] [1758439756.561525592] [position_aggregator_node]: Subscribing to /model/gate1/odometry
+[INFO] [1758439756.655094724] [position_aggregator_node]: Subscribing to /model/gate2/odometry
+[INFO] [1758439756.730794572] [position_aggregator_node]: Subscribing to /model/gate3/odometry
+[INFO] [1758439756.790326527] [position_aggregator_node]: Subscribing to /model/gate4/odometry
+[INFO] [1758439756.856374484] [position_aggregator_node]: Subscribing to /model/gate5/odometry
+[INFO] [1758439756.883656241] [position_aggregator_node]: Subscribing to /model/gate6/odometry
+[INFO] [1758439756.939518038] [position_aggregator_node]: Subscribing to /model/gate7/odometry
+[INFO] [1758439757.016141093] [position_aggregator_node]: Subscribing to /model/gate8/odometry
+[INFO] [1758439757.063597275] [position_aggregator_node]: Subscribing to /model/gate9/odometry
+[INFO] [1758439757.084980272] [position_aggregator_node]: Subscribing to /model/gate10/odometry
+[INFO] [1758439757.258149344] [position_aggregator_node]: Subscribing to /model/burger/odometry
+[INFO] [1758439757.418613907] [position_aggregator_node]: Subscribing to /model/robot_2/odometry
+[INFO] [1758439757.655236154] [position_aggregator_node]: Subscribing to /model/robot_3/odometry
+[INFO] [1758439757.877040850] [position_aggregator_node]: Subscribing to /model/robot_4/odometry
+[INFO] [1758439758.194499356] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439758.235537199] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439758.387984302] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439758.441230591] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439758.567275067] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439758.646194401] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439758.746469934] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439758.908181599] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439759.136167428] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439759.151187448] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439759.245099988] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439759.336887412] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439759.462720688] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439759.542507515] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439759.643556784] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439759.737753511] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439759.855872442] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439759.943225313] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439760.035320736] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439760.157611067] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439760.236481002] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439760.353787311] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439760.469290644] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439760.567362409] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439760.634160973] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439760.733640700] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439760.833999313] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439760.937597910] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439761.039427277] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439761.154370677] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439761.233307006] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439761.333761824] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439761.434095761] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439761.533975711] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439761.646910477] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439761.740082248] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439761.834864843] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439762.001315969] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439762.250278988] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439762.268148182] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439762.375739883] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439762.497914582] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439762.556203430] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439762.640448189] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439762.742354811] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439762.833513400] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439762.933775619] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439763.033308783] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439763.133114090] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439763.233422994] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439763.334676523] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439763.436209150] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439763.539349237] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439763.637383796] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439763.742705693] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439763.837738147] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439763.933336549] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439764.036287626] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439764.137740425] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439764.235909660] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439764.334735642] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439764.433182148] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439764.533022858] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439764.633675022] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439764.748381581] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439764.852824367] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439764.937210079] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439765.044113924] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439765.143346759] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439765.236556467] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439765.334692541] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439765.433183167] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439765.534495355] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439765.633736466] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439765.734397933] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439765.835737610] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439765.944418373] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439766.046339401] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439766.133905046] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439766.235841021] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439766.336918094] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439766.433560331] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439766.533712579] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439766.634344707] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439766.733465251] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439766.834917817] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439766.935273379] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439767.033837654] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439767.133853847] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439767.233988555] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439767.333846217] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439767.433600922] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439767.572668952] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439767.667777010] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439767.735120775] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439767.857173125] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439767.933994032] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439768.035002396] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439768.151158863] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439768.233522743] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439768.333770185] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439768.433265530] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439768.533344203] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439768.636023367] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439768.755071812] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439768.915708681] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439768.941387590] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439769.050426084] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439769.133329423] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439769.259963850] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439769.378011059] [position_aggregator_node]: Publishing 14 aggregated positions.
+[INFO] [1758439769.434390531] [position_aggregator_node]: Publishing 14 aggregated positions.

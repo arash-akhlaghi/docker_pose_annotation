@@ -1,0 +1,42 @@
+[INFO] [1758441638.716767764] [collision_monitor]: 
+	collision_monitor lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1758441650.857930477] [collision_monitor]: Configuring
+[INFO] [1758441650.916663200] [collision_monitor]: [scan]: Creating Scan
+[INFO] [1758441650.929204151] [collision_monitor]: [PolygonStop]: Creating Polygon
+[INFO] [1758441650.929289197] [collision_monitor]: [PolygonStop]: Creating Circle
+[INFO] [1758441651.003283875] [collision_monitor]: [PolygonSlow]: Creating Polygon
+[INFO] [1758441651.039834085] [collision_monitor]: [FootprintApproach]: Creating Polygon
+[INFO] [1758441651.052844061] [collision_monitor]: [FootprintApproach]: Polygon points are not defined. Using dynamic subscription instead.
+[INFO] [1758441651.080765379] [collision_monitor]: [FootprintApproach]: Making footprint subscriber on /local_costmap/published_footprint topic
+[INFO] [1758441666.728448817] [collision_monitor]: Activating
+[INFO] [1758441666.728715449] [collision_monitor]: Creating bond (collision_monitor) to lifecycle manager.
+[INFO] [1758441956.954865574] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441956.968179360] [collision_monitor]: Running Nav2 LifecycleNode rcl preshutdown (collision_monitor)
+[INFO] [1758441956.968393028] [collision_monitor]: Deactivating
+[INFO] [1758441956.974709082] [collision_monitor]: Destroying bond (collision_monitor) to lifecycle manager.
+[INFO] [1758441956.973191610] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441957.013892257] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441957.186897884] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441957.190479413] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441957.359389797] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441957.464315106] [collision_monitor]: Cleaning up
+[INFO] [1758441957.518546605] [collision_monitor]: [PolygonStop]: Destroying Circle
+[INFO] [1758441957.617393408] [collision_monitor]: [PolygonStop]: Destroying Polygon
+[INFO] [1758441957.617908662] [collision_monitor]: [PolygonSlow]: Destroying Polygon
+[INFO] [1758441957.617959018] [collision_monitor]: [FootprintApproach]: Destroying Polygon
+[INFO] [1758441957.676935682] [collision_monitor]: [scan]: Destroying Scan
+[INFO] [1758441957.787142775] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441957.873185359] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441958.026464381] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441958.217750647] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441958.410663983] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441958.741152424] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441959.067212696] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441959.200758883] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441959.324442699] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441959.643581119] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441959.939997966] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441960.132277271] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758441960.470940328] [collision_monitor]: Destroying bond (collision_monitor) to lifecycle manager.

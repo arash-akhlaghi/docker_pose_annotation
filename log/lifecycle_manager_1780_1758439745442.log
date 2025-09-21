@@ -1,0 +1,8 @@
+[INFO] [1758439749.984730076] [lifecycle_manager_navigation]: Creating
+[INFO] [1758439750.480577453] [lifecycle_manager_navigation]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[INFO] [1758439755.272950772] [lifecycle_manager_navigation]: Waiting for service planner_server/get_state...
+[INFO] [1758439758.564897409] [lifecycle_manager_navigation]: [34m[1mStarting managed nodes bringup...[0m[0m
+[INFO] [1758439758.565127810] [lifecycle_manager_navigation]: [34m[1mConfiguring controller_server[0m[0m
+[INFO] [1758439771.761144015] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758439771.761541182] [lifecycle_manager_navigation]: Running Nav2 LifecycleManager rcl preshutdown (lifecycle_manager_navigation)
+[INFO] [1758439773.751449536] [rclcpp]: signal_handler(signum=15)

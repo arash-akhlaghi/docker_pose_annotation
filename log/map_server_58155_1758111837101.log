@@ -1,0 +1,21 @@
+[INFO] [1758111883.104971110] [static_map_server]: 
+	static_map_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1758111883.107640335] [static_map_server]: Creating
+[INFO] [1758111897.331734998] [static_map_server]: Configuring
+[INFO] [1758111897.331867979] [map_io]: Loading yaml file: /dev_final/install/pose_annotation/share/pose_annotation/maps/mappp.yaml
+[INFO] [1758111897.357226697] [map_io]: resolution: 0.05
+[INFO] [1758111897.357268676] [map_io]: origin[0]: -9.6
+[INFO] [1758111897.357279397] [map_io]: origin[1]: -11.8
+[INFO] [1758111897.357288161] [map_io]: origin[2]: 0
+[INFO] [1758111897.357296830] [map_io]: free_thresh: 0.196
+[INFO] [1758111897.357305424] [map_io]: occupied_thresh: 0.65
+[INFO] [1758111897.357316148] [map_io]: mode: trinary
+[INFO] [1758111897.357325720] [map_io]: negate: 0
+[INFO] [1758111897.449176501] [map_io]: Loading image_file: /home/neo/ros2_ws/src/pose_annotation/maps/mappp.pgm
+[ERROR] [1758111897.472975242] [map_io]: Failed to load image file /home/neo/ros2_ws/src/pose_annotation/maps/mappp.pgm for reason: Magick: Unable to open file (/home/neo/ros2_ws/src/pose_annotation/maps/mappp.pgm) reported by magick/blob.c:3118 (OpenBlob)
+[ERROR] [1758111897.473166044] [static_map_server]: Caught exception in callback for transition 10
+[ERROR] [1758111897.473223268] [static_map_server]: Original error: Failed to load map yaml file: /dev_final/install/pose_annotation/share/pose_annotation/maps/mappp.yaml
+[WARN] [1758111897.473282033] [static_map_server]: Error occurred while doing error handling.
+[FATAL] [1758111897.473304594] [static_map_server]: Lifecycle node static_map_server does not have error state implemented

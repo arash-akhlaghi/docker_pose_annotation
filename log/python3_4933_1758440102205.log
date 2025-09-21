@@ -1,0 +1,8 @@
+[INFO] [1758440105.460564836] [polygon_to_occupancy_grid]: Polygon → OccupancyGrid converter started.
+[WARN] [1758440263.868346591] [polygon_to_occupancy_grid]: Polygon has <3 points, skipping.
+[WARN] [1758440265.550393155] [polygon_to_occupancy_grid]: Polygon has <3 points, skipping.
+[INFO] [1758440267.602491369] [polygon_to_occupancy_grid]: Published OccupancyGrid 141x143 at origin (-2.58, -3.00)
+[INFO] [1758440272.244002095] [polygon_to_occupancy_grid]: Published OccupancyGrid 205x184 at origin (-5.80, -5.07)
+[INFO] [1758440275.012471199] [polygon_to_occupancy_grid]: Published OccupancyGrid 223x184 at origin (-5.80, -5.07)
+[INFO] [1758440277.050439721] [polygon_to_occupancy_grid]: Published OccupancyGrid 223x184 at origin (-5.80, -5.07)
+[INFO] [1758440278.803485589] [polygon_to_occupancy_grid]: Published OccupancyGrid 223x184 at origin (-5.80, -5.07)

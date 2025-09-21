@@ -1,0 +1,183 @@
+1758439740.8210208 [INFO] [launch]: All log files can be found below /home/ubuntu/.ros/log/2025-09-21-07-29-00-815841-neo-1694
+1758439740.8214753 [INFO] [launch]: Default logging verbosity is set to INFO
+1758439743.8129456 [INFO] [launch.user]: [WARN] nav2_custom_params.yaml not found in /dev_final/install/pose_annotation/share/pose_annotation/params; using default nav2 params at /opt/ros/jazzy/share/nav2_bringup/params/nav2_params.yaml.
+1758439744.5428178 [INFO] [gazebo-1]: process started with pid [1761]
+1758439744.5601249 [INFO] [gazebo-2]: process started with pid [1762]
+1758439744.5605855 [INFO] [create-3]: process started with pid [1764]
+1758439744.5607631 [INFO] [parameter_bridge-4]: process started with pid [1766]
+1758439744.5609205 [INFO] [robot_state_publisher-5]: process started with pid [1767]
+1758439744.5714102 [INFO] [async_slam_toolbox_node-6]: process started with pid [1768]
+1758439744.5747533 [INFO] [controller_server-7]: process started with pid [1769]
+1758439744.6066318 [INFO] [smoother_server-8]: process started with pid [1770]
+1758439744.6069074 [INFO] [planner_server-9]: process started with pid [1771]
+1758439744.6070974 [INFO] [behavior_server-10]: process started with pid [1772]
+1758439744.6072516 [INFO] [bt_navigator-11]: process started with pid [1773]
+1758439744.6106188 [INFO] [waypoint_follower-12]: process started with pid [1774]
+1758439744.6206849 [INFO] [velocity_smoother-13]: process started with pid [1775]
+1758439744.6325243 [INFO] [collision_monitor-14]: process started with pid [1776]
+1758439744.6329539 [INFO] [opennav_docking-15]: process started with pid [1777]
+1758439744.6331360 [INFO] [lifecycle_manager-16]: process started with pid [1780]
+1758439744.6354606 [INFO] [foxglove_bridge-17]: process started with pid [1781]
+1758439744.6454568 [INFO] [parameter_bridge-18]: process started with pid [1782]
+1758439744.6515214 [INFO] [parameter_bridge-19]: process started with pid [1783]
+1758439744.6653798 [INFO] [parameter_bridge-20]: process started with pid [1786]
+1758439744.6659448 [INFO] [parameter_bridge-21]: process started with pid [1787]
+1758439744.6671221 [INFO] [parameter_bridge-22]: process started with pid [1788]
+1758439744.6752231 [INFO] [parameter_bridge-23]: process started with pid [1789]
+1758439744.6928322 [INFO] [parameter_bridge-24]: process started with pid [1790]
+1758439744.6933610 [INFO] [parameter_bridge-25]: process started with pid [1791]
+1758439744.6935606 [INFO] [parameter_bridge-26]: process started with pid [1792]
+1758439744.7019181 [INFO] [parameter_bridge-27]: process started with pid [1793]
+1758439744.7349644 [INFO] [parameter_bridge-28]: process started with pid [1794]
+1758439744.7354026 [INFO] [parameter_bridge-29]: process started with pid [1795]
+1758439744.7356203 [INFO] [parameter_bridge-30]: process started with pid [1796]
+1758439744.7357931 [INFO] [parameter_bridge-31]: process started with pid [1797]
+1758439744.7359419 [INFO] [position-32]: process started with pid [1799]
+1758439744.8425617 [INFO] [label-33]: process started with pid [1847]
+1758439744.8496194 [INFO] [lidar_3d-34]: process started with pid [1849]
+1758439744.8642690 [INFO] [polygon-35]: process started with pid [1850]
+1758439745.3765450 [INFO] [polygon_to_occupancy_grid-36]: process started with pid [1876]
+1758439745.3768923 [INFO] [filter_info_publisher-37]: process started with pid [1891]
+1758439745.3770638 [INFO] [map_server-38]: process started with pid [1892]
+1758439745.3772171 [INFO] [lifecycle_manager-39]: process started with pid [1895]
+1758439749.0943828 [foxglove_bridge-17] [INFO] [1758439749.054609972] [foxglove_bridge]: Load Library: /opt/ros/jazzy/lib/libfoxglove_bridge_component.so
+1758439749.1196604 [foxglove_bridge-17] [INFO] [1758439749.094099239] [foxglove_bridge]: Found class: rclcpp_components::NodeFactoryTemplate<foxglove_bridge::FoxgloveBridge>
+1758439749.1447146 [foxglove_bridge-17] [INFO] [1758439749.094181960] [foxglove_bridge]: Instantiate class: rclcpp_components::NodeFactoryTemplate<foxglove_bridge::FoxgloveBridge>
+1758439749.1449089 [foxglove_bridge-17] [WARN] [1758439749.094487637] [rcl.logging_rosout]: Publisher already registered for node name: 'foxglove_bridge'. If this is due to multiple nodes with the same name then all logs for the logger named 'foxglove_bridge' will go out over the existing publisher. As soon as any node with that name is destructed it will unregister the publisher, preventing any further logs for that name from being published on the rosout topic.
+1758439750.1318257 [foxglove_bridge-17] [INFO] [1758439750.037034339] [foxglove_bridge]: Starting foxglove_bridge (jazzy, 0.8.5@) with WebSocket++/0.8.2
+1758439750.1651435 [foxglove_bridge-17] [INFO] [1758439750.066005060] [foxglove_bridge]: [WS] Server running without TLS
+1758439750.1776295 [foxglove_bridge-17] [INFO] [1758439750.092224241] [foxglove_bridge]: [WS] WebSocket server listening at ws://0.0.0.0:8765
+1758439750.2058053 [foxglove_bridge-17] [INFO] [1758439750.094106333] [foxglove_bridge]: [WS] WebSocket server run loop started
+1758439757.4895294 [INFO] [launch.user]: [LifecycleLaunch] Slamtoolbox node is activating.
+1758439767.5893323 [ERROR] [gazebo-2]: process has died [pid 1762, exit code 134, cmd 'ruby /opt/ros/jazzy/opt/gz_tools_vendor/bin/gz sim -g -v2  --force-version 8'].
+1758439767.5931208 [INFO] [launch]: process[gazebo-2] was required: shutting down launched system
+1758439768.6182268 [INFO] [lifecycle_manager-39]: sending signal 'SIGINT' to process[lifecycle_manager-39]
+1758439768.6608732 [INFO] [create-3]: process has finished cleanly [pid 1764]
+1758439768.6635385 [INFO] [map_server-38]: sending signal 'SIGINT' to process[map_server-38]
+1758439768.7245858 [INFO] [filter_info_publisher-37]: sending signal 'SIGINT' to process[filter_info_publisher-37]
+1758439768.7834349 [INFO] [polygon_to_occupancy_grid-36]: sending signal 'SIGINT' to process[polygon_to_occupancy_grid-36]
+1758439768.8401084 [INFO] [polygon-35]: sending signal 'SIGINT' to process[polygon-35]
+1758439768.9094367 [INFO] [lidar_3d-34]: sending signal 'SIGINT' to process[lidar_3d-34]
+1758439768.9531088 [INFO] [label-33]: sending signal 'SIGINT' to process[label-33]
+1758439769.4522510 [INFO] [position-32]: sending signal 'SIGINT' to process[position-32]
+1758439769.5440092 [INFO] [parameter_bridge-31]: sending signal 'SIGINT' to process[parameter_bridge-31]
+1758439769.9955630 [INFO] [parameter_bridge-30]: sending signal 'SIGINT' to process[parameter_bridge-30]
+1758439770.3582842 [INFO] [lifecycle_manager-39]: process has finished cleanly [pid 1895]
+1758439770.3595686 [INFO] [map_server-38]: process has finished cleanly [pid 1892]
+1758439770.3823724 [INFO] [parameter_bridge-29]: sending signal 'SIGINT' to process[parameter_bridge-29]
+1758439770.4294360 [ERROR] [polygon_to_occupancy_grid-36]: process has died [pid 1876, exit code -2, cmd '/dev_final/install/pose_annotation/lib/pose_annotation/polygon_to_occupancy_grid --ros-args -r __node:=polygon_to_occupancy_grid'].
+1758439770.4300876 [ERROR] [filter_info_publisher-37]: process has died [pid 1891, exit code -2, cmd '/dev_final/install/pose_annotation/lib/pose_annotation/filter_info_publisher --ros-args -r __node:=filter_info_publisher'].
+1758439770.4305441 [INFO] [parameter_bridge-31]: process has finished cleanly [pid 1797]
+1758439770.4475486 [INFO] [parameter_bridge-28]: sending signal 'SIGINT' to process[parameter_bridge-28]
+1758439770.4862008 [INFO] [parameter_bridge-27]: sending signal 'SIGINT' to process[parameter_bridge-27]
+1758439770.7322149 [INFO] [parameter_bridge-26]: sending signal 'SIGINT' to process[parameter_bridge-26]
+1758439770.9213023 [INFO] [parameter_bridge-25]: sending signal 'SIGINT' to process[parameter_bridge-25]
+1758439771.0035851 [INFO] [parameter_bridge-30]: process has finished cleanly [pid 1796]
+1758439771.0963604 [INFO] [parameter_bridge-24]: sending signal 'SIGINT' to process[parameter_bridge-24]
+1758439771.1468489 [ERROR] [lidar_3d-34]: process has died [pid 1849, exit code 1, cmd '/dev_final/install/pose_annotation/lib/pose_annotation/lidar_3d --ros-args -r __node:=lidar_3d_node'].
+1758439771.2059066 [INFO] [parameter_bridge-23]: sending signal 'SIGINT' to process[parameter_bridge-23]
+1758439771.3954458 [INFO] [parameter_bridge-29]: process has finished cleanly [pid 1795]
+1758439771.4257019 [INFO] [parameter_bridge-22]: sending signal 'SIGINT' to process[parameter_bridge-22]
+1758439771.4500642 [ERROR] [polygon-35]: process has died [pid 1850, exit code -2, cmd '/dev_final/install/pose_annotation/lib/pose_annotation/polygon --ros-args -r __node:=polygon_node'].
+1758439771.4509990 [INFO] [parameter_bridge-28]: process has finished cleanly [pid 1794]
+1758439771.5075428 [INFO] [parameter_bridge-21]: sending signal 'SIGINT' to process[parameter_bridge-21]
+1758439771.5863140 [INFO] [parameter_bridge-27]: process has finished cleanly [pid 1793]
+1758439771.5885227 [INFO] [parameter_bridge-26]: process has finished cleanly [pid 1792]
+1758439771.5894978 [ERROR] [position-32]: process has died [pid 1799, exit code -2, cmd '/dev_final/install/pose_annotation/lib/pose_annotation/position --ros-args -r __node:=position_aggregator_node'].
+1758439771.6147239 [INFO] [parameter_bridge-20]: sending signal 'SIGINT' to process[parameter_bridge-20]
+1758439771.6431537 [INFO] [parameter_bridge-19]: sending signal 'SIGINT' to process[parameter_bridge-19]
+1758439771.6924615 [INFO] [parameter_bridge-18]: sending signal 'SIGINT' to process[parameter_bridge-18]
+1758439771.7224171 [INFO] [foxglove_bridge-17]: sending signal 'SIGINT' to process[foxglove_bridge-17]
+1758439771.7598953 [INFO] [lifecycle_manager-16]: sending signal 'SIGINT' to process[lifecycle_manager-16]
+1758439771.7888963 [INFO] [opennav_docking-15]: sending signal 'SIGINT' to process[opennav_docking-15]
+1758439771.8172400 [INFO] [collision_monitor-14]: sending signal 'SIGINT' to process[collision_monitor-14]
+1758439771.9556460 [INFO] [velocity_smoother-13]: sending signal 'SIGINT' to process[velocity_smoother-13]
+1758439772.0175414 [INFO] [parameter_bridge-25]: process has finished cleanly [pid 1791]
+1758439772.0227060 [INFO] [parameter_bridge-23]: process has finished cleanly [pid 1789]
+1758439772.0717685 [INFO] [waypoint_follower-12]: sending signal 'SIGINT' to process[waypoint_follower-12]
+1758439772.1070352 [INFO] [bt_navigator-11]: sending signal 'SIGINT' to process[bt_navigator-11]
+1758439772.1920288 [INFO] [parameter_bridge-24]: process has finished cleanly [pid 1790]
+1758439772.2452338 [INFO] [behavior_server-10]: sending signal 'SIGINT' to process[behavior_server-10]
+1758439772.2691641 [ERROR] [label-33]: process has died [pid 1847, exit code -2, cmd '/dev_final/install/pose_annotation/lib/pose_annotation/label --ros-args -r __node:=pose_annotation_label_node'].
+1758439772.3176103 [INFO] [planner_server-9]: sending signal 'SIGINT' to process[planner_server-9]
+1758439772.3924813 [INFO] [smoother_server-8]: sending signal 'SIGINT' to process[smoother_server-8]
+1758439772.4261832 [INFO] [controller_server-7]: sending signal 'SIGINT' to process[controller_server-7]
+1758439772.4316845 [INFO] [parameter_bridge-19]: process has finished cleanly [pid 1783]
+1758439772.4323468 [INFO] [parameter_bridge-20]: process has finished cleanly [pid 1786]
+1758439772.5258780 [INFO] [async_slam_toolbox_node-6]: sending signal 'SIGINT' to process[async_slam_toolbox_node-6]
+1758439772.7106557 [INFO] [robot_state_publisher-5]: sending signal 'SIGINT' to process[robot_state_publisher-5]
+1758439772.7157731 [INFO] [parameter_bridge-21]: process has finished cleanly [pid 1787]
+1758439772.7164493 [INFO] [parameter_bridge-22]: process has finished cleanly [pid 1788]
+1758439772.8443947 [INFO] [parameter_bridge-4]: sending signal 'SIGINT' to process[parameter_bridge-4]
+1758439772.8476834 [INFO] [parameter_bridge-18]: process has finished cleanly [pid 1782]
+1758439773.0929799 [INFO] [gazebo-1]: sending signal 'SIGINT' to process[gazebo-1]
+1758439773.2602425 [foxglove_bridge-17] [INFO] [1758439769.261553036] [foxglove_bridge]: Removed channel 21 for topic "/static_map_server/transition_event" (lifecycle_msgs/msg/TransitionEvent)
+1758439773.2606943 [foxglove_bridge-17] [INFO] [1758439769.261694947] [foxglove_bridge]: Removed channel 50 for topic "/merged_cloud" (sensor_msgs/msg/PointCloud2)
+1758439773.2608454 [foxglove_bridge-17] [INFO] [1758439769.261716890] [foxglove_bridge]: Removed channel 52 for topic "/vertical_scan/points" (sensor_msgs/msg/PointCloud2)
+1758439773.2726567 [foxglove_bridge-17] [INFO] [1758439769.803276352] [foxglove_bridge]: Removed channel 67 for topic "/keepout_polygon" (nav_msgs/msg/OccupancyGrid)
+1758439773.2730222 [foxglove_bridge-17] [INFO] [1758439769.803423201] [foxglove_bridge]: Removed channel 51 for topic "/costmap_filter_info" (nav2_msgs/msg/CostmapFilterInfo)
+1758439773.2825570 [foxglove_bridge-17] [INFO] [1758439770.333314834] [foxglove_bridge]: Removed channel 27 for topic "/model/gate10/odometry" (nav_msgs/msg/Odometry)
+1758439773.2830949 [foxglove_bridge-17] [INFO] [1758439770.333413189] [foxglove_bridge]: Removed channel 4 for topic "/model/gate9/odometry" (nav_msgs/msg/Odometry)
+1758439773.2832258 [foxglove_bridge-17] [INFO] [1758439770.333442480] [foxglove_bridge]: Removed channel 46 for topic "/polygon_drawer" (geometry_msgs/msg/PolygonStamped)
+1758439773.2833412 [foxglove_bridge-17] [INFO] [1758439770.333459766] [foxglove_bridge]: Removed channel 49 for topic "/clicked_point" (geometry_msgs/msg/PointStamped)
+1758439773.3009539 [foxglove_bridge-17] [INFO] [1758439770.896641623] [foxglove_bridge]: Removed channel 25 for topic "/model/gate7/odometry" (nav_msgs/msg/Odometry)
+1758439773.3085728 [foxglove_bridge-17] [INFO] [1758439770.896825686] [foxglove_bridge]: Removed channel 16 for topic "/model/gate6/odometry" (nav_msgs/msg/Odometry)
+1758439773.3087051 [foxglove_bridge-17] [INFO] [1758439770.896860896] [foxglove_bridge]: Removed channel 10 for topic "/model/gate8/odometry" (nav_msgs/msg/Odometry)
+1758439773.4045005 [INFO] [opennav_docking-15]: process has finished cleanly [pid 1777]
+1758439773.4056904 [INFO] [parameter_bridge-4]: process has finished cleanly [pid 1766]
+1758439773.4718304 [INFO] [velocity_smoother-13]: process has finished cleanly [pid 1775]
+1758439773.4947765 [foxglove_bridge-17] [INFO] [1758439771.490668115] [foxglove_bridge]: Removed channel 63 for topic "/visualization_markers" (visualization_msgs/msg/MarkerArray)
+1758439773.4951122 [foxglove_bridge-17] [INFO] [1758439771.490816291] [foxglove_bridge]: Removed channel 29 for topic "/model/gate5/odometry" (nav_msgs/msg/Odometry)
+1758439773.4952238 [foxglove_bridge-17] [INFO] [1758439771.490837600] [foxglove_bridge]: Removed channel 28 for topic "/world_positions" (std_msgs/msg/Float64MultiArray)
+1758439773.4953272 [foxglove_bridge-17] [INFO] [1758439771.490860670] [foxglove_bridge]: Removed channel 17 for topic "/model/gate2/odometry" (nav_msgs/msg/Odometry)
+1758439773.4954278 [foxglove_bridge-17] [INFO] [1758439771.490882377] [foxglove_bridge]: Removed channel 5 for topic "/model/gate4/odometry" (nav_msgs/msg/Odometry)
+1758439773.4955263 [foxglove_bridge-17] [INFO] [1758439771.490904204] [foxglove_bridge]: Removed channel 31 for topic "/model/gate3/odometry" (nav_msgs/msg/Odometry)
+1758439773.4956231 [foxglove_bridge-17] [INFO] [1758439771.490932907] [foxglove_bridge]: Removed channel 53 for topic "/map_frame_poses" (geometry_msgs/msg/PoseArray)
+1758439773.5064387 [INFO] [collision_monitor-14]: process has finished cleanly [pid 1776]
+1758439773.5133607 [foxglove_bridge-17] [INFO] [1758439771.724254035] [rclcpp]: signal_handler(signum=2)
+1758439773.5509856 [foxglove_bridge-17] [INFO] [1758439771.818385404] [foxglove_bridge]: Shutting down foxglove_bridge
+1758439773.5659969 [foxglove_bridge-17] [INFO] [1758439772.110817562] [foxglove_bridge]: [WS] Stopping WebSocket server
+1758439773.5668597 [foxglove_bridge-17] [INFO] [1758439772.111061802] [foxglove_bridge]: [WS] All WebSocket connections closed
+1758439773.5674076 [foxglove_bridge-17] [INFO] [1758439772.111068889] [foxglove_bridge]: [WS] Waiting for WebSocket server run loop to terminate
+1758439773.5675700 [foxglove_bridge-17] [INFO] [1758439772.115697589] [foxglove_bridge]: [WS] asio handle_accept error: asio.system:125 (Operation aborted.)
+1758439773.5676742 [foxglove_bridge-17] [INFO] [1758439772.115918245] [foxglove_bridge]: [WS] Error getting remote endpoint: asio.system:9 (Bad file descriptor)
+1758439773.5678174 [foxglove_bridge-17] [INFO] [1758439772.116041029] [foxglove_bridge]: [WS] asio async_shutdown error: asio.system:9 (Bad file descriptor)
+1758439773.5679204 [foxglove_bridge-17] [ERROR] [1758439772.116079170] [foxglove_bridge]: [WS] handle_accept error: Operation aborted.
+1758439773.5680215 [foxglove_bridge-17] [INFO] [1758439772.116087624] [foxglove_bridge]: [WS] Stopping acceptance of new connections because the underlying transport is no longer listening.
+1758439773.5681517 [foxglove_bridge-17] [INFO] [1758439772.116146647] [foxglove_bridge]: [WS] WebSocket server run loop stopped
+1758439773.5682843 [foxglove_bridge-17] [INFO] [1758439772.120951184] [foxglove_bridge]: [WS] WebSocket server run loop terminated
+1758439773.5684032 [foxglove_bridge-17] [INFO] [1758439772.121010230] [foxglove_bridge]: Shutdown complete
+1758439773.6317153 [ERROR] [foxglove_bridge-17]: process[foxglove_bridge-17] failed to terminate '5' seconds after receiving 'SIGINT', escalating to 'SIGTERM'
+1758439773.6391778 [ERROR] [lifecycle_manager-16]: process[lifecycle_manager-16] failed to terminate '5' seconds after receiving 'SIGINT', escalating to 'SIGTERM'
+1758439773.6493559 [ERROR] [waypoint_follower-12]: process[waypoint_follower-12] failed to terminate '5' seconds after receiving 'SIGINT', escalating to 'SIGTERM'
+1758439773.6546249 [ERROR] [bt_navigator-11]: process[bt_navigator-11] failed to terminate '5' seconds after receiving 'SIGINT', escalating to 'SIGTERM'
+1758439773.6720777 [INFO] [foxglove_bridge-17]: sending signal 'SIGTERM' to process[foxglove_bridge-17]
+1758439773.7044034 [ERROR] [behavior_server-10]: process[behavior_server-10] failed to terminate '5' seconds after receiving 'SIGINT', escalating to 'SIGTERM'
+1758439773.7076056 [INFO] [waypoint_follower-12]: process has finished cleanly [pid 1774]
+1758439773.7107809 [ERROR] [planner_server-9]: process[planner_server-9] failed to terminate '5' seconds after receiving 'SIGINT', escalating to 'SIGTERM'
+1758439773.7137311 [ERROR] [foxglove_bridge-17]: process has died [pid 1781, exit code -15, cmd '/opt/ros/jazzy/lib/foxglove_bridge/foxglove_bridge --ros-args -r __node:=foxglove_bridge --params-file /tmp/launch_params_37gh86ds'].
+1758439773.7170763 [ERROR] [smoother_server-8]: process[smoother_server-8] failed to terminate '5' seconds after receiving 'SIGINT', escalating to 'SIGTERM'
+1758439773.7496502 [INFO] [lifecycle_manager-16]: sending signal 'SIGTERM' to process[lifecycle_manager-16]
+1758439773.7711744 [ERROR] [controller_server-7]: process[controller_server-7] failed to terminate '5' seconds after receiving 'SIGINT', escalating to 'SIGTERM'
+1758439773.7769911 [INFO] [smoother_server-8]: process has finished cleanly [pid 1770]
+1758439773.7775083 [INFO] [bt_navigator-11]: process has finished cleanly [pid 1773]
+1758439773.7836726 [ERROR] [async_slam_toolbox_node-6]: process[async_slam_toolbox_node-6] failed to terminate '5' seconds after receiving 'SIGINT', escalating to 'SIGTERM'
+1758439773.8049371 [ERROR] [robot_state_publisher-5]: process[robot_state_publisher-5] failed to terminate '5' seconds after receiving 'SIGINT', escalating to 'SIGTERM'
+1758439773.8096652 [INFO] [robot_state_publisher-5]: process has finished cleanly [pid 1767]
+1758439773.8219295 [ERROR] [gazebo-1]: process[gazebo-1] failed to terminate '5' seconds after receiving 'SIGINT', escalating to 'SIGTERM'
+1758439773.8677783 [INFO] [behavior_server-10]: process has finished cleanly [pid 1772]
+1758439773.9353120 [INFO] [planner_server-9]: sending signal 'SIGTERM' to process[planner_server-9]
+1758439773.9624367 [ERROR] [planner_server-9]: process has died [pid 1771, exit code -15, cmd '/opt/ros/jazzy/lib/nav2_planner/planner_server --ros-args --log-level info --ros-args -r __node:=planner_server -p use_sim_time:=True --params-file /tmp/launch_params_6ubypabg -r /tf:=tf -r /tf_static:=tf_static'].
+1758439773.9844201 [INFO] [controller_server-7]: sending signal 'SIGTERM' to process[controller_server-7]
+1758439774.0183880 [INFO] [async_slam_toolbox_node-6]: sending signal 'SIGTERM' to process[async_slam_toolbox_node-6]
+1758439774.0558276 [ERROR] [async_slam_toolbox_node-6]: process has died [pid 1768, exit code 255, cmd '/opt/ros/jazzy/lib/slam_toolbox/async_slam_toolbox_node --ros-args -r __node:=slam_toolbox -r __ns:=/ --params-file /opt/ros/jazzy/share/slam_toolbox/config/mapper_params_online_async.yaml --params-file /tmp/launch_params_2xdkc0lo'].
+1758439774.0792112 [INFO] [gazebo-1]: sending signal 'SIGTERM' to process[gazebo-1]
+1758439774.0826225 [ERROR] [gazebo-1]: process has died [pid 1761, exit code -15, cmd 'ruby /opt/ros/jazzy/opt/gz_tools_vendor/bin/gz sim -r -s -v2 /dev_final/install/turtlebot3_gazebo/share/turtlebot3_gazebo/worlds/turtlebot3_house.world --force-version 8'].
+1758439774.0876498 [INFO] [launch]: process[gazebo-1] was required: shutting down launched system
+1758439774.0994391 [ERROR] [launch]: Caught exception in launch (see debug for traceback): Cannot shutdown a ROS adapter that is not running
+1758439778.6199257 [ERROR] [lifecycle_manager-16]: process[lifecycle_manager-16] failed to terminate '10.0' seconds after receiving 'SIGTERM', escalating to 'SIGKILL'
+1758439778.6233242 [ERROR] [controller_server-7]: process[controller_server-7] failed to terminate '10.0' seconds after receiving 'SIGTERM', escalating to 'SIGKILL'
+1758439778.6341109 [INFO] [lifecycle_manager-16]: sending signal 'SIGKILL' to process[lifecycle_manager-16]
+1758439778.6539509 [INFO] [controller_server-7]: sending signal 'SIGKILL' to process[controller_server-7]
+1758439778.6580119 [ERROR] [lifecycle_manager-16]: process has died [pid 1780, exit code -9, cmd '/opt/ros/jazzy/lib/nav2_lifecycle_manager/lifecycle_manager --ros-args --log-level info --ros-args -r __node:=lifecycle_manager_navigation -p use_sim_time:=True --params-file /tmp/launch_params_saleao4j --params-file /tmp/launch_params_8rd2xygm'].
+1758439778.6758645 [ERROR] [controller_server-7]: process has died [pid 1769, exit code -9, cmd '/opt/ros/jazzy/lib/nav2_controller/controller_server --ros-args --log-level info --ros-args -p use_sim_time:=True --params-file /tmp/launch_params_6ubypabg -r /tf:=tf -r /tf_static:=tf_static -r cmd_vel:=cmd_vel_nav'].

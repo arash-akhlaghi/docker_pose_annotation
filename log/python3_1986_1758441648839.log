@@ -1,0 +1,9 @@
+[INFO] [1758441651.162840617] [polygon_to_occupancy_grid]: Polygon → OccupancyGrid converter started.
+[WARN] [1758441659.543966023] [polygon_to_occupancy_grid]: New subscription discovered on topic '/keepout_polygon', requesting incompatible QoS. No messages will be sent to it. Last incompatible policy: DURABILITY
+[WARN] [1758441665.123601477] [polygon_to_occupancy_grid]: New subscription discovered on topic '/keepout_polygon', requesting incompatible QoS. No messages will be sent to it. Last incompatible policy: DURABILITY
+[WARN] [1758441779.714677106] [polygon_to_occupancy_grid]: Polygon has <3 points, skipping.
+[WARN] [1758441782.040787596] [polygon_to_occupancy_grid]: Polygon has <3 points, skipping.
+[INFO] [1758441784.312504684] [polygon_to_occupancy_grid]: Published OccupancyGrid 84x54 at origin (-1.89, -4.26)
+[INFO] [1758441786.592712449] [polygon_to_occupancy_grid]: Published OccupancyGrid 84x64 at origin (-1.89, -4.26)
+[INFO] [1758441802.988881151] [polygon_to_occupancy_grid]: Published OccupancyGrid 84x64 at origin (-1.89, -4.26)
+[INFO] [1758441805.014563732] [polygon_to_occupancy_grid]: Published OccupancyGrid 111x64 at origin (-1.89, -4.26)

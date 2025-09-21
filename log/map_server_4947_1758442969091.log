@@ -1,0 +1,24 @@
+[INFO] [1758442973.194553308] [static_map_server]: 
+	static_map_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1758442973.194769462] [static_map_server]: Creating
+[INFO] [1758442977.963142057] [static_map_server]: Configuring
+[INFO] [1758442977.963271754] [map_io]: Loading yaml file: /dev_final/install/pose_annotation/share/pose_annotation/maps/mappp.yaml
+[INFO] [1758442977.970057640] [map_io]: resolution: 0.05
+[INFO] [1758442977.972153156] [map_io]: origin[0]: -9.6
+[INFO] [1758442977.972222740] [map_io]: origin[1]: -11.8
+[INFO] [1758442977.972234835] [map_io]: origin[2]: 0
+[INFO] [1758442977.972246967] [map_io]: free_thresh: 0.196
+[INFO] [1758442977.972258010] [map_io]: occupied_thresh: 0.65
+[INFO] [1758442977.972848634] [map_io]: mode: trinary
+[INFO] [1758442977.972863439] [map_io]: negate: 0
+[INFO] [1758442978.008951074] [map_io]: Loading image_file: /home/neo/ros2_ws/src/pose_annotation/maps/mappp.pgm
+[ERROR] [1758442978.027186361] [map_io]: Failed to load image file /home/neo/ros2_ws/src/pose_annotation/maps/mappp.pgm for reason: Magick: Unable to open file (/home/neo/ros2_ws/src/pose_annotation/maps/mappp.pgm) reported by magick/blob.c:3118 (OpenBlob)
+[ERROR] [1758442978.027498029] [static_map_server]: Caught exception in callback for transition 10
+[ERROR] [1758442978.027554733] [static_map_server]: Original error: Failed to load map yaml file: /dev_final/install/pose_annotation/share/pose_annotation/maps/mappp.yaml
+[WARN] [1758442978.027609852] [static_map_server]: Error occurred while doing error handling.
+[FATAL] [1758442978.027631372] [static_map_server]: Lifecycle node static_map_server does not have error state implemented
+[INFO] [1758443082.157736107] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758443082.160788699] [static_map_server]: Running Nav2 LifecycleNode rcl preshutdown (static_map_server)
+[INFO] [1758443082.167676228] [static_map_server]: Destroying bond (static_map_server) to lifecycle manager.
